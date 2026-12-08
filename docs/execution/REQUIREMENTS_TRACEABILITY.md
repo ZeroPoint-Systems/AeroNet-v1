@@ -1,0 +1,41 @@
+# Requirements traceability ledger
+
+Completion criteria below are measurable. Status is `Not assessed` until code,
+build, experiment, or source evidence has been inspected. `Partial` means only
+the named slice has evidence; it does not imply section completion.
+
+| Mandate | Requirement group | Completion criterion / evidence required | Status |
+|---|---|---|---|
+| Opening, 1 | Audit and preservation | Both trees inventoried; builds/dependencies run; theorem source located; defects recorded; backups verified | Partial: backups verified, initial inspection only |
+| 2 | Quadrotor | Four actuator states, rigid-body equations, parameters, controller, estimator and independent validation recorded | Not assessed |
+| 2 | Hexacopter | Six-rotor geometry/allocation and distinct parameters validated independently | Not assessed |
+| 2 | Fixed wing | Air-relative lift/drag, control surfaces, propulsion and stall-domain tests demonstrated | Not assessed |
+| 3 | Campus digital twin | Licensed spatial data, CRS/local-frame transforms tested, East/West assets positioned with provenance | Not assessed |
+| 4 | Sensor instrumentation | Configurable sensor models document units, frames, rates, noise, bias, saturation and limitations | Partial: ISA troposphere, moist-air density, periodic temperature/pressure/humidity variation and wind input only |
+| 5 | Telemetry and acquisition | Layered schema, asynchronous clocks, storage, checkpointing, manifests and integrity report demonstrated | Partial: layered schema and JSONL/CSV writer implemented in both trees |
+| 6 | Live dashboard | Live multi-aircraft state and selectable sensor plots driven by actual telemetry | Not assessed |
+| 7 | Camera system | Multiple recorded views align to simulation timestamps and can replay with telemetry | Not assessed |
+| 8 | Multi-fidelity simulation | Mathematical, Gazebo/ROS and visual layers share validated configurations/state definitions | Partial: ROS package clean-build, SDF checks and short headless Gazebo startup; state/config parity not verified |
+| 9 | Experiments | Registered hypotheses, controls, seeds, baselines, metrics, statistics and retained failures | Not assessed |
+| 10, 20 | Theorem verification | Exact statement/proof recovered; independent assumptions audit, numerical checks and counterexample search | Not assessed |
+| 11 | Software architecture | Subsystem boundaries and clean reproducible builds documented for Python/C++/ROS/Gazebo components | Not assessed |
+| 12 | Testing | Unit, integration, numerical, physics, data and reproducibility suites executed with logs | Partial: Antigrav suite 63 passed; primary aeronet2/environment suite 54 passed, 1 skipped before latest weather update |
+| 13 | Figures | Figures generated from indexed raw experiment data with scripts and uncertainty | Not assessed |
+| 14 | Portfolio/CAD/PCB | Native editable design files and dated provenance for each artifact; no invented fabrication claims | Not assessed |
+| 15 | Resources | Headless campaigns, monitoring, checkpoint/recovery and storage controls benchmarked | Not assessed |
+| 16 | Phases | Each phase exit evidence in `ROADMAP.md` linked to artifacts and logs | In progress |
+| 17–18 | Deliverables/acceptance | Each aircraft, twin, dashboard, media, campaign, theorem, tests and reproduction workflow demonstrated | Not assessed |
+| 19 | Execution integrity | Incremental implementations, tests, evidence and scoped commits without losing source work | In progress |
+| 20 | Research scale | Actual simulated time, wall time, run counts, telemetry volume, failures and theorem-boundary evidence reported | Not assessed |
+| 21–22 | Rendering and visual quality | All nine visual acceptance views rendered and inspected; measured/physical state bridge validated | Not assessed |
+| 23 | Mission planning | Registered meaningful mission scenarios, capability-aware tasks and scientific evaluations executed | Not assessed |
+| 24 | Research excellence | Literature positioning, independent scrutiny, baselines, replication and evidence-calibrated conclusions | Not assessed |
+
+## Supplemental user requirements
+
+| Requirement | Completion criterion | Status |
+|---|---|---|
+| Gazebo Harmonic + ROS 2 Jazzy | Versioned clean build, bridge/SITL integration run, message provenance | Not assessed |
+| Atmosphere and 6-DoF | Time-varying thermodynamic/wind model and rigid-body verification | Partial: ISA/moist density; periodic weather variation; existing seeded wind coupled to quadrotor relative-air drag |
+| Long duration/recovery | Measured multi-hour aggregate simulated time; interrupted campaign resumes without duplicate/lost runs | Not assessed |
+| Scientific datasets and figures | Structured raw data, checksums/manifests, synchronised media and figures reproducible from scripts | Not assessed |
