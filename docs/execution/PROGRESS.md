@@ -42,6 +42,28 @@
   issue and cascading campaign-record test failures. A version-compatible
   quadrature fallback fixed the root cause; the full suite then passed.
   Historical campaign outputs were not changed.
+- A clean Release build of the Antigrav native C/C++ core completed out of
+  tree; all three CTest targets passed. The build remains under
+  `/tmp/aeronet_core_build`.
+- Independent mathematical and robotics reviews were checked against source.
+  The theorem record now includes the Phase IX `r=4,k=1` coefficient-argument
+  defect, the unresolved Novikov assumption, the discrete-time stability gap,
+  and the unproved scalar-chain-to-quadrotor correspondence. The robotics
+  record includes parameter mismatches, missing aircraft types, controller
+  limitations and SITL capture risks.
+- The single-UAV SITL logger source now retains individual sensor timestamps,
+  writes camera-frame times and a run manifest, uses a unique UTC run
+  directory, and prevents FFmpeg overwrite. It passes `py_compile`; it has not
+  been run under SITL.
+- The multi-UAV runner now writes generated SDF and bridge configuration into
+  a unique run directory rather than replacing source files. Both SITL runners
+  preserve child-process logs, check for early process exit and refuse output
+  overwrite. Camera frame times are saved separately. The multi-UAV minimum
+  separation calculation now uses a common time interval and linear
+  interpolation rather than row indices; two asynchronous-track tests pass.
+- Final Antigrav Python/aerospace suite after these changes:
+  `PYTHONPATH=. pytest -q` → 65 passed in 7.89 s. Both SITL scripts compile.
+  The primary environment and `aeronet2` suites remain at 54 passed, 1 skipped.
 - Found competing theorem artifacts in Antigrav and a primary-repository
   placeholder. An independent exact-rational check confirmed the Phase VIII
   strict-instability statement fails at equality for `r=2,k=0`; the boundary
@@ -60,8 +82,11 @@
 ## Next concrete work
 
 1. Audit AN-T1's boundary statement and adjacent proof steps, preserving the
-   confirmed equality counterexample.
-2. Implement a true six-rotor allocation and an independent fixed-wing model;
+   confirmed equality counterexamples and proof-condition gaps.
+2. Reconcile Python/SDF/ROS vehicle parameters before interpreting
+   cross-simulator results.
+3. Implement a true six-rotor allocation and an independent fixed-wing model;
    the detailed Gazebo builder currently produces only quadrotors.
-3. Run controlled headless Gazebo/ROS SITL and compare logged state and
-   actuator outputs against independent analytical cases.
+4. Add ROS graph/topic readiness checks and executable/dependency hashes to
+   SITL capture, then compare logged simulator outputs against independent
+   analytical cases.

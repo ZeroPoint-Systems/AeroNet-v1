@@ -7,19 +7,19 @@ the named slice has evidence; it does not imply section completion.
 | Mandate | Requirement group | Completion criterion / evidence required | Status |
 |---|---|---|---|
 | Opening, 1 | Audit and preservation | Both trees inventoried; builds/dependencies run; theorem source located; defects recorded; backups verified | Partial: backups verified, initial inspection only |
-| 2 | Quadrotor | Four actuator states, rigid-body equations, parameters, controller, estimator and independent validation recorded | Not assessed |
+| 2 | Quadrotor | Four actuator states, rigid-body equations, parameters, controller, estimator and independent validation recorded | Partial: distinct 6-DoF model exists; cross-model parameter parity and convergence validation outstanding |
 | 2 | Hexacopter | Six-rotor geometry/allocation and distinct parameters validated independently | Not assessed |
 | 2 | Fixed wing | Air-relative lift/drag, control surfaces, propulsion and stall-domain tests demonstrated | Not assessed |
 | 3 | Campus digital twin | Licensed spatial data, CRS/local-frame transforms tested, East/West assets positioned with provenance | Not assessed |
 | 4 | Sensor instrumentation | Configurable sensor models document units, frames, rates, noise, bias, saturation and limitations | Partial: ISA troposphere, moist-air density, periodic temperature/pressure/humidity variation and wind input only |
-| 5 | Telemetry and acquisition | Layered schema, asynchronous clocks, storage, checkpointing, manifests and integrity report demonstrated | Partial: layered schema and JSONL/CSV writer implemented in both trees |
+| 5 | Telemetry and acquisition | Layered schema, asynchronous clocks, storage, checkpointing, manifests and integrity report demonstrated | Partial: layered schema, JSONL/CSV, per-stream timestamps and unique-run SITL manifest support; no full campaign replay or integrity report |
 | 6 | Live dashboard | Live multi-aircraft state and selectable sensor plots driven by actual telemetry | Not assessed |
-| 7 | Camera system | Multiple recorded views align to simulation timestamps and can replay with telemetry | Not assessed |
+| 7 | Camera system | Multiple recorded views align to simulation timestamps and can replay with telemetry | Partial: Gazebo camera recording source now retains frame times; no recording/replay has been demonstrated |
 | 8 | Multi-fidelity simulation | Mathematical, Gazebo/ROS and visual layers share validated configurations/state definitions | Partial: ROS package clean-build, SDF checks and short headless Gazebo startup; state/config parity not verified |
-| 9 | Experiments | Registered hypotheses, controls, seeds, baselines, metrics, statistics and retained failures | Not assessed |
+| 9 | Experiments | Registered hypotheses, controls, seeds, baselines, metrics, statistics and retained failures | Partial: exact boundary checks registered; asynchronous separation metric tested; no flight campaign run |
 | 10, 20 | Theorem verification | Exact statement/proof recovered; independent assumptions audit, numerical checks and counterexample search | Not assessed |
-| 11 | Software architecture | Subsystem boundaries and clean reproducible builds documented for Python/C++/ROS/Gazebo components | Not assessed |
-| 12 | Testing | Unit, integration, numerical, physics, data and reproducibility suites executed with logs | Partial: Antigrav suite 63 passed; primary aeronet2/environment suite 54 passed, 1 skipped before latest weather update |
+| 11 | Software architecture | Subsystem boundaries and clean reproducible builds documented for Python/C++/ROS/Gazebo components | Partial: isolated C++ and ROS builds succeed; unified dependency/build workflow absent |
+| 12 | Testing | Unit, integration, numerical, physics, data and reproducibility suites executed with logs | Partial: Antigrav suite 65 passed; primary aeronet2/environment suite 54 passed, 1 skipped; system-level flight tests outstanding |
 | 13 | Figures | Figures generated from indexed raw experiment data with scripts and uncertainty | Not assessed |
 | 14 | Portfolio/CAD/PCB | Native editable design files and dated provenance for each artifact; no invented fabrication claims | Not assessed |
 | 15 | Resources | Headless campaigns, monitoring, checkpoint/recovery and storage controls benchmarked | Not assessed |
