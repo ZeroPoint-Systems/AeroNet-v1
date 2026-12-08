@@ -53,6 +53,9 @@
   telemetry dataset was generated. Software tests verify software behaviour,
   not flight physics.
 - Added traceability, test, experiment, defect, roadmap and execution records.
+- This scoped primary-tree milestone was committed as `49b2bf3` under the
+  project identity `AeroNet Research`; pre-existing working-tree changes were
+  not included.
 
 ## Next concrete work
 
