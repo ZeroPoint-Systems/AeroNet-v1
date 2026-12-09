@@ -1,0 +1,38 @@
+{
+  "evidence_level": "exact_symbolic_identity_with_finite_numerical_eigenvalue_checks",
+  "settings": [
+    {
+      "step_size": "1/4",
+      "spectral_radius_limit": "2/3"
+    },
+    {
+      "step_size": "1/2",
+      "spectral_radius_limit": "3/5"
+    },
+    {
+      "step_size": "1/10",
+      "spectral_radius_limit": "4/5"
+    }
+  ],
+  "orders": [
+    2,
+    9
+  ],
+  "case_count": 108,
+  "exact_characteristic_identity_checks": 108,
+  "exact_threshold_coefficient_checks": 108,
+  "numerical_above_threshold_checks": 108,
+  "one_step_gaussian_kl_identity_exact": true,
+  "continuous_limit_factor_exact": "omega**2",
+  "euler_counterexample": {
+    "continuous_closed_loop_poles": [
+      -10,
+      -10
+    ],
+    "step_size": "3/10",
+    "sampled_characteristic_polynomial": "(z + 2)^2",
+    "sampled_spectral_radius": 2.0
+  },
+  "minimum_boundary_spectral_radius_over_cases": 1.0,
+  "maximum_spectral_radius_at_1_001_threshold": 41.86060089523714
+}
