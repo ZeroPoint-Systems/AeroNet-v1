@@ -1,0 +1,58 @@
+{
+  "command_profile_time_speed_rad_s": [
+    [
+      0.0,
+      500.0
+    ],
+    [
+      0.15,
+      900.0
+    ],
+    [
+      0.3,
+      300.0
+    ],
+    [
+      0.45,
+      0.0
+    ]
+  ],
+  "comparison_scope": "Python actuator update versus Gazebo Sim 8 source filter equation; no Gazebo process was run",
+  "evidence_level": "numerically_verified",
+  "experiment_id": "motor_response_source_equation_parity",
+  "maximum_motor_speed_rad_s": 1100.0,
+  "motor_time_constant_down_s": 0.02,
+  "motor_time_constant_up_s": 0.02,
+  "output_files": [
+    "data/motor_step_response.csv",
+    "figures/motor_step_response.png"
+  ],
+  "python_source_sha256": "2ef089dfbbf3a63e3e1671cf0dd1650f4ff6f465c7c9a33f2d5018d7d890b010",
+  "responses": [
+    {
+      "dt_s": 0.001,
+      "max_abs_error_rad_s": 5.684341886080801e-13,
+      "rmse_rad_s": 2.2197049191958693e-13,
+      "samples": 551
+    },
+    {
+      "dt_s": 0.0025,
+      "max_abs_error_rad_s": 3.410605131648481e-13,
+      "rmse_rad_s": 1.3161716304771958e-13,
+      "samples": 221
+    },
+    {
+      "dt_s": 0.005,
+      "max_abs_error_rad_s": 1.1368683772161603e-13,
+      "rmse_rad_s": 6.327849036205415e-14,
+      "samples": 111
+    }
+  ],
+  "simulated_duration_per_time_step_s": 0.55,
+  "time_steps_s": [
+    0.001,
+    0.0025,
+    0.005
+  ],
+  "wall_duration_s": 1.312989354992169
+}

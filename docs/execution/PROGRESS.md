@@ -132,3 +132,62 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 `4f33bf5e56223f3fe134a1805cddb3c34495046b8ae7820c664a1c26c0ea5c88`).
 
 ASJ
+
+## 2026-12-10 — recovered aerospace Python subsystem
+
+Recovered the historical `aerospace` source and its eight test modules from
+AeroNet Antigrav into the published repository. The subsystem includes rigid
+body SO(3)/SE(3) utilities, a four-rotor X-frame actuator model, a quadrotor
+six-degree-of-freedom integrator, geometric control, pressure and IMU sensor
+models, synthetic GNSS pseudorange/range-rate generation and least-squares
+solvers, and a 16-component MEKF error covariance with an augmented pressure
+bias. The parameter file is stored with the Python package at
+`aerospace/config/quadrotor_x500.json`; it labels its values as
+simulator-authored and unmeasured. Its derived assembly mass is 0.792 kg.
+
+Reviewed the model equations and tests before copying. The quadrotor integrates
+translational and rotational rigid-body equations, updates each motor speed
+with a first-order response, squares motor speed for thrust, and calculates its
+allocation matrix from the rotor manifest. Independent per-rotor clipping can
+change the requested wrench. The GNSS tests use synthetic satellite states;
+the weather and battery models have no calibration dataset. The two rigid-body
+modules retain overlapping SO(3) operations pending compatibility review.
+Module documentation and the test-file description were narrowed to describe
+software models and checks; no physical validation is claimed.
+
+The historical motor-filter comparison at
+`outputs/motor_characterisation/20261209T082409173862Z/` was recovered with its
+original manifest and passed all recorded SHA-256 checks. It compares the
+Python actuator update with a transcription of the Gazebo Sim 8 first-order
+filter equation; the manifest explicitly records that no Gazebo process ran.
+The campaign was rerun from the recovered source. It calculated 0.55 s per
+command profile at 1, 2.5 and 5 ms steps, with 1.313 s wall time. Maximum
+absolute differences were 5.68e-13, 3.41e-13 and 1.14e-13 rad/s, respectively.
+The fresh CSV, plot, manifest and checksums are in
+`outputs/motor_characterisation/20261210T075006080897Z/`; all hashes verified
+and the generated figure was inspected. This is equation-level software parity,
+not a Gazebo or aircraft response test.
+
+The root project previously failed wheel metadata generation because setuptools
+found multiple flat-layout packages. `pyproject.toml` now selects the supported
+Python package families explicitly and includes the quadrotor configuration as
+package data. `python3 -m pip wheel --no-deps --no-build-isolation --wheel-dir
+/tmp/aeronet-wheels /tmp/aeronet-package-build-src` built
+`aeronet-0.1.0-py3-none-any.whl`, SHA-256
+`1943c9eaa6495033e73c7935545070a1027424b3660d8bc29c8207f196f92b88`. The
+clean build copy contained the committed tree plus the reviewed package and
+configuration, without prior build metadata. Inspection found zero test modules
+in the wheel and one packaged airframe manifest. Installing into
+`/tmp/aeronet-wheel-check-clean` and importing from outside the checkout
+succeeded; the parameter loader and vehicle each reported mass 0.792 kg. This
+validates package contents and import, not model fidelity.
+
+The full source-tree selection was run after the manifest was packaged:
+`PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:. python3 -m
+pytest -q -p no:cacheprovider tests aeronet2/tests aerospace/tests` → 230
+passed, 1 skipped and 1 expected failure in 36.51 s. As recorded in KD-018,
+the suite changed the tracked pilot manifest's checkout hash and timestamp; the
+isolated review copy was restored after the run. The test suite checks
+software behaviour and selected analytical cases only.
+
+ASJ

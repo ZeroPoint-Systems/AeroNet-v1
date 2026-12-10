@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Critical information boundaries in decentralised collective autonomy"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = [
     "numpy",
     "scipy",
@@ -21,6 +21,22 @@ analysis = ["seaborn", "statsmodels", "scikit-learn", "jupyter"]
 [build-system]
 requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-data]
+aerospace = ["config/*.json"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "aeronet_research*",
+    "aeronet_research_v1*",
+    "aerospace*",
+    "analysis*",
+    "experiments*",
+    "simulation*",
+]
+exclude = ["aeronet2*", "outputs*", "robotics*", "tests*", "aerospace.tests*", "aeronet_research_v1.tests*"]
+namespaces = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

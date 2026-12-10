@@ -6,14 +6,17 @@ AeroNet studies information limits in decentralised state estimation for coopera
 
 The `aeronet2` Python package contains linear Gaussian process and observation models, decentralised estimation policies, communication models, covariance fusion, and a communication-decision prototype. Its reports and retained experiment outputs are under [`aeronet2/docs`](aeronet2/docs) and [`aeronet2/results`](aeronet2/results). The outputs are software-simulation evidence for their recorded configurations, not flight measurements.
 
+The recovered `aerospace` Python prototype contains rigid-body operations, four-rotor dynamics, synthetic sensors, and an error-state MEKF. Its selected unit suite passes; a motor-response script compares two software implementations of the same first-order filter equation. No Gazebo process ran for that comparison. The model parameters are simulator-authored and unmeasured. See [`aerospace/README.md`](aerospace/README.md).
+
 The theorem verification work records a Phase VIII equality counterexample, an audit of a Phase IX proof step, and finite checks for a forward-Euler integrator-chain result. See [`docs/execution/THEOREM_SOURCE_MAP.md`](docs/execution/THEOREM_SOURCE_MAP.md) and [`research/theorem_verification/discrete_time_euler_correction.md`](research/theorem_verification/discrete_time_euler_correction.md). The checks do not establish the broader information-bound claims or a correspondence to nonlinear quadrotor dynamics.
 
-The complete Python selection on the recovery milestone produced 182 passed, 1 skipped and 1 expected failure. One test rewrites the tracked pilot manifest; see KD-018 in the execution defect register. The discrete-time verifier checks 108 parameter cases by exact symbolic identities and finite numerical eigenvalue calculations. These results are software checks, not physical validation. Execution records, known defects and outstanding work are indexed in [`docs/execution`](docs/execution).
+The complete Python selection after the aerospace recovery produced 230 passed, 1 skipped and 1 expected failure. One test rewrites the tracked pilot manifest; see KD-018 in the execution defect register. The discrete-time verifier checks 108 parameter cases by exact symbolic identities and finite numerical eigenvalue calculations. These results are software checks, not physical validation. Execution records, known defects and outstanding work are indexed in [`docs/execution`](docs/execution).
 
 ## Repository guide
 
 - [`research`](research) — research questions, hypotheses, theorem reviews and literature material.
 - [`aeronet2`](aeronet2) — a separately packaged decentralised-estimation prototype and its experiments.
+- [`aerospace`](aerospace) — four-rotor dynamics, sensors, estimation and numerical model checks.
 - [`simulation`](simulation) — simulation models and environment components.
 - [`experiments`](experiments) and [`analysis`](analysis) — experiment configurations, runners and analysis tools.
 - [`algorithms`](algorithms) — controller and estimator implementations.
@@ -30,10 +33,10 @@ Use Python 3.10 or newer. From the repository root:
 ```sh
 python -m pip install -e '.[dev]'
 python -m pip install -e './aeronet2[dev]'
-PYTHONPATH=aeronet2/src:. python -m pytest -q tests aeronet2/tests
+PYTHONPATH=aeronet2/src:. python -m pytest -q tests aeronet2/tests aerospace/tests
 ```
 
-The root package and `aeronet2` have separate dependency metadata. The `aeronet2` package uses NumPy and SciPy; its optional development dependencies include pytest and Matplotlib.
+The root wheel explicitly includes the repository Python packages selected in `pyproject.toml`; `aeronet2` has separate dependency metadata. The `aeronet2` package uses NumPy and SciPy; its optional development dependencies include pytest and Matplotlib.
 
 Run the exact Phase VIII and Phase IX example checks with:
 
