@@ -1,0 +1,17 @@
+=== UNSTABLE PLANT: P1 = 1/(s-a) vs P2 = (1 - eps*s)/(s-a) (or gain sign) ===
+  P=1/(s^2-1), num2=1++0.100s | nu_gap=0.0425 (wno=0, min_cross=0.999)
+  P=1/(s^2-1), num2=1++0.010s | nu_gap=0.0042 (wno=0, min_cross=1.000)
+  P=1/(s^2-1), num2=1++0.001s | nu_gap=0.0004 (wno=0, min_cross=1.000)
+  P=1/(s^2-1), num2=1+-0.001s | nu_gap=0.0004 (wno=0, min_cross=1.000)
+  P=1/(s^2-1), num2=1+-0.010s | nu_gap=0.0042 (wno=0, min_cross=1.000)
+  P=1/(s^2-1), num2=1+-0.100s | nu_gap=0.0425 (wno=0, min_cross=0.999)
+
+=== INTEGRATOR CHAIN P1 = 1/s^4 vs P2 = (1 + eps*s^2)/s^4 (with s -> s + 1e-3) ===
+  unstable r=4, eps=-0.100 | nu_gap=0.7091 (wno=0, min_cross=1.000)
+  unstable r=4, eps=-0.010 | nu_gap=0.7018 (wno=0, min_cross=1.000)
+  unstable r=4, eps=-0.001 | nu_gap=0.7011 (wno=0, min_cross=1.000)
+
+=== ZENG ET AL. / TSIAMIS-STYLE PAIR IN NU-GAP SPACE ===
+  P1=+mu/(s-1), P2=-mu/(s-1), mu=1.00 | nu_gap=1.0000 (wno=0, min_cross=0.000)
+  P1=+mu/(s-1), P2=-mu/(s-1), mu=0.10 | nu_gap=0.1980 (wno=0, min_cross=0.980)
+  P1=+mu/(s-1), P2=-mu/(s-1), mu=0.01 | nu_gap=0.0200 (wno=0, min_cross=1.000)

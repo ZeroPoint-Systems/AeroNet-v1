@@ -4,28 +4,30 @@
 
 The historical Git repository's `theory/information_boundary.md` is an
 explicit candidate/requirements note. It says the information boundary's
-functional form is not yet established. The Antigrav source tree contains a
-more developed mathematical programme:
+functional form is not yet established. The historical Antigrav tree contains
+a more developed mathematical programme, preserved without edits in
+[`research/source_archive`](../../research/source_archive/README.md):
 
-- `research/phase8_fundamental_limits/main_theorem.md`
-- `research/phase8_fundamental_limits/complete_proof.md`
-- `research/phase8_fundamental_limits/final_research_verdict.md`
-- `research/phase9_mathematical_establishment/complete_theorem_collection.md`
-- `research/phase9_mathematical_establishment/deterministic_theorem_audit.md`
-- `research/phase9_mathematical_establishment/information_lower_bound_audit.md`
-- `research/phase9_mathematical_establishment/independent_red_team_review.md`
-- `research/phase9_mathematical_establishment/computational_verification.py`
+- `research/source_archive/phase8_fundamental_limits/main_theorem.md`
+- `research/source_archive/phase8_fundamental_limits/complete_proof.md`
+- `research/source_archive/phase8_fundamental_limits/final_research_verdict.md`
+- `research/source_archive/phase9_mathematical_establishment/complete_theorem_collection.md`
+- `research/source_archive/phase9_mathematical_establishment/deterministic_theorem_audit.md`
+- `research/source_archive/phase9_mathematical_establishment/information_lower_bound_audit.md`
+- `research/source_archive/phase9_mathematical_establishment/independent_red_team_review.md`
+- `research/source_archive/phase9_mathematical_establishment/computational_verification.py`
 
 The reports contain claims of proofs, computational verification, sharpness,
 and novelty. Those are source claims, not independently established by this
-execution.
+execution. Source provenance and copy checks are recorded in the archive
+README and checksum list.
 
-## Concrete boundary discrepancy to resolve
+## Concrete boundary discrepancy
 
-Antigrav `research/phase8_fundamental_limits/main_theorem.md`, Part 1, says strict instability
+The archived Phase VIII `main_theorem.md`, Part 1, says strict instability
 `alpha(A2 - B0 K) > 0` holds whenever epsilon is greater than or equal to its
 threshold. For the allowed case `k = r - 2`, the threshold is exactly 1.
-Antigrav `research/phase9_mathematical_establishment/final_research_verdict.md` separately states that at equality for
+The archived Phase IX `final_research_verdict.md` separately states that at equality for
 `k = r - 2`, `alpha = 0`, i.e. marginal stability. These statements disagree
 at the equality boundary. The strict `>` claim therefore cannot be accepted
 as written for all parameter cases until the determinant/Routh argument and
@@ -105,4 +107,8 @@ algebraic/numerical checks of selected cases; neither is a general proof.
 - Physical UAV applicability: **not established**.
 - Experimental support from the new telemetry milestone: **none**.
 - Next verification: compare the exact boundary calculation against Phase IX's
-  derivation and audit neighbouring cases before revising any theorem text.
+derivation and audit neighbouring cases before revising any theorem text.
+
+The archived verifier scripts have not all been rerun. Their embedded output
+is historical evidence only; only commands and results recorded above and in
+the execution registers count as rerun verification.

@@ -1,0 +1,10 @@
+=== b_opt(P) vs delta_nu(P1, P2) FOR P1 = +mu/(s-1), P2 = -mu/(s-1) ===
+  mu=1.00 | b_opt(P1)=0.38268 | delta_nu(P1,P2)=1.00000 | delta_nu / b_opt = 2.613
+  mu=0.50 | b_opt(P1)=0.22975 | delta_nu(P1,P2)=0.80000 | delta_nu / b_opt = 3.482
+  mu=0.10 | b_opt(P1)=0.04981 | delta_nu(P1,P2)=0.19802 | delta_nu / b_opt = 3.975
+  mu=0.01 | b_opt(P1)=0.00500 | delta_nu(P1,P2)=0.02000 | delta_nu / b_opt = 4.000
+
+=== CHECK UNSTABLE r=4 PLANT IN probe_nu_gap_exact.py ===
+  eps=-0.100 | b_opt(P1)=0.1520, b_opt(P2)=0.1462 | delta_nu=0.7091 | wno=0
+  eps=-0.010 | b_opt(P1)=0.1520, b_opt(P2)=0.1514 | delta_nu=0.7018 | wno=0
+  eps=-0.001 | b_opt(P1)=0.1520, b_opt(P2)=0.1519 | delta_nu=0.7011 | wno=0

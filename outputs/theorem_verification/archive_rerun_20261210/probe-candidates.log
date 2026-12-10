@@ -1,0 +1,5 @@
+=== PROBE 1: KL DIVERGENCE vs VINNICOMBE NU-GAP ON INTEGRATOR CHAIN ===
+  eps=-1.0e-01 | rel_OL_diff(w=0.5)=2.50e-02 | nu_gap=0.0547 (wno=0, min|1+P1*P2|=1.000)
+  eps=-1.0e-02 | rel_OL_diff(w=0.5)=2.50e-03 | nu_gap=0.0056 (wno=0, min|1+P1*P2|=1.000)
+  eps=-1.0e-03 | rel_OL_diff(w=0.5)=2.50e-04 | nu_gap=0.0006 (wno=0, min|1+P1*P2|=1.000)
+  eps=-1.0e-04 | rel_OL_diff(w=0.5)=2.50e-05 | nu_gap=0.0001 (wno=0, min|1+P1*P2|=1.000)

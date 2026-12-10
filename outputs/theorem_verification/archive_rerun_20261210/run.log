@@ -1,0 +1,23 @@
+=== 1. SHARPNESS OF VIETA-ROUTH CONTROLLER-AGNOSTIC BOUND (wc = 1.0) ===
+  r=3, k=0 | Vieta-Routh bound=3.000 | Repeated(-1) max eps=2.6667 | Optimized K max eps=2.6665 (ratio=0.889)
+  r=3, k=1 | Vieta-Routh bound=1.000 | Repeated(-1) max eps=1.0000 | Optimized K max eps=1.0000 (ratio=1.000)
+  r=4, k=0 | Vieta-Routh bound=6.000 | Repeated(-1) max eps=4.0000 | Optimized K max eps=3.9996 (ratio=0.667)
+  r=4, k=1 | Vieta-Routh bound=4.000 | Repeated(-1) max eps=0.9801 | Optimized K max eps=0.9801 (ratio=0.245)
+  r=4, k=2 | Vieta-Routh bound=1.000 | Repeated(-1) max eps=0.8000 | Optimized K max eps=0.9997 (ratio=1.000)
+
+=== 2. EMPIRICAL SAMPLE COMPLEXITY SCALING: T_min vs wc (r=4, k=0 vs k=1) ===
+  r=4, k=0 | T_min(wc=[2.0, 4.0, 8.0, 16.0]) = [0.39, 4.19, 80.19, 1535.15] | empirical log-log slope = 4.003 (theory = 4)
+  r=4, k=1 | T_min(wc=[2.0, 4.0, 8.0, 16.0]) = [0.16, 0.71, 3.12, 10.15] | empirical log-log slope = 2.002 (theory = 2)
+
+=== 3. TWO-POINT SIMULATION CHECK (r=4, k=0, wc=6.0, eps=0.1250) ===
+  Repeated(-wc) abscissa on P1=-5.999, on P2=+0.364 (disjoint!)
+  T= 10.0s | Empirical misclassification/instability rate =  22.5%
+  T= 50.0s | Empirical misclassification/instability rate =  10.0%
+  T=200.0s | Empirical misclassification/instability rate =   0.0%
+Verified general (r, k, j) Vieta-Routh destabilisation for 56 configurations (r=2..7).
+Dynamic compensator m=1 (r=4, k=0, wc=1): max tolerable eps=2.6271 vs static bound=6
+Dynamic compensator m=2 (r=4, k=0, wc=1): max tolerable eps=2.7595 vs static bound=6
+Upper-bound controller check (r=3, k=0): T_min=[  2.29   8.98  46.25 181.26] | slope=2.128 (theory=2)
+Upper-bound controller check (r=4, k=0): T_min=[1.812600e+02 2.784410e+03 4.277336e+04 5.000000e+05] | slope=3.823 (theory=4)
+Upper-bound controller check (r=4, k=1): T_min=[  35.19  104.96  540.59 2118.79] | slope=2.010 (theory=2)
+Girsanov KL quadratic form invariance under T in GL(4): rel_diff = 1.86e-15

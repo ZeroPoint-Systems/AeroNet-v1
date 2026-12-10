@@ -133,6 +133,45 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 
 ASJ
 
+## 2026-12-10 — Phase VIII/IX theorem-source recovery
+
+Recovered the complete Phase VIII and Phase IX research directories from
+AeroNet Antigrav into `research/source_archive/`, excluding only a generated
+Python `__pycache__` file. The source documents, scripts and recorded JSON
+outputs are unedited copies. Every archived file was checked against the
+SHA-256 manifest. Antigrav has no usable Git history; the original path and
+file hashes are the available provenance. The pre-work source archives were
+also re-hashed and match their recorded digests.
+
+Updated the theorem source map to use repository-relative paths and distinguish
+historical claims from results independently checked here. The Phase VIII
+equality counterexample, Phase IX coefficient counterexample, Novikov gap,
+discrete-time gap and missing quadrotor correspondence remain open as recorded.
+No general theorem is certified by this source recovery. Archived verifier
+output was not treated as a fresh run.
+
+Added `scripts/reverify_archived_theorems.py` to rerun selected source routines
+without modifying archived code or its historical output files. The fresh
+Phase VIII/IX run is retained under
+`outputs/theorem_verification/archive_rerun_20261210/`, with dependency
+versions, captured output and checksums. Phase IX checked 56 finite
+`(r,k,j)` matrix cases; selected controller-optimisation, synthetic error-grid
+and coordinate-invariance routines completed. The historical script advertises
+coupled mechanical and aeroelastic tests that are not present in its executed
+functions. Synthetic error-grid calculations assume a Gaussian estimator
+error model and are not trajectory identification experiments. Optimisation
+search results are not exhaustive. These results do not close the existing
+proof gaps or provide physical evidence.
+
+Four supplementary Phase VIII scripts also exited successfully: the SymPy
+characteristic-polynomial expansion, two frequency-response probes and the
+selected SISO co-stabilisation calculation. Their console output is included
+with the main rerun record. These scripts are exploratory and their numerical
+methods have not been independently validated as general nu-gap or robust
+stability solvers.
+
+ASJ
+
 ## 2026-12-10 — recovered aerospace Python subsystem
 
 Recovered the historical `aerospace` source and its eight test modules from
