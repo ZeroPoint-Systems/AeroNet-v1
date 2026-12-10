@@ -37,6 +37,61 @@ existing recorded SITL outputs and unresolved failures.
 
 ASJ
 
+## Native wrench allocator and measured output
+
+Implemented a C++ bounded weighted least-squares allocator over squared rotor
+speeds, with requested/achieved wrench, residual, iteration, convergence and
+saturation fields. Added an executable deterministic quadrotor/hexacopter
+sweep and CSV-derived PNG/SVG figures. The fixed analytical coefficients and
+geometry are synthetic fixtures.
+
+Validation: `cmake --build /tmp/aeronet_cpp_build --parallel 1` passed;
+`ctest --test-dir /tmp/aeronet_cpp_build --output-on-failure` passed 6/6;
+the executable produced 54 commands, all converged, with maximum wrench
+residual 5.49e-9 and no saturation in the prescribed grid. The initial unscaled
+run failed convergence on 36/54 commands and is retained in
+`outputs/native_multirotor/failed_runs/`. The first figure attempt exposed an
+installed Matplotlib API mismatch; the plotting script was corrected and all
+four exports were generated. No flight dynamics or physical validation is
+claimed.
+
+ASJ
+
+## Campus camera framing and clean shutdown
+
+The 14.508 s run in `20261210T174312053912Z` exposed a camera-framing defect:
+284 frames were recorded, but the view was static and did not show the UAV. A
+separate trial used the multi-UAV arena's close camera pose. Its 14.502 s mission
+completed and showed the UAV, but Gazebo required more than the previous 12 s
+shutdown allowance and was killed with status -9. That failed run is preserved
+as `20261210T175420418410Z`; its exact SDF is
+`outputs/rmit_bundoora_twin/camera_trials/world_pose_trial_domain119.sdf`.
+
+Backed up `build_campus_world.py` and `run_rmit_sitl.py` to `/tmp` before
+editing; source and backup SHA-256 values matched (`64604ab7...a5dfd3` and
+`0dd142ec...32a436`). The builder now accepts a static local XYZ/RPY camera
+pose and records it in the world manifest. The Gazebo shutdown wait is 30 s.
+Generated `outputs/rmit_bundoora_twin/generated_v6/` from the retained OSM
+extract. It retains 37 footprints, 934 road/path visual segments, and its SDF
+parses successfully. Every generated world file passes its `SHA256SUMS`.
+
+The follow-up SITL run `20261210T175933500706Z` completed 14.502 s simulated
+in 85.407 s wall time. All seven processes exited zero. It recorded 2,364
+truth rows and 288 camera frames. The 1280x720, 20 fps recording is 14.4 s;
+the UAV is visible with distant building geometry, and the run sidecar verifies.
+This is a better instrumented single-UAV presentation view, not a campus-scale
+or multi-camera visualisation. The image still lacks a telemetry overlay.
+
+Validation commands:
+
+- `python3 -B -c 'import ast; from pathlib import Path; ast.parse(Path("robotics/rmit/build_campus_world.py").read_text()); ast.parse(Path("robotics/rmit/run_rmit_sitl.py").read_text())'` — both edited scripts parsed.
+- `python3 -B robotics/rmit/build_campus_world.py --osm outputs/rmit_bundoora_twin/source/openstreetmap_bundoora.xml --output outputs/rmit_bundoora_twin/generated_v6` — world generated.
+- `gz sdf -k outputs/rmit_bundoora_twin/generated_v6/rmit_bundoora.sdf` — SDF accepted.
+- `source /opt/ros/jazzy/setup.bash && source /tmp/aeronet_ros_build/install/setup.bash && AERONET_CAMPUS_WORLD=outputs/rmit_bundoora_twin/generated_v6/rmit_bundoora.sdf ROS_DOMAIN_ID=120 ROS_LOG_DIR=/tmp/aeronet_camera_final_logs AERONET_CONTROLLER=/tmp/aeronet_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node AERONET_SITL_WALL_TIMEOUT_S=180 python3 robotics/rmit/run_rmit_sitl.py` — 14.502 s simulated; all seven processes exited zero.
+- `cd outputs/rmit_bundoora_twin/generated_v6 && sha256sum -c SHA256SUMS` and `cd outputs/rmit_bundoora_twin/runs/20261210T175933500706Z && sha256sum -c SHA256SUMS` — all listed files verified.
+
+ASJ
+
 ## Recovered aerospace and ROS/Gazebo path
 
 Recovered the Antigrav `aerospace/` package and
