@@ -33,6 +33,8 @@ def test_different_seed_produces_a_different_trajectory():
 
 
 def test_full_run_is_reproducible_from_its_own_written_config(tmp_path):
+    registry_path = REPO_ROOT / "experiments" / "manifests" / "pilot_001.json"
+    registry_before = registry_path.read_bytes()
     output_dir = run(str(PILOT_CONFIG_PATH), output_root=tmp_path)
     assert (output_dir / "config.yaml").exists()
     assert (output_dir / "metadata.json").exists()
@@ -44,6 +46,7 @@ def test_full_run_is_reproducible_from_its_own_written_config(tmp_path):
     original_config = load_config(str(PILOT_CONFIG_PATH))
     rerun_config = load_config(str(rerun_config_path))
     assert run_simulation(original_config)["trajectory"] == run_simulation(rerun_config)["trajectory"]
+    assert registry_path.read_bytes() == registry_before
 
 
 def test_rerunning_the_same_experiment_id_is_refused(tmp_path):

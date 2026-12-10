@@ -17,7 +17,7 @@ then falsification, in research/falsification_tests.md and experiments/adversari
 then physical validation, in hardware/ and experiments/hardware_validation/
 then the papers, in papers/
 
-The software is not permitted to become the specification. If a scientific decision, such as which information metric to use or which fusion rule to trust, has not yet been settled in research/ or theory/, the code says so explicitly, usually by raising NotImplementedError with an explanation, rather than quietly picking something reasonable and moving on.
+The software is not permitted to become the specification. Decisions implemented for the current baseline are recorded with their assumptions and tests; unresolved decisions remain marked as open rather than inferred from the code.
 
 The simulation package
 
@@ -27,7 +27,7 @@ simulation/sensing holds the observation model and noise model. The current mode
 
 simulation/communication holds the packet, the communication graph, the channel, and the packet loss and latency models. Agents never call one another directly. Every message goes through a Packet, and every packet is subject to the graph, then packet loss, then latency, inside Channel. This separation is what allows communication conditions to be varied experimentally without touching agent code.
 
-simulation/estimation holds the Estimator interface and its implementations. ReferenceKalmanFilter is a local only estimator with an analytically checkable behaviour, used to validate the rest of the pipeline. CovarianceIntersectionEstimator is a documented placeholder: distributed estimation with correlated peer estimates is an open, literature dependent decision, not something to be resolved by picking the easiest fusion rule.
+simulation/estimation holds the Estimator interface and its implementations. ReferenceKalmanFilter is a local-only estimator with analytically checkable behaviour. CovarianceIntersectionEstimator implements a random-walk Kalman filter for local observations and covariance-intersection fusion for peer estimates. The CI weight is chosen by a deterministic grid search over [0, 1], minimising covariance trace by default. CI handles unknown cross-correlation conservatively when the input estimates and covariances are consistent. The current runner assumes all estimates refer to the same target state and coordinate frame; delayed and differently framed estimates are not aligned.
 
 The experiments package
 

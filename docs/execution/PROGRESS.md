@@ -133,6 +133,54 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 
 ASJ
 
+## 2026-12-10 — covariance-intersection estimator integration
+
+The repository already contained covariance-intersection Gaussian fusion
+primitives, but `CovarianceIntersectionEstimator` was a stub and the
+experiment configuration accepted only the local reference filter. Replaced
+the stub with a random-walk Kalman estimator for local observations and CI
+peer updates. The estimator validates initial covariance inputs, uses a
+Joseph-form local covariance update, exposes defensive copies and records the
+weight from the last peer fusion. The CI weight minimises trace on a
+deterministic 1,001-point grid by default.
+
+Connected the estimator to configuration validation and the experiment
+runner. Peer fusion is rejected for the local-only reference filter. The
+runner now avoids writing a second manifest into the repository when a test
+or caller supplies a custom output root; the per-run manifest remains beside
+its output. The earlier pilot-manifest side effect was reproduced during
+testing, the baseline manifest was restored, and KD-018 is resolved. A
+regression test checks that custom-root runs leave the tracked manifest
+unchanged.
+
+The estimator model, architecture and software contracts now describe the
+implemented method and its limits. CI assumes input estimates are consistent
+and refer to the same state and frame. Delayed-state alignment, frame
+transforms and inconsistency detection are not implemented (KD-023). No UAV
+flight or asynchronous telemetry result is claimed.
+
+The seeded finite-sample CI check draws 30,000 pairs of correlated Gaussian
+errors and applies the actual CI matrix gains. Its first version failed
+because the independent test used the information weight as a direct mean
+gain; the calculation was corrected and then passed. The first full-suite
+attempt was interrupted at 30% while the new runner test used an unnecessarily
+long inherited configuration. The test configuration was reduced to three
+agents and 0.3 s, then the suite passed:
+`PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:. python3 -m
+pytest -q -p no:cacheprovider tests aeronet2/tests aerospace/tests` → 238
+passed, 1 skipped and 1 expected failure in 28.65 s. The selected estimator,
+runner and determinism tests also passed 20/20. Ruff was unavailable in the
+validation environment (`No module named ruff`); modified Python files passed
+`py_compile`.
+
+Built `aeronet-0.1.0-py3-none-any.whl` (SHA-256
+`5530c36579e505da4320d09b20bf7fef06720470b5d4f716fbb57626ff9161d1`),
+installed it under `/tmp/aeronet-ci-wheel-install`, and imported and exercised
+the estimator from `/tmp`. This verifies packaging and import behaviour, not
+flight performance or general CI consistency.
+
+ASJ
+
 ## 2026-12-10 — Phase VIII/IX theorem-source recovery
 
 Recovered the complete Phase VIII and Phase IX research directories from

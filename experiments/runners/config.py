@@ -86,7 +86,7 @@ class Config:
     source_path: Path
 
 
-_KNOWN_ESTIMATION_METHODS = {"reference_kalman"}
+_KNOWN_ESTIMATION_METHODS = {"reference_kalman", "covariance_intersection"}
 
 
 def load_config(path: str) -> Config:
@@ -179,11 +179,10 @@ def load_config(path: str) -> Config:
         process_noise=process_noise,
     )
 
-    if enable_fusion and method == "reference_kalman":
+    if enable_fusion and method != "covariance_intersection":
         raise ConfigError(
-            "communication.enable_fusion is true, but estimation.method 'reference_kalman' "
-            "does not implement peer fusion. See simulation/estimation/reference_kalman.py "
-            "and simulation/estimation/covariance_intersection.py."
+            "communication.enable_fusion requires estimation.method "
+            "'covariance_intersection'; the selected estimator does not fuse peer estimates."
         )
 
     return Config(

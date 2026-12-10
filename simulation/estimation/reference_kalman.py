@@ -12,8 +12,8 @@ analytically predictable, which is what makes it useful as a reference
 implementation to validate against, before any more elaborate estimator is
 introduced.
 
-It deliberately does not fuse peer estimates. See incorporate_peer_estimate
-below and simulation/estimation/covariance_intersection.py.
+It deliberately does not fuse peer estimates. Use
+`CovarianceIntersectionEstimator` when a configuration enables peer fusion.
 """
 
 from __future__ import annotations
@@ -83,9 +83,8 @@ class ReferenceKalmanFilter:
             "received from other agents are typically correlated with this "
             "agent's own estimate, through shared prior fusion history, and "
             "naively averaging them would understate the fused uncertainty. "
-            "A consistent fusion rule is a literature-dependent decision; see "
-            "simulation/estimation/covariance_intersection.py, which is a "
-            "documented stub pending the estimator literature review."
+            "A peer-fusing estimator is required; use "
+            "CovarianceIntersectionEstimator when peer fusion is configured."
         )
 
     def estimate(self) -> np.ndarray:

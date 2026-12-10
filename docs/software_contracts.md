@@ -34,7 +34,7 @@ Numerical assumptions are documented. Where a modelling choice is not yet settle
 
 Scientific decisions are documented separately from implementation details. Scientific decisions live in research/ and theory/; implementation details live in this docs/ folder and in code comments. A change to a scientific decision, such as which information metric to use, should be made in theory/information_boundary.md first, and only then reflected in code.
 
-If an assumption is not established by literature or experiment, label it ASSUMPTION, not FACT. See simulation/estimation/covariance_intersection.py for the clearest example: it is marked STATUS: LITERATURE-DEPENDENT and raises NotImplementedError rather than offering a plausible but unjustified fusion rule.
+If an assumption is not established by literature or experiment, label it ASSUMPTION, not FACT. Peer fusion uses the documented covariance-intersection baseline; its consistency depends on consistent input estimates and covariances, and its current same-frame, synchronous-state limits are recorded in `simulation/estimation/README.md`.
 
 No machine learning or reinforcement learning at this stage. Not present anywhere in the codebase.
 

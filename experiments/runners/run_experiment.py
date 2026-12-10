@@ -41,10 +41,12 @@ from simulation.core.swarm import Swarm
 from simulation.core.time import SimulationClock
 from simulation.core.world import World
 from simulation.estimation.reference_kalman import ReferenceKalmanFilter
+from simulation.estimation.covariance_intersection import CovarianceIntersectionEstimator
 from simulation.sensing.observation_model import DirectGaussianObservationModel
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SOFTWARE_VERSION = "0.1.0"
+DEFAULT_OUTPUT_ROOT = REPO_ROOT / "experiments" / "raw"
 
 
 def _git_commit() -> str:
@@ -81,7 +83,12 @@ def build_world_and_agents(config: Config, rng_positions: np.random.Generator) -
             low=-config.swarm.spawn_radius, high=config.swarm.spawn_radius, size=2
         )
         position = State2D(x=float(offset[0]), y=float(offset[1]))
-        estimator = ReferenceKalmanFilter(
+        estimator_type = (
+            CovarianceIntersectionEstimator
+            if config.estimation.method == "covariance_intersection"
+            else ReferenceKalmanFilter
+        )
+        estimator = estimator_type(
             initial_mean=np.zeros(2),
             initial_covariance=np.eye(2) * config.estimation.initial_covariance,
             process_noise_covariance=np.eye(2) * config.estimation.process_noise,
@@ -161,11 +168,8 @@ def run_simulation(config: Config) -> Dict[str, Any]:
                 mean = np.array(packet.payload["mean"])
                 covariance = np.array(packet.payload["covariance"])
                 receiver.receive_peer_estimate(packet.sender_id, mean, covariance)
-            # If fusion is disabled, the packet has still been generated,
-            # subjected to loss and latency, and delivered. Its content is
-            # simply not incorporated into the estimator. This exercises
-            # the full communication pipeline honestly, without pretending
-            # that an unresolved fusion rule has been chosen.
+            # If fusion is disabled, packets still traverse the configured
+            # channel but their estimates are not incorporated.
 
         for agent in world.swarm.active_agents():
             error = position_error(agent.estimate, world.true_target_state.as_array())
@@ -224,13 +228,21 @@ def _write_csv(path: Path, rows: List[Dict[str, Any]]) -> None:
         writer.writerows(rows)
 
 
-def run(config_path: str, output_root: Path = REPO_ROOT / "experiments" / "raw") -> Path:
+def run(
+    config_path: str,
+    output_root: Path = DEFAULT_OUTPUT_ROOT,
+    *,
+    manifest_registry: Path | None = None,
+) -> Path:
     """Run one experiment end to end and write its complete record.
 
-    Raises FileExistsError if the experiment ID has already been used,
-    since raw experimental output is immutable and must never be
-    overwritten. Raises ConfigError, from experiments.runners.config, if
-    the configuration file is invalid.
+    A per-run manifest is always written beside its data. By default, a
+    second manifest is registered under experiments/manifests/ only when
+    using the standard output root. Set `manifest_registry` to write that
+    registry entry elsewhere. Custom output roots do not mutate the source
+    tree unless a registry path is explicitly supplied.
+
+    Raises FileExistsError if the experiment ID already has raw output.
     """
     config = load_config(config_path)
     output_dir = Path(output_root) / config.experiment.id
@@ -283,9 +295,13 @@ def run(config_path: str, output_root: Path = REPO_ROOT / "experiments" / "raw")
     }
     (output_dir / "manifest.json").write_text(json.dumps(manifest, indent=2))
 
-    manifests_dir = REPO_ROOT / "experiments" / "manifests"
-    manifests_dir.mkdir(parents=True, exist_ok=True)
-    (manifests_dir / f"{config.experiment.id}.json").write_text(json.dumps(manifest, indent=2))
+    if manifest_registry is None and Path(output_root).resolve() == DEFAULT_OUTPUT_ROOT.resolve():
+        manifest_registry = REPO_ROOT / "experiments" / "manifests"
+    if manifest_registry is not None:
+        manifest_registry.mkdir(parents=True, exist_ok=True)
+        (manifest_registry / f"{config.experiment.id}.json").write_text(
+            json.dumps(manifest, indent=2)
+        )
 
     return output_dir
 

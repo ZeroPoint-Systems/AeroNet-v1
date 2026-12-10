@@ -40,8 +40,8 @@ class Estimator(Protocol):
         silently produce an overconfident fused uncertainty. Implementations
         must either use a fusion rule whose consistency properties are
         established in the literature, or must refuse to fuse and say so
-        explicitly, rather than default to a plain average. See
-        simulation/estimation/covariance_intersection.py.
+        explicitly, rather than default to a plain average. The current
+        peer-fusing implementation is covariance intersection.
         """
         ...
 
