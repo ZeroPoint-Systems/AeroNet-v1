@@ -623,3 +623,34 @@ under `outputs/rmit_bundoora_twin/`; EXP-RMIT-001, TV-030 and KD-028/029 record
 the scope and unresolved limitations.
 
 ASJ
+
+## 2026-12-11 — Native fixed-wing dynamics foundation
+
+Implemented a native C++ six-degree-of-freedom fixed-wing model in
+`simulation/cpp/core/`. It uses body-forward/right/down axes, NED position,
+body-to-NED quaternion attitude, rigid-body force and moment equations, a
+coefficient-based lift/drag model with a bounded post-stall branch,
+rate/control-surface aerodynamic terms, first-order surface and throttle
+response, wind-relative airspeed, and RK4 integration. Parameters and units
+are explicit in the public header.
+
+The model was exercised by deterministic unit cases for level trim, quaternion
+normalisation, post-stall response, headwind airspeed/drag, actuator response,
+propulsive acceleration, pitch response and invalid inputs. A clean out-of-source
+CMake build completed and CTest passed 6/6 targets. The same clean test run
+exposed a pre-existing allocator-test sign expectation inconsistent with the
+model's `r × T` convention; the original test was backed up, the expectation
+corrected, and the full suite then passed. Commands: `cmake -S
+simulation/cpp/core -B /tmp/aeronet_core_fixedwing_build
+-DAERONET_CORE_BUILD_TESTS=ON -DAERONET_CORE_BUILD_TOOLS=ON`; `cmake --build
+/tmp/aeronet_core_fixedwing_build -j2`; `ctest --test-dir
+/tmp/aeronet_core_fixedwing_build --output-on-failure`.
+
+The parameter set used in tests is synthetic. No calibrated aircraft parameters,
+airframe-specific trim schedule, closed-loop mission, Gazebo integration,
+independent reference comparison or physical measurements are included. This is
+a tested low-order model foundation, not a high-fidelity or validated aircraft
+model. Dedicated mission execution and scientific telemetry/figures remain
+outstanding.
+
+ASJ

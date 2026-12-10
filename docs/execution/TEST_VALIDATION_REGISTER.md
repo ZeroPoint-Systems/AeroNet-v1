@@ -42,3 +42,5 @@ Passing software tests do not establish physical-model validity or theorem corre
 [DATE: YYYY-MM-DD]
 
 ASJ
+
+| TV-034 | Native fixed-wing coefficient model | Build model in clean out-of-source CMake tree; deterministic checks for trim, attitude normalisation, post-stall branch, headwind airspeed/drag, actuator lag, propulsive acceleration, pitch response and invalid input; run all registered core tests | `cmake -S simulation/cpp/core -B /tmp/aeronet_core_fixedwing_build -DAERONET_CORE_BUILD_TESTS=ON -DAERONET_CORE_BUILD_TOOLS=ON`; `cmake --build /tmp/aeronet_core_fixedwing_build -j2`; `ctest --test-dir /tmp/aeronet_core_fixedwing_build --output-on-failure` → 6/6 passed after correcting the backed-up allocator roll-sign assertion | Model implemented, built and software-tested with synthetic parameters. No fixed-wing mission, Gazebo/ROS integration, independent model comparison or physical validation |

@@ -27,6 +27,7 @@ set(AERONET_CORE_SOURCES
     src/eigen_integrators_estimation.cpp
     src/multirotor.cpp
     src/multirotor_allocator.cpp
+    src/fixed_wing.cpp
 )
 
 add_library(aeronet_core STATIC ${AERONET_CORE_SOURCES})
@@ -69,6 +70,10 @@ add_test(NAME MultirotorModelTests COMMAND test_multirotor)
 add_executable(test_multirotor_allocator tests/test_multirotor_allocator.cpp)
 target_link_libraries(test_multirotor_allocator PRIVATE aeronet_core)
 add_test(NAME MultirotorAllocatorTests COMMAND test_multirotor_allocator)
+
+add_executable(test_fixed_wing_model tests/test_fixed_wing_model.cpp)
+target_link_libraries(test_fixed_wing_model PRIVATE aeronet_core)
+add_test(NAME FixedWingModelTests COMMAND test_fixed_wing_model)
 endif()
 
 if(AERONET_CORE_BUILD_TOOLS)

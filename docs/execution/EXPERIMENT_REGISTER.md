@@ -38,3 +38,5 @@ success/failure counts and analysis.
 [DATE: YYYY-MM-DD]
 
 ASJ
+
+| EXP-FW-001 | Does the native coefficient model implement internally consistent fixed-wing force, moment and actuator response for selected deterministic cases? | For a synthetic level-trim parameter set, zero control preserves level flight; lift balances weight; positive angle of attack enters the post-stall branch; headwind changes relative airspeed; actuator states approach commands with the configured time constants | Deterministic unit cases; synthetic mass, inertia, aerodynamic coefficients and propulsion; dt 1 ms to 5 ms; no random seeds | State, airspeed, angle of attack, lift/drag coefficients, force/moment, surface states, throttle and invalid-input rejection | Unit-test assertions and full core test status; a mission-level trajectory, baselines, trial count justification and scientific plots are not yet available | Implemented and exercised as a software test only. This is not a completed aircraft mission experiment or fidelity validation; calibrated parameters and independent reference data remain outstanding |

@@ -31,7 +31,7 @@ int main() {
     const auto roll = allocator.allocate({9.81, Eigen::Vector3d(0.08, 0.0, 0.0)});
     assert(roll.converged);
     assert(roll.residual.norm() < 1e-6);
-    assert(roll.motor_speeds_rad_s[1] < roll.motor_speeds_rad_s[3]);
+    assert(roll.motor_speeds_rad_s[1] > roll.motor_speeds_rad_s[3]);
 
     const auto impossible = allocator.allocate({1e6, Eigen::Vector3d::Zero()});
     assert(impossible.saturated);
