@@ -73,7 +73,7 @@ def continuous_kl(A0: np.ndarray, A1: np.ndarray, Q: np.ndarray, P_path: List[np
     vals = np.array([float(np.trace(W @ P)) for P in P_path])
     # ``trapezoid`` is the current NumPy spelling (2.x); ``trapz`` supports
     # the project's NumPy 1.26 minimum without changing the quadrature rule.
-    integrate = getattr(np, "trapezoid", np.trapz)
+    integrate = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
     return 0.5 * float(integrate(vals, dx=dt))
 
 

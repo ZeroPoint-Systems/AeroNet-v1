@@ -6,6 +6,8 @@ AeroNet investigates how sensing, communication and motion affect decentralised 
 
 - `aeronet2/` implements linear Gaussian estimation, communication policies, covariance fusion and seeded simulation experiments.
 - `aeronet_research/` and `aeronet_research_v1/` preserve earlier Python research simulators.
+- `python/` contains the recovered assurance, control and information-analysis package; its Python distribution is installed separately from the root simulator.
+- `core/` and `c_kernels/` contain the C++20 numerical core and C17 kernels.
 - `aerospace/` contains rigid-body and multirotor models, actuator and sensor models, geometric control and an error-state MEKF.
 - `robotics/` contains the ROS 2 flight-control package, Gazebo worlds and SITL runners.
 - `simulation/`, `experiments/` and `analysis/` contain the original simulation, experiment and analysis code.
@@ -32,6 +34,8 @@ For the discrete-time symbolic and numerical check, install NumPy and SymPy, the
 ```sh
 python scripts/verify_discrete_time_theorem.py --output /tmp/aeronet-discrete-time-check
 ```
+
+Install the recovered package with `python -m pip install -e ./python`. Run its tests from the repository root with `PYTHONPATH=python python -m pytest tests/test_aeronet_suite.py tests/test_verify_core.py`. The complete repository Python suite is `PYTHONPATH=python:aeronet2/src:. python -m pytest tests aeronet2/tests aerospace/tests`. Build the standalone native checks with C17 and C++20 compilers; the full CMake build also requires CMake 3.20 and Eigen 3.4.
 
 ROS 2 and Gazebo have separate dependencies. See `robotics/` before building or running those components. The archived SITL outputs can be analysed with their included scripts without rerunning Gazebo.
 

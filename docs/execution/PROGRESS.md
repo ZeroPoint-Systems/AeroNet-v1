@@ -133,6 +133,24 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 
 ASJ
 
+## 2026-12-10 — recovered Antigrav analysis and native core
+
+Recovered the Antigrav Python analysis/verification package, experiment
+drivers, C17 kernels and C++20 core into top-level source locations. Removed
+the duplicate Python source snapshot from the visualisation evidence; updated
+its provenance and regenerated its checksum list. Added the recovered tests and
+two verification/audit scripts. The Python package builds a wheel
+(`aeronet_core-1.0.0-py3-none-any.whl`, SHA-256
+`0e30d96515a557e6df8e662102b84368879aedecc7e6eaf4e0f4833678318243`).
+
+Validation: combined repository suite → 289 passed, 3 skipped, 1 expected
+failure; recovered package tests → 51 passed, 2 skipped. The skips are native
+bridge checks requiring built binaries. Standalone C17 and C++20 test programs
+were compiled and passed. Full CMake build was unavailable because CMake and
+Eigen are absent. No aircraft or physical validation is implied.
+
+ASJ
+
 ## 2026-12-10 — repository structure and Antigrav evidence
 
 Removed empty paper, competition, algorithm and subsystem templates; reduced the root guide and corrected stale package instructions. Recovered Antigrav Gazebo campaign data and recordings, plus its figures, GIFs, summaries and generator source snapshot. Sanitised workstation paths and verified output checksums. Python suite: 238 passed, 1 skipped, 1 expected failure. Gazebo, ROS 2 and physical tests were not run.
