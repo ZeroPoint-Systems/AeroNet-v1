@@ -1,0 +1,2 @@
+[INFO] [1796744952.962684301] [aeronet_se3_flight_controller]: AeroNet SE(3) node ready (ns=/, mass=0.792, multi_agent=false)
+[INFO] [1796744979.239616372] [rclcpp]: signal_handler(SIGINT/SIGTERM)

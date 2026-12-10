@@ -38,4 +38,4 @@ Where `S` = sensing quality, `C` = communication capacity, `G` = geometry, `N` =
 
 ## Relationship to falsification tests
 Cross-reference each property/claim above with the corresponding test in
-`research/falsification_tests.md`.
+the alternatives listed here; no preregistered falsification campaign has been run.

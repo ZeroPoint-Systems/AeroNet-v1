@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 124, in <module>
+    main()
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 116, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 924, in _spin_once_impl
+    handler()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 270, in __call__
+    self._execute_coroutine_step(self._handler)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 600, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 488, in _execute
+    await await_or_execute(sub.callback, *msg_tuple)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 116, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 76, in on_pose
+    self.estimator.update_mocap_pose(
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py", line 141, in update_mocap_pose
+    self._inject_and_joseph_update(H, y, Rm)
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py", line 112, in _inject_and_joseph_update
+    if np.linalg.det(self.R) < 0:
+       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/numpy/linalg/linalg.py", line 2181, in det
+    r = r.astype(result_t, copy=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

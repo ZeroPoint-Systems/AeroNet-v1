@@ -1,0 +1,17 @@
+{
+  "campaign_id": "campaign_c_heterogeneous_4agent",
+  "num_agents": 4,
+  "T_sim": 14.0,
+  "min_separation_m": 2.0920824514235457,
+  "collision_steps": 0,
+  "tasks_completed": 4,
+  "deadlines_met": 4,
+  "mission_success": true,
+  "video": {
+    "mp4_path": "video/full_simulation.mp4",
+    "duration_s": 13.95,
+    "size_bytes": 346312,
+    "fps": 20,
+    "frames": 279
+  }
+}

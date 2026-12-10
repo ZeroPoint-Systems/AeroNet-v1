@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 10, in <module>
+    from aerospace.estimation.mekf_se3 import MultiplicativeEKF15
+ModuleNotFoundError: No module named 'aerospace'

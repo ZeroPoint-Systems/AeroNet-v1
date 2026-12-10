@@ -33,6 +33,9 @@ experiments/raw/**/*.h5
 simulation/runs/
 *.mp4
 *.avi
+# Retained, source-linked project evidence is versioned under outputs/.
+!outputs/**/*.mp4
+!outputs/**/*.avi
 
 # Build artefacts
 build/

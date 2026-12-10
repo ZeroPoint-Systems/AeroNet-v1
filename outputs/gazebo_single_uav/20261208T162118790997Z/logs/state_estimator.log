@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_baro_install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 7, in <module>
+    from rclpy.node import Node
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 42, in <module>
+    from rcl_interfaces.srv import ListParameters
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rcl_interfaces/srv/__init__.py", line 21, in <module>
+    from rcl_interfaces.srv._set_logger_levels import SetLoggerLevels  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

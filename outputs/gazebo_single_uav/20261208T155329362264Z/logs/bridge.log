@@ -1,0 +1,6 @@
+[INFO] [1796745211.313294694] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aeronet/odom (gz.msgs.Odometry) -> /aeronet/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1796745211.324104874] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aeronet/imu/ideal (gz.msgs.IMU) -> /aeronet/imu/ideal (sensor_msgs/msg/Imu)] (Lazy 0)
+[INFO] [1796745211.333684290] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/aeronet/command/motor_speed (actuator_msgs/msg/Actuators) -> /aeronet/command/motor_speed (gz.msgs.Actuators)] (Lazy 0)
+[INFO] [1796745211.340321569] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aeronet/arena_cam/image (gz.msgs.Image) -> /aeronet/arena_cam/image (sensor_msgs/msg/Image)] (Lazy 0)
+[INFO] [1796745211.346495317] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1796745213.186530052] [ros_gz_bridge]: Passing message from ROS actuator_msgs/msg/Actuators to Gazebo gz.msgs.Actuators (showing msg only once per type)

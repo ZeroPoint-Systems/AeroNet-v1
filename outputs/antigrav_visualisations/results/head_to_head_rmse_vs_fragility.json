@@ -1,0 +1,132 @@
+{
+  "records": [
+    {
+      "omega_c": 2.0,
+      "horizon_T": 4.0,
+      "unconstrained_survival_rate": 0.76,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7057582400189476,
+      "mean_open_loop_rmse_kinematic": 0.7017987795789505
+    },
+    {
+      "omega_c": 2.0,
+      "horizon_T": 12.0,
+      "unconstrained_survival_rate": 1.0,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7016318146658465,
+      "mean_open_loop_rmse_kinematic": 0.701230584026078
+    },
+    {
+      "omega_c": 2.0,
+      "horizon_T": 30.0,
+      "unconstrained_survival_rate": 1.0,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7014019593260171,
+      "mean_open_loop_rmse_kinematic": 0.7011596538896856
+    },
+    {
+      "omega_c": 2.0,
+      "horizon_T": 75.0,
+      "unconstrained_survival_rate": 1.0,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7011203674487199,
+      "mean_open_loop_rmse_kinematic": 0.7011114536108116
+    },
+    {
+      "omega_c": 4.0,
+      "horizon_T": 4.0,
+      "unconstrained_survival_rate": 0.76,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7063976058661464,
+      "mean_open_loop_rmse_kinematic": 0.7019752172112913
+    },
+    {
+      "omega_c": 4.0,
+      "horizon_T": 12.0,
+      "unconstrained_survival_rate": 0.84,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7017815378231081,
+      "mean_open_loop_rmse_kinematic": 0.7012971702275894
+    },
+    {
+      "omega_c": 4.0,
+      "horizon_T": 30.0,
+      "unconstrained_survival_rate": 1.0,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.701235107168318,
+      "mean_open_loop_rmse_kinematic": 0.7011175382141468
+    },
+    {
+      "omega_c": 4.0,
+      "horizon_T": 75.0,
+      "unconstrained_survival_rate": 1.0,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7011021504708838,
+      "mean_open_loop_rmse_kinematic": 0.7011090982585726
+    },
+    {
+      "omega_c": 6.0,
+      "horizon_T": 4.0,
+      "unconstrained_survival_rate": 0.64,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7062465304854354,
+      "mean_open_loop_rmse_kinematic": 0.7022614654439776
+    },
+    {
+      "omega_c": 6.0,
+      "horizon_T": 12.0,
+      "unconstrained_survival_rate": 0.72,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7017050320449605,
+      "mean_open_loop_rmse_kinematic": 0.7011945951318029
+    },
+    {
+      "omega_c": 6.0,
+      "horizon_T": 30.0,
+      "unconstrained_survival_rate": 0.88,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7013362352551704,
+      "mean_open_loop_rmse_kinematic": 0.7011425992533397
+    },
+    {
+      "omega_c": 6.0,
+      "horizon_T": 75.0,
+      "unconstrained_survival_rate": 0.92,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7011775812835725,
+      "mean_open_loop_rmse_kinematic": 0.7011183411473205
+    },
+    {
+      "omega_c": 8.0,
+      "horizon_T": 4.0,
+      "unconstrained_survival_rate": 0.52,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7054748116047562,
+      "mean_open_loop_rmse_kinematic": 0.7018628323760193
+    },
+    {
+      "omega_c": 8.0,
+      "horizon_T": 12.0,
+      "unconstrained_survival_rate": 0.48,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7015509955184439,
+      "mean_open_loop_rmse_kinematic": 0.7012302431334239
+    },
+    {
+      "omega_c": 8.0,
+      "horizon_T": 30.0,
+      "unconstrained_survival_rate": 0.76,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7013541882326777,
+      "mean_open_loop_rmse_kinematic": 0.7011591108451762
+    },
+    {
+      "omega_c": 8.0,
+      "horizon_T": 75.0,
+      "unconstrained_survival_rate": 0.8,
+      "kinematics_locked_survival_rate": 1.0,
+      "mean_open_loop_rmse_unconstrained": 0.7012046128199452,
+      "mean_open_loop_rmse_kinematic": 0.7010999634942359
+    }
+  ]
+}

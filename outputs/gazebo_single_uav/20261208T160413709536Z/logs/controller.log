@@ -1,0 +1,3 @@
+[INFO] [1796745853.806136850] [aeronet_se3_flight_controller]: AeroNet SE(3) node ready (ns=/, mass=0.792, multi_agent=false)
+[WARN] [1796745854.350286929] [aeronet_se3_flight_controller]: New publisher discovered on topic '/aeronet/imu', offering incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1796745879.004497344] [rclcpp]: signal_handler(SIGINT/SIGTERM)

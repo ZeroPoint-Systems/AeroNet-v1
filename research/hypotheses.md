@@ -16,7 +16,7 @@ Evidence against H1. Performance changes smoothly with no reproducible transitio
 
 Rationale. LITERATURE REQUIRED, to be completed once literature_review.md has established what is already known about thresholds and transitions in cooperative estimation and multi agent observability.
 
-Independent variables. The information conditions being varied, drawn from sensing quality, communication capacity, geometry and agent availability, with exact levels fixed in experimental_protocol.md.
+Independent variables. The information conditions being varied, drawn from sensing quality, communication capacity, geometry and agent availability, but no confirmatory protocol has been registered.
 
 Dependent variables. Collective estimation error and estimation uncertainty, measured against ground truth, with the exact primary metric fixed in variables.md.
 
@@ -26,7 +26,7 @@ Expected observation. A repeatable, statistically distinguishable transition reg
 
 Falsifying observation. No repeatable transition is found, or performance declines smoothly and continuously across the full range of conditions tested, with no narrow transition region.
 
-Required experiment. The phenomenon test described in experimental_protocol.md, prior to any adaptive controller being introduced.
+Required experiment. Not yet specified in a preregistered protocol.
 
 Analysis method. Boundary estimation as set out in analysis/boundary_estimation, including a statistical test for sharpness of transition rather than a purely visual judgement.
 
@@ -46,7 +46,7 @@ Expected observation. Statistically significant interaction terms in the analysi
 
 Falsifying observation. The four factors affect the boundary independently and additively, with no meaningful interaction terms, in which case the boundary can be treated as separable.
 
-Required experiment. A factorial sweep across the four principal factors, as set out in experimental_protocol.md.
+Required experiment. A factorial sweep across the four principal factors, No preregistered protocol is available for this experiment.
 
 Analysis method. Regression with interaction terms, as set out in analysis/statistics.
 
@@ -64,11 +64,11 @@ Predicted relationship. A monotonic increase in instability as information avail
 
 Expected observation. A consistent direction of effect across repeated trials as each information source is degraded in turn.
 
-Falsifying observation. Reducing information availability does not increase instability, or the observed increase in instability can be fully explained by connectivity loss alone, which is addressed directly under the alternative explanations in falsification_tests.md.
+Falsifying observation. Reducing information availability does not increase instability, or the observed increase in instability can be fully explained by connectivity loss alone, which remains an alternative explanation to test.
 
-Required experiment. Sensing degradation and communication degradation experiments, as set out in experimental_protocol.md.
+Required experiment. Sensing degradation and communication degradation experiments, No preregistered protocol is available for this experiment.
 
-Analysis method. As for H1, together with the specific alternative explanation test described in falsification_tests.md.
+Analysis method. As for H1, together with the corresponding alternative explanation, which remains untested.
 
 H4, physical configuration affects future information
 
@@ -86,7 +86,7 @@ Expected observation. A measurable improvement in the information metric followi
 
 Falsifying observation. Reconfiguration produces no measurable improvement in information availability beyond that of random movement of equal cost, or the movement cost exceeds any benefit under all conditions tested.
 
-Required experiment. Geometry variation experiments, as set out in experimental_protocol.md.
+Required experiment. Geometry variation experiments, No preregistered protocol is available for this experiment.
 
 Analysis method. Comparison of information gain per unit movement cost across geometries, as set out in analysis/metrics.
 
@@ -106,7 +106,7 @@ Expected observation. The local detector's assessment correlates meaningfully wi
 
 Falsifying observation. The local controller cannot distinguish deteriorating from stable conditions using only locally available information, or can only do so with a detection latency too long to allow useful action.
 
-Required experiment. A detection accuracy and latency study, prior to full closed loop control experiments, as set out in experimental_protocol.md.
+Required experiment. A detection accuracy and latency study, prior to full closed loop control experiments, No preregistered protocol is available for this experiment.
 
 Analysis method. Signal detection style analysis, as set out in analysis/metrics and analysis/statistics.
 
@@ -126,7 +126,7 @@ Expected observation. A statistically significant difference between the two est
 
 Falsifying observation. The adaptive controller reduces average error at fixed conditions but does not shift the estimated boundary relative to the best matched static baseline, or the boundary shift disappears once the strongest available baseline is used for comparison.
 
-Required experiment. The boundary shift experiment, as set out in experimental_protocol.md, following the phenomenon test and baseline experiments.
+Required experiment. The boundary shift experiment, No preregistered protocol is available for this experiment, following the phenomenon test and baseline experiments.
 
 Analysis method. Boundary estimation and comparison, as set out in analysis/boundary_estimation, with the two possibilities, a genuine boundary shift against an average performance improvement, explicitly distinguished as described in the AeroNet controller documentation.
 
@@ -144,11 +144,11 @@ Predicted relationship. A systematic, ideally monotonic, relationship between N 
 
 Expected observation. A consistent trend in boundary location across the tested values of N, replicated across independent runs.
 
-Falsifying observation. No consistent relationship between N and the boundary location, or the relationship is dominated by finite size artefacts that disappear at larger N, which is addressed directly in falsification_tests.md.
+Falsifying observation. No consistent relationship between N and the boundary location, or the relationship is dominated by finite size artefacts that disappear at larger N, which remains untested.
 
-Required experiment. The swarm size scaling experiment, as set out in experimental_protocol.md.
+Required experiment. The swarm size scaling experiment, No preregistered protocol is available for this experiment.
 
-Analysis method. Scaling analysis, as set out in analysis/scaling_analysis and theory/scaling_model.md.
+Analysis method. Scaling analysis, as set out in the retained aggregate summary in outputs/campaign_f_population_scaling; raw trial data are absent.
 
 H8, the phenomenon is not merely an RF artefact
 

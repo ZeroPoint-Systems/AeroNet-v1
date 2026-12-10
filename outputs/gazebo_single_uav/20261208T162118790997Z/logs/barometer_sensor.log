@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_baro_install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 7, in <module>
+    from sensor_msgs.msg import FluidPressure
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/sensor_msgs/msg/__init__.py", line 2, in <module>
+    from sensor_msgs.msg._camera_info import CameraInfo  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

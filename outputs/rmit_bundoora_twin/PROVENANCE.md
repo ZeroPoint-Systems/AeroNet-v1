@@ -39,3 +39,5 @@ and `analysis/` respectively. XML and mesh-path checks passed, but Gazebo
 resource loading remains pending.
 
 ASJ
+
+A supplementary bridge log in `campaigns/sensor_noise_seed_sweep_20261210/recovered_process_logs/` differs from the run's recorded bridge log and is retained as separate process evidence. `diagnostics/recovered_frame4.png` is an additional Gazebo camera image; its relation to the archived flight video is unverified and it was not used in the analysis.

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_baro_install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 9, in <module>
+    from sensor_msgs.msg import Imu
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/sensor_msgs/msg/__init__.py", line 7, in <module>
+    from sensor_msgs.msg._image import Image  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1128, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1187, in get_data
+KeyboardInterrupt

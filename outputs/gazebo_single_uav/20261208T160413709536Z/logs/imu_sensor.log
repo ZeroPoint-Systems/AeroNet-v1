@@ -1,0 +1,1 @@
+[WARN] [1796745854.364816458] [aeronet_imu_sensor]: New subscription discovered on topic '/aeronet/imu', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY

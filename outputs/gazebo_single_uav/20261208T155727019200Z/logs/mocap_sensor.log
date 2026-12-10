@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 4, in <module>
+    import rclpy
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 49, in <module>
+    from rclpy.signals import install_signal_handlers
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/signals.py", line 16, in <module>
+    from rclpy.guard_condition import GuardCondition
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/guard_condition.py", line 16, in <module>
+    from rclpy.utilities import get_default_context
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1128, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1183, in get_data
+KeyboardInterrupt

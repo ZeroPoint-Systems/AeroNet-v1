@@ -133,6 +133,12 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 
 ASJ
 
+## 2026-12-10 — repository structure and Antigrav evidence
+
+Removed empty paper, competition, algorithm and subsystem templates; reduced the root guide and corrected stale package instructions. Recovered Antigrav Gazebo campaign data and recordings, plus its figures, GIFs, summaries and generator source snapshot. Sanitised workstation paths and verified output checksums. Python suite: 238 passed, 1 skipped, 1 expected failure. Gazebo, ROS 2 and physical tests were not run.
+
+ASJ
+
 ## 2026-12-10 — RMIT robotics recovery and data review
 
 Recovered the canonical RMIT capture, world-builder, analysis and campaign

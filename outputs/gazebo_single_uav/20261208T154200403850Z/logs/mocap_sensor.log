@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_nav_install2/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 9, in <module>
+    from aerospace.rigid_body.so3_se3 import exp_so3, quat_to_rotmat, rotmat_to_quat
+ModuleNotFoundError: No module named 'aerospace'

@@ -1,0 +1,6 @@
+campaign: C
+num_agents: 4
+T_sim: 14.0
+packet_loss: 0.05
+delay_s: 0.04
+df_t2: true

@@ -1,0 +1,17 @@
+{
+  "campaign_id": "campaign_d_blackout_degradation",
+  "num_agents": 4,
+  "T_sim": 14.0,
+  "min_separation_m": 2.9753939787740453,
+  "collision_steps": 0,
+  "tasks_completed": 4,
+  "deadlines_met": 4,
+  "mission_success": true,
+  "video": {
+    "mp4_path": "video/full_simulation.mp4",
+    "duration_s": 13.95,
+    "size_bytes": 370762,
+    "fps": 20,
+    "frames": 279
+  }
+}

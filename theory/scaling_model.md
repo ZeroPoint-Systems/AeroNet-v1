@@ -12,5 +12,4 @@ become one of the scientifically most important parts of AeroNet.
 - At what `N` (if any) do finite-size effects dominate?
 
 ## Relationship to falsification tests
-Cross-reference with FT5 ("boundary is a finite-size effect"), FT6, and FT7 in
-`research/falsification_tests.md`.
+A retained summary at `outputs/campaign_f_population_scaling/results/results.json` reports simulations at six population sizes. It contains no raw trial data, and its results are exploratory; a confirmatory scaling protocol has not been registered.

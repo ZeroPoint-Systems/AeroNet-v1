@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "num_agents": 2,
+      "wall_time_s": 0.1405,
+      "min_separation_m": 1.9464,
+      "collision_steps": 0,
+      "deadlines_met": 2
+    },
+    {
+      "num_agents": 4,
+      "wall_time_s": 0.417,
+      "min_separation_m": 2.1614,
+      "collision_steps": 0,
+      "deadlines_met": 4
+    },
+    {
+      "num_agents": 8,
+      "wall_time_s": 1.7612,
+      "min_separation_m": 1.6159,
+      "collision_steps": 0,
+      "deadlines_met": 6
+    },
+    {
+      "num_agents": 16,
+      "wall_time_s": 4.6264,
+      "min_separation_m": 1.7129,
+      "collision_steps": 0,
+      "deadlines_met": 10
+    },
+    {
+      "num_agents": 32,
+      "wall_time_s": 10.927,
+      "min_separation_m": 1.5401,
+      "collision_steps": 0,
+      "deadlines_met": 0
+    },
+    {
+      "num_agents": 64,
+      "wall_time_s": 30.2287,
+      "min_separation_m": 1.3579,
+      "collision_steps": 0,
+      "deadlines_met": 0
+    }
+  ]
+}

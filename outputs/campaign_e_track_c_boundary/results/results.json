@@ -1,0 +1,64 @@
+{
+  "records": [
+    {
+      "delay_s": 0.02,
+      "df_t2_inflation": false,
+      "collision_rate": 1.0,
+      "mean_min_sep_m": 0.11023156362148659
+    },
+    {
+      "delay_s": 0.02,
+      "df_t2_inflation": true,
+      "collision_rate": 0.0,
+      "mean_min_sep_m": 1.9992455878469015
+    },
+    {
+      "delay_s": 0.08,
+      "df_t2_inflation": false,
+      "collision_rate": 1.0,
+      "mean_min_sep_m": 0.07745524559316128
+    },
+    {
+      "delay_s": 0.08,
+      "df_t2_inflation": true,
+      "collision_rate": 0.0,
+      "mean_min_sep_m": 2.4725631316545567
+    },
+    {
+      "delay_s": 0.2,
+      "df_t2_inflation": false,
+      "collision_rate": 1.0,
+      "mean_min_sep_m": 0.05806220668815175
+    },
+    {
+      "delay_s": 0.2,
+      "df_t2_inflation": true,
+      "collision_rate": 0.0,
+      "mean_min_sep_m": 3.146739030849893
+    },
+    {
+      "delay_s": 0.45,
+      "df_t2_inflation": false,
+      "collision_rate": 1.0,
+      "mean_min_sep_m": 0.050078333273939166
+    },
+    {
+      "delay_s": 0.45,
+      "df_t2_inflation": true,
+      "collision_rate": 0.0,
+      "mean_min_sep_m": 4.356306480236309
+    },
+    {
+      "delay_s": 0.8,
+      "df_t2_inflation": false,
+      "collision_rate": 1.0,
+      "mean_min_sep_m": 0.05477641974277944
+    },
+    {
+      "delay_s": 0.8,
+      "df_t2_inflation": true,
+      "collision_rate": 0.0,
+      "mean_min_sep_m": 4.046016188749682
+    }
+  ]
+}
