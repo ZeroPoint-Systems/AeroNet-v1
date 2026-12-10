@@ -1,0 +1,59 @@
+{
+  "command_profile": [
+    [
+      0.002,
+      0.0
+    ],
+    [
+      0.202,
+      350.0
+    ],
+    [
+      0.402,
+      450.0
+    ],
+    [
+      0.6020000000000001,
+      250.0
+    ],
+    [
+      0.802,
+      0.0
+    ]
+  ],
+  "comparison": "Gazebo joint-state motor step replayed through the Python exact-ZOH motor-speed equation",
+  "evidence_level": "simulated",
+  "rotor_velocity_slowdown_sim": 10.0,
+  "rotors": {
+    "0": {
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 19.031606880124627,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 2.6854147209335895,
+      "raw_joint_vs_command_rmse_radps": 241.0525318336674,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 50.62352845138983
+    },
+    "1": {
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 19.031606880124627,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 2.6854147209335895,
+      "raw_joint_vs_command_rmse_radps": 241.0525318336674,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 50.62352845138983
+    },
+    "2": {
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 19.031606880124627,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 2.6854147209335895,
+      "raw_joint_vs_command_rmse_radps": 241.0525318336674,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 50.62352845138983
+    },
+    "3": {
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 19.031606880124627,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 2.6854147209335895,
+      "raw_joint_vs_command_rmse_radps": 241.0525318336674,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 50.62352845138983
+    }
+  },
+  "tau_down_s": 0.02,
+  "tau_up_s": 0.02
+}

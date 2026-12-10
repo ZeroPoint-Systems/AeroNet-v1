@@ -1,0 +1,242 @@
+[
+  {
+    "altitude_range_m": [
+      1.16034343799172,
+      1.201165010842882
+    ],
+    "dt_s": 0.01,
+    "final_position_error_m": 0.000443020619148313,
+    "max_position_error_m": 0.08955763709205107,
+    "max_tilt_rad": 0.6014526972611666,
+    "position_rmse_m": 0.0424281371999672,
+    "sample_count": 301,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "calm",
+    "wind_enu_mps": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1600916961224836,
+      1.2012366863132022
+    ],
+    "dt_s": 0.005,
+    "final_position_error_m": 0.0003976021578495684,
+    "max_position_error_m": 0.08637508365750171,
+    "max_tilt_rad": 0.599882846559186,
+    "position_rmse_m": 0.041864838415798675,
+    "sample_count": 601,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "calm",
+    "wind_enu_mps": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1599463026263328,
+      1.2012530597444975
+    ],
+    "dt_s": 0.0025,
+    "final_position_error_m": 0.0003751650096558013,
+    "max_position_error_m": 0.08479286646608022,
+    "max_tilt_rad": 0.5991176232523846,
+    "position_rmse_m": 0.0416245230780897,
+    "sample_count": 1201,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "calm",
+    "wind_enu_mps": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1598687950144249,
+      1.2012559619382086
+    ],
+    "dt_s": 0.00125,
+    "final_position_error_m": 0.00036402144768913014,
+    "max_position_error_m": 0.08400740313622308,
+    "max_tilt_rad": 0.5987422355457402,
+    "position_rmse_m": 0.04151495318898596,
+    "sample_count": 2401,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "calm",
+    "wind_enu_mps": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1597797466597564,
+      1.2012001912408918
+    ],
+    "dt_s": 0.01,
+    "final_position_error_m": 0.024232725580411958,
+    "max_position_error_m": 0.08818869188061854,
+    "max_tilt_rad": 0.6000613737890431,
+    "position_rmse_m": 0.0479015683022523,
+    "sample_count": 301,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_headwind",
+    "wind_enu_mps": [
+      1.5,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1595062080280187,
+      1.2012753683410733
+    ],
+    "dt_s": 0.005,
+    "final_position_error_m": 0.024255047151543918,
+    "max_position_error_m": 0.08944015864769529,
+    "max_tilt_rad": 0.6016793482833888,
+    "position_rmse_m": 0.0472863978427165,
+    "sample_count": 601,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_headwind",
+    "wind_enu_mps": [
+      1.5,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1593525464013417,
+      1.2012910567519923
+    ],
+    "dt_s": 0.0025,
+    "final_position_error_m": 0.024266389204168966,
+    "max_position_error_m": 0.09006742701811994,
+    "max_tilt_rad": 0.6028251607688612,
+    "position_rmse_m": 0.04701040331223042,
+    "sample_count": 1201,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_headwind",
+    "wind_enu_mps": [
+      1.5,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1592710336238414,
+      1.2012943371661715
+    ],
+    "dt_s": 0.00125,
+    "final_position_error_m": 0.024272107302838533,
+    "max_position_error_m": 0.09038166247663502,
+    "max_tilt_rad": 0.6033858112125774,
+    "position_rmse_m": 0.046880491365077014,
+    "sample_count": 2401,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_headwind",
+    "wind_enu_mps": [
+      1.5,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1604144810926502,
+      1.2011624675862076
+    ],
+    "dt_s": 0.01,
+    "final_position_error_m": 0.02469675266507424,
+    "max_position_error_m": 0.09309811222076735,
+    "max_tilt_rad": 0.6040968021369348,
+    "position_rmse_m": 0.0483578025075566,
+    "sample_count": 301,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_crosswind",
+    "wind_enu_mps": [
+      0.0,
+      -1.5,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1601667105386086,
+      1.201234107229081
+    ],
+    "dt_s": 0.005,
+    "final_position_error_m": 0.02468593240126904,
+    "max_position_error_m": 0.0898555550873562,
+    "max_tilt_rad": 0.6024097070897855,
+    "position_rmse_m": 0.04794976175441229,
+    "sample_count": 601,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_crosswind",
+    "wind_enu_mps": [
+      0.0,
+      -1.5,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1600235824671534,
+      1.2012505414297228
+    ],
+    "dt_s": 0.0025,
+    "final_position_error_m": 0.024680565071140328,
+    "max_position_error_m": 0.0882455935712214,
+    "max_tilt_rad": 0.6015866419077583,
+    "position_rmse_m": 0.047784820871533226,
+    "sample_count": 1201,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_crosswind",
+    "wind_enu_mps": [
+      0.0,
+      -1.5,
+      0.0
+    ]
+  },
+  {
+    "altitude_range_m": [
+      1.1599468417314087,
+      1.2012534478947763
+    ],
+    "dt_s": 0.00125,
+    "final_position_error_m": 0.0246778910941743,
+    "max_position_error_m": 0.08744517152322767,
+    "max_tilt_rad": 0.6011878877047356,
+    "position_rmse_m": 0.04771228318431123,
+    "sample_count": 2401,
+    "saturated_control_steps": 0,
+    "simulated_duration_s": 3.0,
+    "wind_case": "uniform_crosswind",
+    "wind_enu_mps": [
+      0.0,
+      -1.5,
+      0.0
+    ]
+  }
+]

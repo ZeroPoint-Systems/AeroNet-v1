@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "airframe_id": "aeronet_quadrotor_x500_sim",
+  "evidence_class": "simulator_authored_unmeasured",
+  "coordinate_frame": "base_link, right-handed FLU, metres, kilograms, seconds",
+  "gravity_m_s2": 9.81,
+  "base_component": {
+    "mass_kg": 0.772,
+    "centre_xyz_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertia_at_centre_kg_m2": [
+      [
+        0.0025,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0021,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0043
+      ]
+    ]
+  },
+  "rotors": [
+    {
+      "index": 0,
+      "position_xyz_m": [
+        0.15556,
+        -0.15556,
+        0.025
+      ],
+      "mass_kg": 0.005,
+      "inertia_at_centre_kg_m2": [
+        1e-05,
+        1e-05,
+        2e-05
+      ],
+      "turning_direction": "ccw"
+    },
+    {
+      "index": 1,
+      "position_xyz_m": [
+        -0.15556,
+        0.15556,
+        0.025
+      ],
+      "mass_kg": 0.005,
+      "inertia_at_centre_kg_m2": [
+        1e-05,
+        1e-05,
+        2e-05
+      ],
+      "turning_direction": "ccw"
+    },
+    {
+      "index": 2,
+      "position_xyz_m": [
+        0.15556,
+        0.15556,
+        0.025
+      ],
+      "mass_kg": 0.005,
+      "inertia_at_centre_kg_m2": [
+        1e-05,
+        1e-05,
+        2e-05
+      ],
+      "turning_direction": "cw"
+    },
+    {
+      "index": 3,
+      "position_xyz_m": [
+        -0.15556,
+        -0.15556,
+        0.025
+      ],
+      "mass_kg": 0.005,
+      "inertia_at_centre_kg_m2": [
+        1e-05,
+        1e-05,
+        2e-05
+      ],
+      "turning_direction": "cw"
+    }
+  ],
+  "propulsion": {
+    "motor_constant_n_per_rad_s2": 8.54858e-06,
+    "moment_constant_nm_per_n": 0.016,
+    "maximum_motor_speed_rad_s": 1100.0,
+    "time_constant_up_s": 0.02,
+    "time_constant_down_s": 0.02,
+    "minimum_rotor_thrust_n": 0.0
+  },
+  "derived_simulator_assembly": {
+    "mass_kg": 0.792,
+    "centre_xyz_m": [
+      0.0,
+      0.0,
+      0.0006313131313131313
+    ],
+    "inertia_at_com_kg_m2": [
+      [
+        0.0030361626154343435,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0026361626154343433,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.005347956544
+      ]
+    ],
+    "arm_xy_m": 0.15556,
+    "arm_diagonal_m": 0.21999506176275868,
+    "maximum_rotor_thrust_n": 10.3437818,
+    "derivation": "Composite centre of mass and inertia from the component masses, centres and centred inertia tensors using the parallel-axis theorem; maximum thrust is motor_constant * maximum_speed^2. Recomputed and checked by aerospace.airframes.quadrotor_parameters."
+  },
+  "uncertainty_note": "Values transcribed from the existing Gazebo simulator model. They have not been measured against a fabricated aircraft or calibrated motor/propeller data."
+}

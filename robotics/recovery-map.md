@@ -12,8 +12,8 @@ remain in the verified local preservation archives.
 The ten Python files under `robotics/` were retained. The campus world builder
 and analyses were improved for portable coordinate/resource handling and
 correct Odometry frame labels. Motor-response and wind-campaign runners were
-retained unchanged for the next simulation-output recovery slice. Their source
-and data are kept separate from the RMIT SITL record.
+retained; their output trees were recovered and re-analysed where possible.
+Those campaigns remain separate from the RMIT SITL record.
 
 All of `outputs/rmit_bundoora_twin/` was recovered. This includes the OSM input,
 five generated scene revisions, nine completed run folders, two incomplete

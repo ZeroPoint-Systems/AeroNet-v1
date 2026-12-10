@@ -1,0 +1,3 @@
+Error opening log file: ${HOME}/.gz/auto_default.log
+Error opening log file: ${HOME}/.gz/sim/log/2026-12-09T19:56:42.26342481/server_console.log
+error in getifaddrs: Unknown error -1

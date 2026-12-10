@@ -18,6 +18,8 @@ The theorem verification work records a Phase VIII equality counterexample, an a
 
 The complete Python selection after the covariance-intersection integration produced 238 passed, 1 skipped and 1 expected failure. The runner no longer writes a second repository-level manifest when tests use a custom output directory; KD-018 records the earlier side effect and its fix. The discrete-time verifier checks 108 parameter cases by exact symbolic identities and finite numerical eigenvalue calculations. These results are software checks, not physical validation. Execution records, known defects and outstanding work are indexed in [`docs/execution`](docs/execution).
 
+The recovered motor-response record contains Gazebo controlled-step and closed-loop telemetry compared with the Python actuator model. Sample-alignment residuals remain; fitted 2–3 ms offsets are same-run diagnostics, not independent latency estimates. A separate 52-run Python campaign covers 13 uniform-wind conditions and four integration steps (156 s aggregate simulation). Its convergence is relative to the finest numerical step, not physical truth. Reports and data are under [`outputs/gazebo_motor_response`](outputs/gazebo_motor_response) and [`outputs/quadrotor_physics_campaign`](outputs/quadrotor_physics_campaign).
+
 ## Repository guide
 
 - [`research`](research) — research questions, hypotheses, theorem reviews and literature material.
@@ -25,6 +27,7 @@ The complete Python selection after the covariance-intersection integration prod
 - [`aerospace`](aerospace) — four-rotor dynamics, sensors, estimation and numerical model checks.
 - [`hardware`](hardware) — recovered preliminary CAD, PCB, BOM and hardware provenance.
 - [`robotics`](robotics) — ROS 2 flight stack, Gazebo models, SITL tools and retained campus simulation evidence.
+- [`outputs`](outputs) — source-linked simulation telemetry, campaign results, figures, failure records and integrity manifests.
 - [`simulation`](simulation) — simulation models and environment components.
 - [`experiments`](experiments) and [`analysis`](analysis) — experiment configurations, runners and analysis tools.
 - [`algorithms`](algorithms) — controller and estimator implementations.

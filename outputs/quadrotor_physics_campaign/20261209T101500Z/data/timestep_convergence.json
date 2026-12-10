@@ -1,0 +1,470 @@
+[
+  {
+    "attitude_rmse_vs_fine_rad": 0.005673375742931044,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006371661576748036,
+    "position_rmse_vs_fine_m": 0.003543797785773768,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010737086304305346,
+    "wind_case": "calm"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002434783557030225,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027232785200504493,
+    "position_rmse_vs_fine_m": 0.0015202821175851649,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004612277336635608,
+    "wind_case": "calm"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008125943449610337,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009066164186605923,
+    "position_rmse_vs_fine_m": 0.0005070852822078472,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.001539634135506362,
+    "wind_case": "calm"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4094224056731033e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "calm"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0056409525215391195,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006345327733777294,
+    "position_rmse_vs_fine_m": 0.003513013455074657,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010654138292425015,
+    "wind_case": "east_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.00242098952781908,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027125349694249725,
+    "position_rmse_vs_fine_m": 0.0015071099877538255,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004576997253021363,
+    "wind_case": "east_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008080126150739729,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009031322217435136,
+    "position_rmse_vs_fine_m": 0.0005026966913687057,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015279185027803324,
+    "wind_case": "east_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4735778302058537e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "east_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.00568549191160926,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006358127719757262,
+    "position_rmse_vs_fine_m": 0.0035418859826392038,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010723580833677169,
+    "wind_case": "west_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0024398457551909366,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027169468576375253,
+    "position_rmse_vs_fine_m": 0.001519463898072532,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004606121065491575,
+    "wind_case": "west_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008142624705791871,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009044302080611067,
+    "position_rmse_vs_fine_m": 0.0005068145406898912,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015375215898606681,
+    "wind_case": "west_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.430911720531156e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "west_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005657478832199178,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006355513329911019,
+    "position_rmse_vs_fine_m": 0.003525982907807014,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010691076375332217,
+    "wind_case": "north_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0024281127930076488,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027165490370733305,
+    "position_rmse_vs_fine_m": 0.0015126646651452253,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004592722940531121,
+    "wind_case": "north_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.000810394936350042,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009044158236154686,
+    "position_rmse_vs_fine_m": 0.0005045487602948136,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015331428180444856,
+    "wind_case": "north_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4087660971831873e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "north_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0056805909554672575,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006372008380561335,
+    "position_rmse_vs_fine_m": 0.0035484544423146627,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010742997747263169,
+    "wind_case": "south_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002437667640033194,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027231752512427323,
+    "position_rmse_vs_fine_m": 0.0015222092571144203,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004614447927350725,
+    "wind_case": "south_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008135205678539273,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009065333000783174,
+    "position_rmse_vs_fine_m": 0.0005077163395480612,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015402972822610049,
+    "wind_case": "south_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4476180362959181e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "south_1.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005601656536126012,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006276241150006911,
+    "position_rmse_vs_fine_m": 0.003465628561252545,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010528777942861932,
+    "wind_case": "east_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002404206212379367,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0026835670095194785,
+    "position_rmse_vs_fine_m": 0.0014868713819533874,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004523595348682223,
+    "wind_case": "east_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008024276906748944,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0008935858069508178,
+    "position_rmse_vs_fine_m": 0.0004959601420151378,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.001510170779586257,
+    "wind_case": "east_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4302652729171693e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "east_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005698695932743027,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.0063606242785203704,
+    "position_rmse_vs_fine_m": 0.003542224994055872,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010719043356527815,
+    "wind_case": "west_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002445331396615168,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027172447044611476,
+    "position_rmse_vs_fine_m": 0.0015194546907049708,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0046034283235522585,
+    "wind_case": "west_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008160647831154947,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009044135857310614,
+    "position_rmse_vs_fine_m": 0.0005067877786653435,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.00153650060551163,
+    "wind_case": "west_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4185788424271224e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "west_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005637283684214234,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006332226873530967,
+    "position_rmse_vs_fine_m": 0.00350238088952465,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010629493635396753,
+    "wind_case": "north_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002419617331445492,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027066662257845225,
+    "position_rmse_vs_fine_m": 0.0015025519799617961,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004566579877725602,
+    "wind_case": "north_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.000807590576775972,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009011488195783997,
+    "position_rmse_vs_fine_m": 0.0005011779568824589,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015244692226939343,
+    "wind_case": "north_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4244340425401766e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "north_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005688830966263803,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006377084689467376,
+    "position_rmse_vs_fine_m": 0.003557992606265557,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010759633442147382,
+    "wind_case": "south_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002440906846954464,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027250270717748427,
+    "position_rmse_vs_fine_m": 0.0015261636916870437,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004620937745370138,
+    "wind_case": "south_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008145503581696348,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009071007897415844,
+    "position_rmse_vs_fine_m": 0.0005090121396131533,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015423532882168208,
+    "wind_case": "south_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4399315145248922e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "south_3mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005554507476091041,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006195940292410132,
+    "position_rmse_vs_fine_m": 0.003413817549848716,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010393271668692347,
+    "wind_case": "east_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002384071741099247,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0026500773707467343,
+    "position_rmse_vs_fine_m": 0.0014648277375765874,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004466098422036632,
+    "wind_case": "east_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0007957277451855366,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0008825420289695821,
+    "position_rmse_vs_fine_m": 0.0004886361577616375,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0014910990622429249,
+    "wind_case": "east_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4469790523599993e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "east_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0057130092880172045,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006380453027040932,
+    "position_rmse_vs_fine_m": 0.0035483244832018707,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010732341929079995,
+    "wind_case": "west_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0024512702513086937,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0027246972665870357,
+    "position_rmse_vs_fine_m": 0.0015217990788144982,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.00460807331581323,
+    "wind_case": "west_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008180145637696976,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009067327504061368,
+    "position_rmse_vs_fine_m": 0.0005075269578172436,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.00153787642735075,
+    "wind_case": "west_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4495332980415024e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "west_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.005611506441651347,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006307076426900001,
+    "position_rmse_vs_fine_m": 0.003474940485751292,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.010558733444708254,
+    "wind_case": "north_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0024087817774847424,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.0026960137182280098,
+    "position_rmse_vs_fine_m": 0.0014908106971041914,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004536673029482344,
+    "wind_case": "north_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008040152943544405,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0008976215748441489,
+    "position_rmse_vs_fine_m": 0.0004972672278556037,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015145694762611077,
+    "wind_case": "north_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.4754593944924465e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "north_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0056982315877361946,
+    "dt_s": 0.01,
+    "position_max_abs_norm_vs_fine_m": 0.006387712308579237,
+    "position_rmse_vs_fine_m": 0.0035744997714250333,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.01079169606451533,
+    "wind_case": "south_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.002444572217911746,
+    "dt_s": 0.005,
+    "position_max_abs_norm_vs_fine_m": 0.002729177973633988,
+    "position_rmse_vs_fine_m": 0.0015330524989031712,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.004633806118265983,
+    "wind_case": "south_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 0.0008157096310709276,
+    "dt_s": 0.0025,
+    "position_max_abs_norm_vs_fine_m": 0.0009084222831944979,
+    "position_rmse_vs_fine_m": 0.0005112773036697382,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0015464964829402885,
+    "wind_case": "south_4.5mps"
+  },
+  {
+    "attitude_rmse_vs_fine_rad": 1.3674599270380952e-08,
+    "dt_s": 0.00125,
+    "position_max_abs_norm_vs_fine_m": 0.0,
+    "position_rmse_vs_fine_m": 0.0,
+    "reference_dt_s": 0.00125,
+    "velocity_rmse_vs_fine_mps": 0.0,
+    "wind_case": "south_4.5mps"
+  }
+]

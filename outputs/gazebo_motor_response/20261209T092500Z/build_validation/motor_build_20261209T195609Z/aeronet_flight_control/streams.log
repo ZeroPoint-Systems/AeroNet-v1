@@ -1,0 +1,95 @@
+[0.009s] Invoking command in '${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control
+[0.123s] -- The CXX compiler identification is GNU 13.3.0
+[0.320s] -- Detecting CXX compiler ABI info
+[0.508s] -- Detecting CXX compiler ABI info - done
+[0.516s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.517s] -- Detecting CXX compile features
+[0.517s] -- Detecting CXX compile features - done
+[0.520s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.683s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+[0.820s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.949s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.963s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.979s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.996s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.066s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.070s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.141s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")<br>
+[1.235s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+[1.298s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.440s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.472s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.499s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.526s] -- Found actuator_msgs: 0.0.1 (/opt/ros/jazzy/share/actuator_msgs/cmake)
+[1.542s] -- Found ros_gz_interfaces: 1.0.25 (/opt/ros/jazzy/share/ros_gz_interfaces/cmake)
+[1.676s] -- Configuring done (1.7s)
+[1.693s] -- Generating done (0.0s)
+[1.697s] -- Build files have been written to: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control
+[1.705s] Invoked command in '${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control
+[1.707s] Invoking command in '${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control -- -j7 -l7
+[1.755s] [ 50%] Building CXX object CMakeFiles/se3_flight_controller_node.dir/src/se3_flight_controller_node.cpp.o
+[18.075s] [100%] Linking CXX executable se3_flight_controller_node
+[18.679s] [100%] Built target se3_flight_controller_node
+[18.693s] Invoked command in '${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control -- -j7 -l7
+[18.704s] Invoking command in '${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control
+[18.716s] -- Install configuration: ""
+[18.717s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.sh
+[18.718s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.dsv
+[18.718s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace
+[18.719s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors
+[18.719s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_mocap.py
+[18.720s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_noise.py
+[18.720s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/gnss_pseudorange.py
+[18.720s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/barometer.py
+[18.721s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation
+[18.721s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/gnss_fusion.py
+[18.721s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py
+[18.721s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor
+[18.721s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor/quadrotor_6dof.py
+[18.722s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment
+[18.722s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/dryden_turbulence.py
+[18.722s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/wind_models.py
+[18.723s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments
+[18.723s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/__init__.py
+[18.723s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/motor_response_parity.py
+[18.724s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes
+[18.724s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/__init__.py
+[18.724s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/quadrotor_parameters.py
+[18.725s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body
+[18.725s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/lie_groups.py
+[18.725s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/so3_se3.py
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/geodesy.py
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators/motor_dynamics.py
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics/drag_models.py
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control
+[18.726s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control/lee_geometric_se3.py
+[18.727s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node
+[18.727s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node
+[18.727s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node
+[18.727s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node
+[18.727s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node
+[18.789s] -- Set non-toolchain portion of runtime path of "${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node" to ""
+[18.789s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/launch
+[18.789s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/launch/aeronet_sitl_launch.py
+[18.790s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/urdf
+[18.790s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/urdf/aeronet_quadrotor.urdf
+[18.790s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/config
+[18.790s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/config/quadrotor_x500.json
+[18.790s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/ament_index/resource_index/package_run_dependencies/aeronet_flight_control
+[18.791s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/ament_index/resource_index/parent_prefix_path/aeronet_flight_control
+[18.791s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.sh
+[18.795s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.dsv
+[18.795s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.sh
+[18.795s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.dsv
+[18.795s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.bash
+[18.795s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.sh
+[18.796s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.zsh
+[18.796s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.dsv
+[18.796s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv
+[18.796s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/ament_index/resource_index/packages/aeronet_flight_control
+[18.797s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig.cmake
+[18.797s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig-version.cmake
+[18.797s] -- Installing: ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/share/aeronet_flight_control/package.xml
+[18.798s] Invoked command in '${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install ${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/build/aeronet_flight_control

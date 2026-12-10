@@ -124,3 +124,22 @@ are historical evidence, not a current-environment rerun.
 No high-fidelity, calibrated, or physical-validation claim follows from these
 records. See `robotics/README.md`, `outputs/rmit_bundoora_twin/PROVENANCE.md`,
 KD-003, KD-025 and KD-027.
+
+## Motor-response and timestep recovery follow-up — 10 December 2026
+
+The motor-response and Python wind/timestep output trees were recovered with
+raw telemetry, source snapshots, results, figures and failed attempts. The
+controlled four-rotor profile has 541 joint samples per rotor. Re-analysis
+against the Python motor model gives zero-offset RMSEs of 7.92–13.42 rad/s;
+a same-trace 2–3 ms offset reduces those values but cannot establish an
+independent transport delay. The closed-loop capture has 6,802 raw joint rows;
+6,800 samples per rotor fall in the comparison window, with 4.69–4.74 rad/s
+model/joint RMSE. These are simulated results only.
+
+The later wind campaign retained 52 runs, 156 s aggregate simulation time and
+58,552 trajectory rows. The 1.25 ms trajectory is the numerical reference.
+Its convergence is specific to the Python model and controller. A clean
+post-processing replay exposed a missing output-directory creation; that
+runner defect is fixed and the saved-data path now completes without another
+simulation. KD-028 records the motor timing limitation and KD-029 records the
+resolved post-processing defect.

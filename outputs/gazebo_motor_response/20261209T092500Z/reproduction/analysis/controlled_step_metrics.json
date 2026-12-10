@@ -1,0 +1,136 @@
+{
+  "command_profile_by_rotor": {
+    "0": [
+      [
+        0.002,
+        0.0
+      ],
+      [
+        0.202,
+        350.0
+      ],
+      [
+        0.406,
+        450.0
+      ],
+      [
+        0.6020000000000001,
+        250.0
+      ],
+      [
+        0.802,
+        0.0
+      ]
+    ],
+    "1": [
+      [
+        0.002,
+        0.0
+      ],
+      [
+        0.202,
+        300.0
+      ],
+      [
+        0.406,
+        500.0
+      ],
+      [
+        0.6020000000000001,
+        100.0
+      ],
+      [
+        0.802,
+        0.0
+      ]
+    ],
+    "2": [
+      [
+        0.002,
+        0.0
+      ],
+      [
+        0.202,
+        250.0
+      ],
+      [
+        0.406,
+        400.0
+      ],
+      [
+        0.6020000000000001,
+        300.0
+      ],
+      [
+        0.802,
+        0.0
+      ]
+    ],
+    "3": [
+      [
+        0.002,
+        0.0
+      ],
+      [
+        0.202,
+        400.0
+      ],
+      [
+        0.406,
+        200.0
+      ],
+      [
+        0.6020000000000001,
+        450.0
+      ],
+      [
+        0.802,
+        0.0
+      ]
+    ]
+  },
+  "comparison": "Gazebo joint-state motor step replayed through aerospace.actuators.motor_dynamics.QuadrotorActuators",
+  "evidence_level": "simulated",
+  "rotor_velocity_slowdown_sim": 10.0,
+  "rotors": {
+    "0": {
+      "diagnostic_best_fixed_time_offset_s": 0.004,
+      "python_model_vs_joint_rmse_after_diagnostic_offset_radps": 2.5874652327136802,
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 64.79693410195944,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 10.28340012993407,
+      "raw_joint_vs_command_rmse_radps": 241.51228587249363,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 59.128994619188894
+    },
+    "1": {
+      "diagnostic_best_fixed_time_offset_s": 0.004,
+      "python_model_vs_joint_rmse_after_diagnostic_offset_radps": 2.14877291610663,
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 72.50674370625848,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 9.963450745078658,
+      "raw_joint_vs_command_rmse_radps": 229.81458448628055,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 64.84743190002324
+    },
+    "2": {
+      "diagnostic_best_fixed_time_offset_s": 0.005,
+      "python_model_vs_joint_rmse_after_diagnostic_offset_radps": 2.859834138680579,
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 77.75527841206346,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 9.808543481238665,
+      "raw_joint_vs_command_rmse_radps": 216.61400469806998,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 53.88115853848701
+    },
+    "3": {
+      "diagnostic_best_fixed_time_offset_s": 0.005,
+      "python_model_vs_joint_rmse_after_diagnostic_offset_radps": 4.198152403717959,
+      "python_model_vs_slowdown_corrected_joint_max_abs_error_radps": 116.62993911743888,
+      "python_model_vs_slowdown_corrected_joint_rmse_radps": 15.374091860509049,
+      "raw_joint_vs_command_rmse_radps": 247.3449506521208,
+      "samples": 541,
+      "slowdown_corrected_joint_vs_command_rmse_radps": 84.90567977422569
+    }
+  },
+  "tau_down_s": 0.02,
+  "tau_up_s": 0.02,
+  "time_offset_method": "Diagnostic grid search from 0 to 20 ms in 1 ms increments; fitted on the same trace and not an independent latency measurement"
+}

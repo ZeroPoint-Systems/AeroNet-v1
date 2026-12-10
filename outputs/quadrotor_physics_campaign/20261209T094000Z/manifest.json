@@ -1,0 +1,67 @@
+{
+  "aggregate_simulated_duration_s": 36.0,
+  "airframe_parameter_manifest_sha256": "b50b76fe97487555e5845882685189430a78b0025652e779e096cdf5cfb9b90e",
+  "campaign_script_sha256": "ba1f8e9fde9bd72d76df2251ccc821599bd0bea9069eae873d80e9bdd6332720",
+  "environment_scope": "uniform prescribed ENU wind; no campus geometry, turbulence, sensor noise or measured weather",
+  "evidence_level": "numerically_simulated",
+  "experiment_id": "quadrotor_uniform_wind_waypoint_timestep_convergence",
+  "fine_reference_dt_s": 0.00125,
+  "limitations": [
+    "The fine-step trajectory is a numerical reference, not independent physical truth.",
+    "Wind is uniform and prescribed; it is not an RMIT campus weather model.",
+    "No fabricated aircraft, measured motor data or theorem validation is represented."
+  ],
+  "mission": {
+    "duration_s": 3.0,
+    "initial_position_enu_m": [
+      0.0,
+      0.0,
+      1.2
+    ],
+    "trajectory": "one-second cubic smoothstep, then two-second hold",
+    "waypoint_enu_m": [
+      1.0,
+      0.5,
+      1.2
+    ]
+  },
+  "model_scope": "Python 6-DoF quadrotor, geometric feedback, motor lag and air-relative aerodynamic drag",
+  "model_source_hashes": {
+    "drag_models.py": "995bc68d128e6819cab468e640c7aec6cfdb7930a4904fd876e9c6ded21f8975",
+    "motor_dynamics.py": "4261f77c41c8fdf7e44ca48330eeb8df364271b976310c4191f77a8466ce5d6c",
+    "quadrotor_6dof.py": "9ecc522b1ea70627d7c5a924fc9b005ad81211f998ce3f65b53647ce06d2dfe9",
+    "quadrotor_x500.json": "b50b76fe97487555e5845882685189430a78b0025652e779e096cdf5cfb9b90e"
+  },
+  "numpy_version": "1.26.4",
+  "python_version": "3.12.3",
+  "quadrotor_model_sha256": "9ecc522b1ea70627d7c5a924fc9b005ad81211f998ce3f65b53647ce06d2dfe9",
+  "run_count": 12,
+  "run_id": "20261209T094000Z",
+  "source_snapshot": "../gazebo_motor_response/20261209T092500Z/source_snapshot",
+  "time_steps_s": [
+    0.01,
+    0.005,
+    0.0025,
+    0.00125
+  ],
+  "wall_duration_s": 7.039978344000701,
+  "wind_cases_enu_mps": {
+    "calm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "uniform_crosswind": [
+      0.0,
+      -1.5,
+      0.0
+    ],
+    "uniform_headwind": [
+      1.5,
+      0.0,
+      0.0
+    ]
+  },
+  "published_campaign_script_sha256": "e13d8424377c6dd80032f9051483f45c3053263aba9d77fe3f4cc4827c2d3d61",
+  "source_hash_scope": "campaign_script_sha256 identifies the run-time source; published_campaign_script_sha256 identifies the current runner, including the clean post-processing output-directory fix."
+}

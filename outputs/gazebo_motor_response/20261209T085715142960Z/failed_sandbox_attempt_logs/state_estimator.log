@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 7, in <module>
+    from rclpy.node import Node
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 52, in <module>
+    from rclpy.event_handler import PublisherEventCallbacks
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/event_handler.py", line 24, in <module>
+    from rclpy.logging import get_logger
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/logging.py", line 21, in <module>
+    from rclpy.impl.rcutils_logger import RcutilsLogger
+KeyboardInterrupt

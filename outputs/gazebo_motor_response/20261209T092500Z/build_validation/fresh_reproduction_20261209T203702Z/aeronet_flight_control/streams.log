@@ -1,0 +1,95 @@
+[0.019s] Invoking command in '/tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_ROOT}/outputs/gazebo_motor_response/20261209T092500Z/source_snapshot/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control
+[0.291s] -- The CXX compiler identification is GNU 13.3.0
+[0.517s] -- Detecting CXX compiler ABI info
+[0.710s] -- Detecting CXX compiler ABI info - done
+[0.717s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.719s] -- Detecting CXX compile features
+[0.721s] -- Detecting CXX compile features - done
+[0.739s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.894s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+[1.052s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.211s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.235s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.266s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.298s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.433s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.440s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.564s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")<br>
+[1.661s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+[1.730s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.972s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.043s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.091s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.128s] -- Found actuator_msgs: 0.0.1 (/opt/ros/jazzy/share/actuator_msgs/cmake)
+[2.155s] -- Found ros_gz_interfaces: 1.0.25 (/opt/ros/jazzy/share/ros_gz_interfaces/cmake)
+[2.482s] -- Configuring done (2.4s)
+[2.510s] -- Generating done (0.0s)
+[2.514s] -- Build files have been written to: /tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control
+[2.521s] Invoked command in '/tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_ROOT}/outputs/gazebo_motor_response/20261209T092500Z/source_snapshot/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control
+[2.523s] Invoking command in '/tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control -- -j7 -l7
+[2.588s] [ 50%] Building CXX object CMakeFiles/se3_flight_controller_node.dir/src/se3_flight_controller_node.cpp.o
+[18.023s] [100%] Linking CXX executable se3_flight_controller_node
+[18.701s] [100%] Built target se3_flight_controller_node
+[18.711s] Invoked command in '/tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control -- -j7 -l7
+[18.720s] Invoking command in '/tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control
+[18.727s] -- Install configuration: ""
+[18.728s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.sh
+[18.728s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.dsv
+[18.738s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace
+[18.747s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators
+[18.763s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators/motor_dynamics.py
+[18.785s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics
+[18.802s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics/drag_models.py
+[18.824s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes
+[18.839s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/quadrotor_parameters.py
+[18.869s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/__init__.py
+[18.895s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control
+[18.912s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control/lee_geometric_se3.py
+[18.935s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment
+[18.950s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/dryden_turbulence.py
+[18.982s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/wind_models.py
+[19.008s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation
+[19.025s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/gnss_fusion.py
+[19.056s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py
+[19.082s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments
+[19.100s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/motor_response_parity.py
+[19.129s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/__init__.py
+[19.155s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor
+[19.173s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor/quadrotor_6dof.py
+[19.199s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body
+[19.215s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/geodesy.py
+[19.248s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/lie_groups.py
+[19.283s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/so3_se3.py
+[19.325s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors
+[19.347s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/barometer.py
+[19.384s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/gnss_pseudorange.py
+[19.423s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_mocap.py
+[19.462s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_noise.py
+[19.511s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node
+[19.572s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node
+[19.633s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node
+[19.699s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node
+[19.735s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node
+[19.743s] -- Set non-toolchain portion of runtime path of "/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node" to ""
+[19.757s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/launch
+[19.791s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/launch/aeronet_sitl_launch.py
+[19.847s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/urdf
+[19.891s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/urdf/aeronet_quadrotor.urdf
+[19.957s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/config
+[19.995s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/config/quadrotor_x500.json
+[20.035s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/ament_index/resource_index/package_run_dependencies/aeronet_flight_control
+[20.035s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/ament_index/resource_index/parent_prefix_path/aeronet_flight_control
+[20.036s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.sh
+[20.036s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.dsv
+[20.037s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.sh
+[20.037s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.dsv
+[20.037s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.bash
+[20.038s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.sh
+[20.038s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.zsh
+[20.038s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.dsv
+[20.038s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv
+[20.039s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/ament_index/resource_index/packages/aeronet_flight_control
+[20.039s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig.cmake
+[20.039s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig-version.cmake
+[20.066s] -- Installing: /tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/share/aeronet_flight_control/package.xml
+[20.106s] Invoked command in '/tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /tmp/aeronet_motor_reproduction_build/build/aeronet_flight_control

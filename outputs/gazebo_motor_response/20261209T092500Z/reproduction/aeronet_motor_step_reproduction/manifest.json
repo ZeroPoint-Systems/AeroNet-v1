@@ -1,0 +1,121 @@
+{
+  "bridge_config_path": "outputs/gazebo_motor_response/20261209T092500Z/source_snapshot/robotics/gazebo/config/ros_gz_bridge.yaml",
+  "bridge_config_sha256": "31bc49066f2b73392c2fd8313e929f4b249cf70ac96e53c10843216bdfb09b27",
+  "command_profile_relative_time_speed_radps_by_rotor": [
+    [
+      [
+        0.1,
+        0.0
+      ],
+      [
+        0.2,
+        350.0
+      ],
+      [
+        0.4,
+        450.0
+      ],
+      [
+        0.6,
+        250.0
+      ],
+      [
+        0.8,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.1,
+        0.0
+      ],
+      [
+        0.2,
+        300.0
+      ],
+      [
+        0.4,
+        500.0
+      ],
+      [
+        0.6,
+        100.0
+      ],
+      [
+        0.8,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.1,
+        0.0
+      ],
+      [
+        0.2,
+        250.0
+      ],
+      [
+        0.4,
+        400.0
+      ],
+      [
+        0.6,
+        300.0
+      ],
+      [
+        0.8,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.1,
+        0.0
+      ],
+      [
+        0.2,
+        400.0
+      ],
+      [
+        0.4,
+        200.0
+      ],
+      [
+        0.6,
+        450.0
+      ],
+      [
+        0.8,
+        0.0
+      ]
+    ]
+  ],
+  "command_sample_count": 212,
+  "duration_sim_s": 1.0,
+  "evidence_level": "simulated",
+  "experiment_id": "gazebo_controlled_motor_step",
+  "gazebo_version": "Gazebo Sim, version 8.15.0\nCopyright (C) 2018 Open Source Robotics Foundation.\nReleased under the Apache 2.0 License.",
+  "joint_sample_count": 541,
+  "notes": "Joint speeds are simulation-slowed by the SDF factor. Multiply magnitudes by the recorded slowdown factor to compare to motor commands.",
+  "outputs": [
+    "data/motor_commands.csv",
+    "data/motor_joint_states.csv"
+  ],
+  "process_exit_codes": {
+    "bridge": 0,
+    "gazebo": 0
+  },
+  "ros_distribution": "jazzy",
+  "rotor_velocity_slowdown_sim": 10.0,
+  "run_id": "aeronet_motor_step_reproduction",
+  "runner_path": "outputs/gazebo_motor_response/20261209T092500Z/scripts/run_motor_step_experiment.py",
+  "runner_sha256": "e2f057591628769f06280dba577ab2d7e08192e4503c58cb8b3d7d318ac2f74a",
+  "wall_duration_s": 4.316989014001592,
+  "world_path": "outputs/gazebo_motor_response/20261209T092500Z/source_snapshot/robotics/gazebo/worlds/aeronet_flight_arena.sdf",
+  "world_sha256": "5b59777853c70aa218385ab59278dd2a2b1edd6493daf2c1047d02c883cc505b",
+  "published_bridge_config_sha256": "31bc49066f2b73392c2fd8313e929f4b249cf70ac96e53c10843216bdfb09b27",
+  "published_runner_sha256": "e2f057591628769f06280dba577ab2d7e08192e4503c58cb8b3d7d318ac2f74a",
+  "published_world_sha256": "5b59777853c70aa218385ab59278dd2a2b1edd6493daf2c1047d02c883cc505b",
+  "source_hash_scope": "Original *_sha256 values identify the recorded run inputs; published_*_sha256 values identify repository-local normalised sources where available. External ROS executables are not archived."
+}

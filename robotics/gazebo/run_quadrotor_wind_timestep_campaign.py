@@ -165,6 +165,7 @@ def main() -> None:
         convergence_path = data / "timestep_convergence.json"
         if not all(path.is_file() for path in (trajectory_path, mission_path, convergence_path)):
             raise FileNotFoundError("Saved trajectory and metric data are incomplete")
+        figures.mkdir(parents=True, exist_ok=True)
         make_campaign_figure(trajectory_path, figures)
         parameters = source_root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/config/quadrotor_x500.json"
         model_path = source_root / "aerospace/multirotor/quadrotor_6dof.py"

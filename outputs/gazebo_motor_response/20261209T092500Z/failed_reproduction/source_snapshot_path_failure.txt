@@ -1,0 +1,2 @@
+[DATE: 2026-12-09]
+The first reproduction command failed with FileNotFoundError: World and bridge configuration must exist. The source snapshot files had been copied one directory too high because their destination directories were absent. The source snapshot layout was corrected and the same controlled run was retried. No source project files were modified by this failure.

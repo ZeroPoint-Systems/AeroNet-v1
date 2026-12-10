@@ -1,0 +1,112 @@
+{
+  "aggregate_simulated_duration_s": 156.0,
+  "airframe_parameter_manifest_sha256": "b50b76fe97487555e5845882685189430a78b0025652e779e096cdf5cfb9b90e",
+  "campaign_script_sha256": "e863a1ebfb17bdd0fbd870a0dfcbfc1a49e30372dcdd815d1bf9ab1c62e004e1",
+  "environment_scope": "uniform prescribed ENU wind; no campus geometry, turbulence, sensor noise or measured weather",
+  "evidence_level": "numerically_simulated",
+  "experiment_id": "quadrotor_uniform_wind_waypoint_timestep_convergence",
+  "fine_reference_dt_s": 0.00125,
+  "limitations": [
+    "The fine-step trajectory is a numerical reference, not independent physical truth.",
+    "Wind is uniform and prescribed; it is not an RMIT campus weather model.",
+    "No fabricated aircraft, measured motor data or theorem validation is represented."
+  ],
+  "mission": {
+    "duration_s": 3.0,
+    "initial_position_enu_m": [
+      0.0,
+      0.0,
+      1.2
+    ],
+    "trajectory": "one-second cubic smoothstep, then two-second hold",
+    "waypoint_enu_m": [
+      1.0,
+      0.5,
+      1.2
+    ]
+  },
+  "model_scope": "Python 6-DoF quadrotor, geometric feedback, motor lag and air-relative aerodynamic drag",
+  "numpy_version": "1.26.4",
+  "python_version": "3.12.3",
+  "quadrotor_model_sha256": "9ecc522b1ea70627d7c5a924fc9b005ad81211f998ce3f65b53647ce06d2dfe9",
+  "recovered_after_postprocessing_failure": true,
+  "run_count": 52,
+  "run_id": "20261209T101500Z",
+  "simulation_data_complete": true,
+  "time_steps_s": [
+    0.01,
+    0.005,
+    0.0025,
+    0.00125
+  ],
+  "wall_duration_s": null,
+  "wind_cases_enu_mps": {
+    "calm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "east_1.5mps": [
+      1.5,
+      0.0,
+      0.0
+    ],
+    "east_3mps": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "east_4.5mps": [
+      4.5,
+      0.0,
+      0.0
+    ],
+    "north_1.5mps": [
+      0.0,
+      1.5,
+      0.0
+    ],
+    "north_3mps": [
+      0.0,
+      3.0,
+      0.0
+    ],
+    "north_4.5mps": [
+      0.0,
+      4.5,
+      0.0
+    ],
+    "south_1.5mps": [
+      0.0,
+      -1.5,
+      0.0
+    ],
+    "south_3mps": [
+      0.0,
+      -3.0,
+      0.0
+    ],
+    "south_4.5mps": [
+      0.0,
+      -4.5,
+      0.0
+    ],
+    "west_1.5mps": [
+      -1.5,
+      0.0,
+      0.0
+    ],
+    "west_3mps": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "west_4.5mps": [
+      -4.5,
+      0.0,
+      0.0
+    ]
+  },
+  "published_campaign_script_sha256": "e13d8424377c6dd80032f9051483f45c3053263aba9d77fe3f4cc4827c2d3d61",
+  "source_hash_scope": "campaign_script_sha256 identifies the run-time source; published_campaign_script_sha256 identifies the current runner, including the clean post-processing output-directory fix."
+}

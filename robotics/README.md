@@ -83,7 +83,8 @@ portable mesh-resource rewrite therefore still needs a clean simulator run.
 `gazebo/` contains a multi-UAV builder, bridge configurations, telemetry
 alignment utilities and closed-loop test runner recovered from Antigrav.
 These are source prototypes, not validated multi-aircraft integration.
-`rmit/` holds the campus build, capture, analysis and campaign scripts;
-`gazebo/` also contains the motor-response and timestep-campaign workflows.
-The Python-only aerospace models they call are documented under
+`rmit/` holds the campus build, capture, analysis and campaign scripts.
+The motor-step experiment and wind/timestep scripts have retained outputs and
+reports under `outputs/gazebo_motor_response/` and
+`outputs/quadrotor_physics_campaign/`. The Python-only aerospace models they call are documented under
 [`aerospace`](../aerospace/README.md).

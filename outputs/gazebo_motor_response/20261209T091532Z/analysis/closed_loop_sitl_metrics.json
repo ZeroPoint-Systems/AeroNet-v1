@@ -1,0 +1,26 @@
+{
+  "0": {
+    "python_model_vs_slowdown_corrected_joint_rmse_radps": 4.71433988508092,
+    "raw_joint_vs_command_rmse_radps": 428.6454852033605,
+    "samples": 6800,
+    "slowdown_corrected_joint_vs_command_rmse_radps": 18.678520284721046
+  },
+  "1": {
+    "python_model_vs_slowdown_corrected_joint_rmse_radps": 4.743413687043389,
+    "raw_joint_vs_command_rmse_radps": 428.81631675006804,
+    "samples": 6800,
+    "slowdown_corrected_joint_vs_command_rmse_radps": 19.1645310222827
+  },
+  "2": {
+    "python_model_vs_slowdown_corrected_joint_rmse_radps": 4.696159877688569,
+    "raw_joint_vs_command_rmse_radps": 428.7487821007562,
+    "samples": 6800,
+    "slowdown_corrected_joint_vs_command_rmse_radps": 18.952707754076368
+  },
+  "3": {
+    "python_model_vs_slowdown_corrected_joint_rmse_radps": 4.694329185741894,
+    "raw_joint_vs_command_rmse_radps": 428.77614912868046,
+    "samples": 6800,
+    "slowdown_corrected_joint_vs_command_rmse_radps": 19.249284874872984
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "analysis_script_sha256": "f04b7eb3e12eabcf3c926a5737def7bf2c8a3f9403a8b8eaf23f97722116d979",
+  "build": {
+    "command": "source /opt/ros/jazzy/setup.bash && colcon --log-base /tmp/aeronet_motor_reproduction_build/log build --base-paths outputs/gazebo_motor_response/20261209T092500Z/source_snapshot/robotics/aeronet_ros2_ws/src --build-base /tmp/aeronet_motor_reproduction_build/build --install-base /tmp/aeronet_motor_reproduction_build/install --event-handlers console_direct+",
+    "outcome": "1 package built successfully from the archived source snapshot in 20.5 s"
+  },
+  "closed_loop_sitl": {
+    "airframe_manifest_sha256": "b50b76fe97487555e5845882685189430a78b0025652e779e096cdf5cfb9b90e",
+    "all_seven_processes_exit_zero": true,
+    "camera_frames": 282,
+    "joint_samples": 6802,
+    "ros_domain_id": 82,
+    "run_manifest": "closed_loop_sitl/manifest.json",
+    "runner_sha256": "18a4a9bb199dc1f2f11ad4a884d633d191af58c398c38467a6e0dff4651147b2",
+    "simulated_duration_s": 14.514,
+    "truth_samples": 2313,
+    "wall_duration_s": 22.314343574000304
+  },
+  "controlled_step": {
+    "command_samples": 211,
+    "joint_samples": 541,
+    "process_exit_codes": {
+      "bridge": 0,
+      "gazebo": 0
+    },
+    "ros_domain_id": 85,
+    "run_manifest": "controlled_step/manifest.json",
+    "runner_sha256": "e2f057591628769f06280dba577ab2d7e08192e4503c58cb8b3d7d318ac2f74a"
+  },
+  "environment": {
+    "gazebo_sim": "8.15.0",
+    "numpy": "1.26.4",
+    "os": "Ubuntu 24.04.5 LTS",
+    "python": "3.12.3",
+    "ros_distribution": "jazzy",
+    "ros_gz_packages": [
+      "ros_gz",
+      "ros_gz_bridge",
+      "ros_gz_interfaces",
+      "ros_gz_sim"
+    ]
+  },
+  "evidence_level": "simulated",
+  "limitations": [
+    "The Gazebo joint rate is simulation-slowed by rotorVelocitySlowdownSim=10.",
+    "Python/Gazebo comparison is simulation evidence and not physical motor calibration.",
+    "The SITL arena and pose/IMU instruments are synthetic and do not establish campus or physical validity."
+  ],
+  "reproduction": {
+    "build_and_run_from_source_snapshot": true,
+    "command_samples": 212,
+    "joint_samples": 541,
+    "note": "Command/joint time offset varied between runs; the fit is diagnostic and does not establish a stable physical latency.",
+    "ros_domain_id": 86,
+    "run_output": "reproduction/aeronet_motor_step_reproduction/"
+  },
+  "published_analysis_script_sha256": "f04b7eb3e12eabcf3c926a5737def7bf2c8a3f9403a8b8eaf23f97722116d979",
+  "publication_note": "Workstation paths and credential-like values were redacted; bytecode caches were excluded; raw numeric telemetry was retained."
+}

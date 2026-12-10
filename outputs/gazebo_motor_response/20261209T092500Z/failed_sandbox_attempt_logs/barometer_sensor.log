@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "${AERONET_BUILD_ROOT}/root/robotics/aeronet_ros2_ws/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 5, in <module>
+    from rclpy.node import Node
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 83, in <module>
+    from rclpy.topic_endpoint_info import TopicEndpointInfo
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/topic_endpoint_info.py", line 18, in <module>
+    from rclpy.type_hash import TypeHash
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1128, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1187, in get_data
+KeyboardInterrupt
