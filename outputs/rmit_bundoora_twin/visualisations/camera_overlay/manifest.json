@@ -1,0 +1,42 @@
+{
+  "source_run": "outputs/rmit_bundoora_twin/runs/20261210T175933500706Z",
+  "source_video_sha256": "3e43baac5dd735507b9d3fc9e71e0271a4e48e2dffe43655e2e7101b3700e463",
+  "source_telemetry_sha256": "f952670f273cb2c55285c3374e202250e98460cb986063a399be36fc50598056",
+  "source_camera_times_sha256": "2cc7dc66600ca65505bb9ce0b2c5aca3bdb7a5fd90159cee1df458d2f7171957",
+  "frame_count": 288,
+  "frame_rate_hz": 20.0,
+  "timestamp_source": "camera_frame_times.csv simulation_time_s",
+  "interpolation": "duplicate-time samples averaged, then linearly interpolated within each stream",
+  "duplicate_samples_collapsed": {
+    "truth": 0,
+    "estimate": 234,
+    "motor": 126
+  },
+  "overlay_fields": [
+    "estimate_x_m",
+    "estimate_y_m",
+    "estimate_z_m",
+    "estimate_speed_mps",
+    "estimate_yaw_rad",
+    "truth_x_m",
+    "truth_y_m",
+    "truth_z_m",
+    "position_error_m",
+    "motor_0_radps",
+    "motor_1_radps",
+    "motor_2_radps",
+    "motor_3_radps"
+  ],
+  "outputs": {
+    "gazebo_flight_instrumented.mp4": "4824aa1c8d078d0b3db028baf334cec6669bd18edcf2a97ea2dd9476bff6ea41",
+    "frame_telemetry.csv": "d61d97b6f148f04688b2fc8b66b4f4d0d340872961868a8311cb6baeb050265d",
+    "frame_0000.png": "7d8ec6f50f2a40ab7e560e028ceccdefa207448298654e86f63fce5535adf931",
+    "frame_0144.png": "a24065126e35e87f82fe65d17c3b982ea4eae347917cff65c19fe0c21d68df28",
+    "frame_0287.png": "6d8096bc10ef1ee6f0105fd55f3894a9ec880a9eef64ff76d5193e6e9526adc4"
+  },
+  "limitations": [
+    "simulated only",
+    "one fixed camera",
+    "no communication telemetry in source run"
+  ]
+}

@@ -37,6 +37,25 @@ existing recorded SITL outputs and unresolved failures.
 
 ASJ
 
+## Frame-synchronous flight overlay
+
+Added a renderer for the retained 14.4 s Gazebo camera run. It uses recorded
+simulation-frame times, aligns truth, estimated state and motor speeds, writes
+one telemetry row per frame, and leaves telemetry blank when the stream does
+not cover a frame. The source recording remains unchanged. The generated
+instrumented video has 288 frames at 20 fps, three PNG stills and a manifest
+with source/output hashes. A visual check of the mid-flight frame shows the
+quadrotor, telemetry panel and shadow.
+
+The source has duplicated estimator and motor timestamps (234 and 126 rows);
+the renderer records and averages those groups before interpolation. The first
+camera frame precedes the first estimate by 2 ms, so the output marks its state
+unavailable. This documents the processing convention but does not provide an
+independent synchronisation validation. The camera remains fixed, the campus
+buildings are distant, and the run has no network telemetry.
+
+ASJ
+
 ## Native wrench allocator and measured output
 
 Implemented a C++ bounded weighted least-squares allocator over squared rotor
