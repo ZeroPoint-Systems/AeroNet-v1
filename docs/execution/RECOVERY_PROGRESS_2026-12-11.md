@@ -37,6 +37,35 @@ existing recorded SITL outputs and unresolved failures.
 
 ASJ
 
+## Recovered aerospace and ROS/Gazebo path
+
+Recovered the Antigrav `aerospace/` package and
+`robotics/aeronet_ros2_ws/src/aeronet_flight_control` into their domain paths.
+Also recovered the package's Gazebo bridge configuration and worlds. The source
+tree remains untouched; copied Python/ROS/Gazebo source and assets compared
+equal to Antigrav (excluding Python bytecode caches). The aerospace suite passed
+48 tests from the primary tree.
+
+Built the active ROS 2 Jazzy package with:
+`source /opt/ros/jazzy/setup.bash && colcon --log-base /tmp/aeronet_ros_build/log build --base-paths robotics/aeronet_ros2_ws/src --build-base /tmp/aeronet_ros_build/build --install-base /tmp/aeronet_ros_build/install --parallel-workers 2 --event-handlers console_direct+`
+The C++ controller and four sensor/estimator executables installed successfully.
+
+Ran `robotics/rmit/run_rmit_sitl.py` with ROS domain 118, the new install,
+`AERONET_SITL_WALL_TIMEOUT_S=180`, and the existing `generated_v5` campus world.
+Run `outputs/rmit_bundoora_twin/runs/20261210T174312053912Z/` completed 14.508 s
+simulated in 72.180 s wall time. All seven processes exited zero. It recorded
+2,334 truth rows, 7,996 estimates, 3,399 IMU samples, 2,279 simulated MoCap
+samples, 2,281 barometer samples, 6,872 rotor-joint rows and 284 camera frames.
+The video is 1280x720 at 20 fps for 14.2 s; the run checksum sidecar verifies.
+This verifies a simulated ROS/Gazebo data path, not physical vehicle fidelity.
+
+The fixed camera currently frames a largely static scene and does not show the
+aircraft clearly. Preserve this run as integration evidence; improve camera
+placement/tracking before using it as presentation footage. The MoCap and
+barometer sources are simulator-truth-derived, as recorded in the manifest.
+
+ASJ
+
 ## C++ multirotor dynamics
 
 Added `aeronet::vehicles::MultirotorModel` on the recovered C++ SE(3) stepper.
