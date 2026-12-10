@@ -90,3 +90,45 @@
 4. Add ROS graph/topic readiness checks and executable/dependency hashes to
    SITL capture, then compare logged simulator outputs against independent
    analytical cases.
+
+## 2026-12-10 — recovery milestone verification and package metadata
+
+The earlier preservation archive paths in `/tmp` were absent in this runtime.
+Before editing this clean review copy, new full-tree archives were created and
+read successfully with `tar -tf`:
+
+- Canonical tree SHA-256: `c6361eec6d5a38ad345374d6f70cab5f09f46b2e8b09c8d86840ffde8f427590`.
+- Antigrav tree SHA-256: `38af275ab89b5f250266f41390e6390a5893abcb83c0d8d3ade2598c082bdca4`.
+
+The committed recovery snapshot was exported from `recovery/cdia-cycle1` into
+an isolated directory. `PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:.
+python3 -m pytest -q tests/test_environment_atmosphere.py aeronet2/tests` passed
+with 54 passed and 1 skipped. The temporary environment used NumPy 2.5.5,
+SciPy 1.18.1, pytest 9.2.0 and SymPy 1.14.0. The initial run exposed that
+`aeronet2` calls `scipy.special.ndtr` without declaring SciPy; `scipy>=1.11`
+is now included in its runtime dependencies.
+
+`python3 scripts/verify_phase8_boundary_r2.py` and
+`python3 scripts/verify_phase9_equality_r4_k1.py` completed. The discrete-time
+verifier reported 108 exact symbolic identity checks and 108 numerical
+threshold checks for its configured integrator-chain cases. It also produced a
+forward-Euler counterexample with continuous poles at -10 and sampled spectral
+radius 2 at a 0.3 s step. This is finite case verification, not a proof for
+arbitrary systems or a quadrotor validation. The rerun data, stdout, source snapshot, report and checksums are retained in `outputs/theorem_verification/discrete_time_euler_20261210T074029Z/`.
+
+The root README was replaced with a status summary tied to these records and
+reproduction commands. No physical validation is claimed.
+
+The full committed test selection was run from the isolated review copy:
+`PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:. python3 -m pytest
+-q tests aeronet2/tests` → 182 passed, 1 skipped, 1 expected failure in
+45.42 s. The test run changed the Git hash and timestamp fields in
+the tracked `experiments/manifests/pilot_001.json`; this generated change was
+restored in the isolated copy and recorded as KD-018. It was not included in
+the milestone.
+
+`python3 -m pip wheel --no-deps --wheel-dir /tmp/aeronet-wheels ./aeronet2`
+built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
+`4f33bf5e56223f3fe134a1805cddb3c34495046b8ae7820c664a1c26c0ea5c88`).
+
+ASJ

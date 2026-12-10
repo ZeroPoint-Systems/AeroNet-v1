@@ -1,83 +1,55 @@
 # AeroNet
 
-## What is AeroNet?
-AeroNet is a research project investigating whether a critical information boundary exists in
-decentralised collective state estimation for UAV swarms, and whether that boundary can be
-predicted from sensing, communication, geometry and agent-availability parameters, and shifted
-by local, information-driven reconfiguration.
+AeroNet studies information limits in decentralised state estimation for cooperating UAVs. The repository contains the original research simulator and experiment pipeline, a separate `aeronet2` estimator prototype, mathematical verification scripts, and research records. These components have different scopes; the repository does not yet provide one validated, end-to-end aircraft research platform.
 
-## What is the research question?
-See [`research/research_question.md`](research/research_question.md) for the frozen statement.
-Short form:
+## Current evidence
 
-> Does a critical information boundary exist in decentralised collective estimation, how does it
-> scale with sensing, communication, geometry and agent availability, and can autonomous
-> information allocation shift it?
+The `aeronet2` Python package contains linear Gaussian process and observation models, decentralised estimation policies, communication models, covariance fusion, and a communication-decision prototype. Its reports and retained experiment outputs are under [`aeronet2/docs`](aeronet2/docs) and [`aeronet2/results`](aeronet2/results). The outputs are software-simulation evidence for their recorded configurations, not flight measurements.
 
-## What is the hypothesis?
-See [`research/hypotheses.md`](research/hypotheses.md) for the full set (H1–H8) and null
-hypotheses (H0-1, H0-2, H0-3).
+The theorem verification work records a Phase VIII equality counterexample, an audit of a Phase IX proof step, and finite checks for a forward-Euler integrator-chain result. See [`docs/execution/THEOREM_SOURCE_MAP.md`](docs/execution/THEOREM_SOURCE_MAP.md) and [`research/theorem_verification/discrete_time_euler_correction.md`](research/theorem_verification/discrete_time_euler_correction.md). The checks do not establish the broader information-bound claims or a correspondence to nonlinear quadrotor dynamics.
 
-## What is novel?
-See [`research/novelty_matrix.md`](research/novelty_matrix.md), built against the literature
-reviewed in [`research/literature_review.md`](research/literature_review.md).
+The complete Python selection on the recovery milestone produced 182 passed, 1 skipped and 1 expected failure. One test rewrites the tracked pilot manifest; see KD-018 in the execution defect register. The discrete-time verifier checks 108 parameter cases by exact symbolic identities and finite numerical eigenvalue calculations. These results are software checks, not physical validation. Execution records, known defects and outstanding work are indexed in [`docs/execution`](docs/execution).
 
-## What is the experimental method?
-See [`research/experimental_protocol.md`](research/experimental_protocol.md),
-[`research/variables.md`](research/variables.md), and the falsification tests pre-registered in
-[`research/falsification_tests.md`](research/falsification_tests.md).
+## Repository guide
 
-## What is the current status?
+- [`research`](research) — research questions, hypotheses, theorem reviews and literature material.
+- [`aeronet2`](aeronet2) — a separately packaged decentralised-estimation prototype and its experiments.
+- [`simulation`](simulation) — simulation models and environment components.
+- [`experiments`](experiments) and [`analysis`](analysis) — experiment configurations, runners and analysis tools.
+- [`algorithms`](algorithms) — controller and estimator implementations.
+- [`theory`](theory) — mathematical source material.
+- [`docs/execution`](docs/execution) — progress, validation, defect, experiment and requirement records.
+- [`tests`](tests) — Python test suite.
 
-| Component                    | Status |
-|-------------------------------|--------|
-| Research question              | In progress |
-| Literature review               | Not started |
-| Theory                          | Not started |
-| Simulator                       | In progress (sprint 1: static agents, no movement or geometry) |
-| Baselines                       | Not started |
-| AeroNet controller               | Not started |
-| Main experiment                  | Not started |
-| Physical platform                 | Not started |
-| Physical validation               | Not started |
-| Analysis                         | In progress (candidate metrics only, no boundary criterion yet) |
-| Paper                            | Not started |
+ROS 2, Gazebo, hardware and other development material may have separate dependencies and validation status. Consult the subsystem documentation and execution registers before interpreting a build or result as integrated system evidence.
 
-Update this table as the project progresses. Use only: `Not started`, `In progress`, `Complete`,
-`Blocked`.
+## Install and run the Python checks
 
-## How is the repository organised?
+Use Python 3.10 or newer. From the repository root:
 
-```text
-AeroNet/
-├── research/       # the scientific argument and pre-registered plan
-├── theory/         # mathematical framework and models
-├── simulation/      # the controlled experimental instrument
-├── algorithms/      # baseline and AeroNet algorithm implementations
-├── experiments/     # experimental campaigns (pilot, main, ablations, ...)
-├── hardware/        # physical validation platform
-├── analysis/        # turning raw measurements into evidence
-├── papers/          # manuscripts
-├── competition/     # ISEF / Conrad / WRO specific materials
-├── docs/            # software architecture, contracts, testing, reproducibility
-└── tests/           # the test suite, mirroring the simulation package
+```sh
+python -m pip install -e '.[dev]'
+python -m pip install -e './aeronet2[dev]'
+PYTHONPATH=aeronet2/src:. python -m pytest -q tests aeronet2/tests
 ```
 
-See each folder's own README for details, and see `docs/architecture.md` for how the software in `simulation/`, `experiments/` and `analysis/` fits together.
+The root package and `aeronet2` have separate dependency metadata. The `aeronet2` package uses NumPy and SciPy; its optional development dependencies include pytest and Matplotlib.
 
-## How do you reproduce the simulation?
-1. Create the environment: `conda env create -f environment.yml` (or `pip install -r requirements.txt`).
-2. Pick or write a config under `experiments/configs/`, following the fields set out in `experiments/runners/config.py`.
-3. Run it: `python -m experiments.runners.run_experiment --config experiments/configs/pilot_001.yaml`.
-4. The result is written to `experiments/raw/<experiment_id>/`, with a manifest also copied to `experiments/manifests/`.
-5. Validate the codebase itself first: `pytest`, or, if pytest is not installed, `python tests/run_all.py` runs every test that does not need a pytest fixture. See `docs/testing_strategy.md`.
+Run the exact Phase VIII and Phase IX example checks with:
 
-## How do you reproduce the analysis?
-1. Every dataset under `experiments/processed/` is derived from `experiments/raw/` via scripts in `analysis/preprocessing/`.
-2. Every figure in `papers/` is generated by code in `analysis/visualisation/`, never edited by hand.
-3. See `analysis/reproducibility/` for the exact commands to regenerate datasets, figures and tables from a given experiment manifest.
+```sh
+python scripts/verify_phase8_boundary_r2.py
+python scripts/verify_phase9_equality_r4_k1.py
+```
 
-## Rules
-This repository follows 20 non-negotiable rules (traceability, no cherry-picking, no
-post-hoc hypothesis changes, no information leakage into AeroNet, etc.), see
-`CONTRIBUTING.md` for the full list before touching `experiments/` or `analysis/`.
+The discrete-time verifier requires NumPy and SymPy and writes its evidence to an explicit output directory:
+
+```sh
+python scripts/verify_discrete_time_theorem.py --output /tmp/aeronet-discrete-time-check
+```
+
+Each script's scope and evidence level are described alongside its output. Preserve failed runs and report simulated duration separately from wall time.
+
+## Limitations
+
+The available results do not establish physical aircraft performance, calibrated sensor or propulsion models, site-wide environmental fidelity, or general theorem validity. ROS/Gazebo source and run records must be checked against the current validation register; the presence of a model, package or output file alone is not evidence that an integrated experiment passed. No physical flight validation is recorded in this repository milestone.
