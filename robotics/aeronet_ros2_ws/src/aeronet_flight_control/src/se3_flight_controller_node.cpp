@@ -1,6 +1,7 @@
 #include <Eigen/Dense>
 #include <Eigen/Geometry>
 #include <algorithm>
+#include <array>
 #include <chrono>
 #include <cmath>
 #include <map>
@@ -12,6 +13,7 @@
 #include "nav_msgs/msg/odometry.hpp"
 #include "rclcpp/rclcpp.hpp"
 #include "sensor_msgs/msg/imu.hpp"
+#include "aeronet/control/multirotor_allocator.hpp"
 
 namespace aeronet_ros2 {
 
@@ -45,7 +47,25 @@ public:
         double izz = declare_parameter<double>("izz", 0.005347956544);
         inertia_ = Eigen::Vector3d(ixx, iyy, izz).asDiagonal();
 
+        aeronet::vehicles::MultirotorParameters vehicle_parameters;
+        vehicle_parameters.mass_kg = mass_;
+        vehicle_parameters.gravity_m_s2 = 9.81;
+        vehicle_parameters.inertia_kg_m2 = inertia_;
+        const std::array<Eigen::Vector3d, 4> rotor_positions{
+            Eigen::Vector3d(arm_xy_, -arm_xy_, 0.0),
+            Eigen::Vector3d(-arm_xy_, arm_xy_, 0.0),
+            Eigen::Vector3d(arm_xy_, arm_xy_, 0.0),
+            Eigen::Vector3d(-arm_xy_, -arm_xy_, 0.0)};
+        for (std::size_t i = 0; i < rotor_positions.size(); ++i) {
+            vehicle_parameters.rotors.push_back({
+                rotor_positions[i], i < 2 ? -1 : 1, k_thrust_,
+                c_torque_ * k_thrust_, max_motor_rad_s_, 0.02, 0.02});
+        }
+        allocator_ = std::make_unique<aeronet::control::MultirotorAllocator>(
+            vehicle_parameters);
+
         multi_agent_mode_ = declare_parameter<bool>("multi_agent_mode", false);
+        enable_cbf_ = declare_parameter<bool>("enable_cbf", true);
         hover_z_ = declare_parameter<double>("hover_z", 1.20);
         goal_x_ = declare_parameter<double>("goal_x", 1.0);
         goal_y_ = declare_parameter<double>("goal_y", 0.5);
@@ -92,6 +112,10 @@ public:
 
 private:
     void on_odom(const nav_msgs::msg::Odometry::SharedPtr msg) {
+        const rclcpp::Time state_stamp(msg->header.stamp, get_clock()->get_clock_type());
+        if (has_odom_ && state_stamp <= last_odom_stamp_) {
+            return;
+        }
         p_ << msg->pose.pose.position.x, msg->pose.pose.position.y, msg->pose.pose.position.z;
         v_ << msg->twist.twist.linear.x, msg->twist.twist.linear.y, msg->twist.twist.linear.z;
         Eigen::Quaterniond q(
@@ -100,7 +124,7 @@ private:
             msg->pose.pose.orientation.y,
             msg->pose.pose.orientation.z);
         R_ = q.normalized().toRotationMatrix();
-        last_odom_receipt_ = now();
+        last_odom_stamp_ = state_stamp;
         if (!has_odom_) {
             p_start_ = p_;
             t_start_ = now();
@@ -109,10 +133,14 @@ private:
     }
 
     void on_imu(const sensor_msgs::msg::Imu::SharedPtr msg) {
+        const rclcpp::Time imu_stamp(msg->header.stamp, get_clock()->get_clock_type());
+        if (has_imu_ && imu_stamp <= last_imu_stamp_) {
+            return;
+        }
         omega_ << msg->angular_velocity.x,
                   msg->angular_velocity.y,
                   msg->angular_velocity.z;
-        last_imu_receipt_ = now();
+        last_imu_stamp_ = imu_stamp;
         has_imu_ = true;
     }
 
@@ -180,8 +208,8 @@ private:
             return;
         }
         const auto current_time = now();
-        if ((current_time - last_odom_receipt_).seconds() > state_timeout_s_
-            || (current_time - last_imu_receipt_).seconds() > state_timeout_s_) {
+        if ((current_time - last_odom_stamp_).seconds() > state_timeout_s_
+            || (current_time - last_imu_stamp_).seconds() > state_timeout_s_) {
             actuator_msgs::msg::Actuators stop_msg;
             stop_msg.header.stamp = current_time;
             stop_msg.velocity.assign(4, 0.0);
@@ -196,7 +224,7 @@ private:
         Eigen::Vector3d a_nom = (-kx_.cwiseProduct(p_ - p_ref) - kv_.cwiseProduct(v_ - v_ref)) / mass_ + a_ref;
 
         // Decentralised relative-velocity CBF + right-hand tangential curl using ONLY local_rx
-        if (multi_agent_mode_) {
+        if (multi_agent_mode_ && enable_cbf_) {
             for (const auto& kv_n : neighbours_) {
                 const auto& nb = kv_n.second;
                 Eigen::Vector3d dp = p_ - nb.p;
@@ -245,23 +273,23 @@ private:
         Eigen::Vector3d torque =
             -kR_.cwiseProduct(eR) - kOm_.cwiseProduct(eOm) + omega_.cross(inertia_ * omega_);
 
-        const double tx_l = torque.x() / arm_xy_;
-        const double ty_l = torque.y() / arm_xy_;
-        const double tz_q = torque.z() / c_torque_;
-        double f[4] = {
-            0.25 * (thrust - tx_l - ty_l - tz_q),
-            0.25 * (thrust + tx_l + ty_l - tz_q),
-            0.25 * (thrust + tx_l - ty_l + tz_q),
-            0.25 * (thrust - tx_l + ty_l + tz_q),
-        };
-
-        const double f_max = k_thrust_ * max_motor_rad_s_ * max_motor_rad_s_;
+        const auto allocation = allocator_->allocate({thrust, torque});
         actuator_msgs::msg::Actuators act_msg;
         act_msg.header.stamp = now();
-        act_msg.velocity.resize(4);
-        for (int i = 0; i < 4; ++i) {
-            double fi = std::clamp(f[i], 0.0, f_max);
-            act_msg.velocity[i] = std::sqrt(fi / k_thrust_);
+        if (!allocation.converged) {
+            act_msg.velocity.assign(4, 0.0);
+            motor_pub_->publish(act_msg);
+            RCLCPP_WARN_THROTTLE(
+                get_logger(), *get_clock(), 2000,
+                "Native rotor allocation did not converge; zero motor command sent");
+            return;
+        }
+        act_msg.velocity = allocation.motor_speeds_rad_s;
+        if (allocation.saturated) {
+            RCLCPP_WARN_THROTTLE(
+                get_logger(), *get_clock(), 2000,
+                "Native rotor allocation reached a speed bound; wrench residual %.4g N/Nm",
+                allocation.residual.norm());
         }
         motor_pub_->publish(act_msg);
 
@@ -280,6 +308,7 @@ private:
     double mass_{0.792}, wc_pos_{2.8}, wc_att_{14.0}, rate_hz_{250.0};
     double arm_xy_{0.15556}, k_thrust_{8.54858e-06}, c_torque_{0.016}, max_motor_rad_s_{1100.0};
     bool multi_agent_mode_{false};
+    bool enable_cbf_{true};
     double hover_z_{1.20}, goal_x_{1.0}, goal_y_{0.5}, r_safe_eff_{1.40}, cbf_gain_{2.5};
     double state_timeout_s_{0.20};
 
@@ -289,9 +318,10 @@ private:
     Eigen::Vector3d v_{Eigen::Vector3d::Zero()}, omega_{Eigen::Vector3d::Zero()};
     Eigen::Matrix3d R_{Eigen::Matrix3d::Identity()};
     std::map<std::string, NeighbourState> neighbours_;
+    std::unique_ptr<aeronet::control::MultirotorAllocator> allocator_;
     rclcpp::Time t_start_;
-    rclcpp::Time last_odom_receipt_;
-    rclcpp::Time last_imu_receipt_;
+    rclcpp::Time last_odom_stamp_;
+    rclcpp::Time last_imu_stamp_;
     bool has_odom_{false};
     bool has_imu_{false};
 

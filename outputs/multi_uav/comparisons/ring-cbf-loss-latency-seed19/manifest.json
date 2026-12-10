@@ -1,0 +1,24 @@
+{
+  "comparison_id": "ring_waypoints_cbf_packet_loss_latency_seed19",
+  "evidence_level": "simulated",
+  "cbf_run": "/mnt/c/users/adil/aeronet/aeronet/outputs/multi_uav/runs/20261210T194155964321Z",
+  "no_cbf_run": "/mnt/c/users/adil/aeronet/aeronet/outputs/multi_uav/runs/20261210T194431788365Z",
+  "controlled_network": {
+    "topology": "ring",
+    "packet_loss_probability": 0.1,
+    "latency_ms": 50.0,
+    "bandwidth_bytes_per_s_per_link": 0.0,
+    "partition_start_s": -1.0,
+    "partition_duration_s": 0.0,
+    "seed": 19
+  },
+  "same_mission_and_network_configuration": true,
+  "independent_replicates": 1,
+  "statistical_claim": false,
+  "output_figures": [
+    "figures/cbf_ablation_comparison.png",
+    "figures/cbf_ablation_comparison.pdf"
+  ],
+  "metrics_csv": "data/agent_comparison.csv",
+  "interpretation": "Descriptive matched-run ablation only. It does not establish that CBF caused a failure or that packet loss caused the observed outcome."
+}

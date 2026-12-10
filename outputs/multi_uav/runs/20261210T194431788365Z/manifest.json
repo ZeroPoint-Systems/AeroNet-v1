@@ -1,0 +1,177 @@
+{
+  "experiment_id": "four_uav_ring_waypoints",
+  "run_id": "20261210T194431788365Z",
+  "created_utc": "2026-12-10T19:45:33.330615+00:00",
+  "evidence_level": "simulated",
+  "world": "/mnt/c/users/adil/aeronet/aeronet/robotics/gazebo/worlds/aeronet_multi_uav_arena.sdf",
+  "world_sha256": "7e5d4bda951614995b1486efe34bac285ec349326a6f06c52502eecbed1d49b5",
+  "bridge_config": "/mnt/c/users/adil/aeronet/aeronet/robotics/gazebo/config/ros_gz_multi_bridge.yaml",
+  "bridge_config_sha256": "a523428b8df9d659f9f5acb25608339a010f431d7c3ac2b2f28c499631d702ba",
+  "source_revision": "8e3f953254cb5ee640184e1d0dc4cbe081972ac2",
+  "ros_domain_id": 76,
+  "requested_simulation_duration_s": 14.5,
+  "observed_simulation_time_s": 14.504,
+  "wall_duration_s": 61.57171424399712,
+  "mission_profile": "ring_waypoints",
+  "cbf_enabled": false,
+  "network": {
+    "topology": "ring",
+    "packet_loss_probability": 0.1,
+    "latency_ms": 50.0,
+    "bandwidth_bytes_per_s_per_link": 0.0,
+    "partition_start_s": -1.0,
+    "partition_duration_s": 0.0,
+    "seed": 19
+  },
+  "sample_counts_by_stream_and_agent": {
+    "truth": [
+      1702,
+      1704,
+      1704,
+      1701
+    ],
+    "estimate": [
+      2168,
+      2174,
+      2148,
+      2160
+    ],
+    "mocap": [
+      1618,
+      1611,
+      1581,
+      1584
+    ],
+    "barometer": [
+      1607,
+      1585,
+      1598,
+      1590
+    ],
+    "imu": [
+      2024,
+      2022,
+      2019,
+      2011
+    ],
+    "motor": [
+      2143,
+      2130,
+      2095,
+      2115
+    ]
+  },
+  "telemetry_rows": 3828,
+  "camera_frames": 279,
+  "video_exit_code": 0,
+  "process_exit_codes": {
+    "gazebo": 0,
+    "bridge": 0,
+    "fleet": 0
+  },
+  "telemetry_csv": "data/fleet_telemetry.csv",
+  "network_events_csv": "data/network_events.csv",
+  "camera_times_csv": "data/camera_frame_times.csv",
+  "video": "video/arena_overview.mp4",
+  "mission_metrics": [
+    {
+      "agent_id": 0,
+      "goal_x_m": 0.0,
+      "goal_y_m": 2.5,
+      "final_window_mean_x_m": 0.001567000950189668,
+      "final_window_mean_y_m": 2.4983822619685707,
+      "final_window_mean_altitude_m": 1.200003167484913,
+      "horizontal_goal_error_m": 0.0022522362922721977,
+      "goal_reached": true
+    },
+    {
+      "agent_id": 1,
+      "goal_x_m": 0.0,
+      "goal_y_m": -2.5,
+      "final_window_mean_x_m": 0.0038153597603317376,
+      "final_window_mean_y_m": -2.497675149630849,
+      "final_window_mean_altitude_m": 1.1985556261716281,
+      "horizontal_goal_error_m": 0.004467874140986916,
+      "goal_reached": true
+    },
+    {
+      "agent_id": 2,
+      "goal_x_m": -2.5,
+      "goal_y_m": 0.0,
+      "final_window_mean_x_m": -2.4991546384670476,
+      "final_window_mean_y_m": 0.0016801517219365337,
+      "final_window_mean_altitude_m": 1.1992423927066467,
+      "horizontal_goal_error_m": 0.001880836497445223,
+      "goal_reached": true
+    },
+    {
+      "agent_id": 3,
+      "goal_x_m": 2.5,
+      "goal_y_m": 0.0,
+      "final_window_mean_x_m": 2.502888684519792,
+      "final_window_mean_y_m": -0.0009232302927806988,
+      "final_window_mean_altitude_m": 1.2007963917504179,
+      "horizontal_goal_error_m": 0.0030326312714198628,
+      "goal_reached": true
+    }
+  ],
+  "mission_success_criteria": {
+    "final_window_s": 1.0,
+    "horizontal_goal_error_max_m": 0.5,
+    "altitude_range_m": [
+      0.9,
+      1.5
+    ],
+    "all_agents_must_pass": true
+  },
+  "result_status": "completed",
+  "analysis_outputs": {
+    "figure_paths": [
+      "figures/fleet_mission_diagnostics.png",
+      "figures/fleet_mission_diagnostics.pdf"
+    ],
+    "agent_metrics_csv": "data/agent_metrics.csv",
+    "separation_metrics_csv": "data/separation_metrics.csv",
+    "minimum_pairwise_separation_m": 2.364871185347993,
+    "analysis_script": "robotics/gazebo/analyse_multi_uav_sitl.py",
+    "analysis_status": "reproducible_from_recorded_run_data"
+  },
+  "source_file_sha256": {
+    "simulation/cpp/core/include/aeronet/control/multirotor_allocator.hpp": "72de18226d7eca13618019445283692105406a07c5e33cced51a7c01942ce5e6",
+    "simulation/cpp/core/src/multirotor_allocator.cpp": "d6ee3f577a38d29e5f507a858c08963ee25de467427f573c30de6159a14dfe3d",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/se3_flight_controller_node.cpp": "83cff914dbb2f37e5c0a36ed970749669e3c0a5a3d1dca14a02140ec129123fe",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/network_emulator_node.cpp": "99e057586cc8e102d7d728a4663ed4bbd926d9a0622195e94297016429bd776a",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/launch/multi_uav_launch.py": "72502155249c17cb8cd919af180c49d9448bc53d82d668a4286abe317eade158",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/mekf_state_estimator_node.py": "e82e89ebc781f72952876cafe829e98a193fd8466487195ef465b0588a435ead",
+    "aerospace/estimation/mekf_se3.py": "209c99232a9235eb893d40207addd8495f22c3afbc7a231ca59cc029ac2d43f1",
+    "robotics/gazebo/run_multi_uav_sitl.py": "1ed0126da30073da3d46faf85c96e81305a1aaed2e11e0608dc798a628503ee7",
+    "robotics/gazebo/worlds/aeronet_multi_uav_arena.sdf": "7e5d4bda951614995b1486efe34bac285ec349326a6f06c52502eecbed1d49b5",
+    "robotics/gazebo/config/ros_gz_multi_bridge.yaml": "a523428b8df9d659f9f5acb25608339a010f431d7c3ac2b2f28c499631d702ba"
+  },
+  "source_tree_changes_present": true,
+  "telemetry_overlay": {
+    "status": "rendered",
+    "evidence_level": "simulated",
+    "source_video": "video/arena_overview.mp4",
+    "source_video_sha256": "3d09d3ea83c2b9d52cc8ef89d1697ea0bcb294fac26b50b217a1aa09fdec40ad",
+    "camera_timestamps_csv": "data/camera_frame_times.csv",
+    "telemetry_csv": "data/fleet_telemetry.csv",
+    "alignment": "linear interpolation in simulation time; no extrapolation",
+    "frame_count": 279,
+    "frames_per_second": 20.0,
+    "resolution_px": [
+      960,
+      540
+    ],
+    "annotated_video": "video/arena_overview_telemetry.mp4",
+    "first_frame_png": "figures/arena_overview_telemetry.png",
+    "keyframes": [
+      "figures/keyframes/mission_01.0s.png",
+      "figures/keyframes/mission_02.5s.png",
+      "figures/keyframes/mission_05.0s.png",
+      "figures/keyframes/mission_09.5s.png",
+      "figures/keyframes/mission_12.0s.png"
+    ],
+    "original_video_preserved": true
+  }
+}

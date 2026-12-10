@@ -14,10 +14,16 @@ find_package(actuator_msgs REQUIRED)
 find_package(ros_gz_interfaces REQUIRED)
 find_package(Eigen3 3.4 REQUIRED NO_MODULE)
 
+get_filename_component(AERONET_SOURCE_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../../../.." ABSOLUTE)
+set(AERONET_CORE_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(AERONET_CORE_BUILD_TOOLS OFF CACHE BOOL "" FORCE)
+add_subdirectory("${AERONET_SOURCE_ROOT}/simulation/cpp/core"
+  "${CMAKE_CURRENT_BINARY_DIR}/aeronet_native_core")
+
 add_executable(se3_flight_controller_node
   src/se3_flight_controller_node.cpp
 )
-target_link_libraries(se3_flight_controller_node Eigen3::Eigen)
+target_link_libraries(se3_flight_controller_node aeronet_core Eigen3::Eigen)
 ament_target_dependencies(se3_flight_controller_node
   rclcpp
   geometry_msgs
@@ -28,7 +34,10 @@ ament_target_dependencies(se3_flight_controller_node
 )
 target_compile_options(se3_flight_controller_node PRIVATE -Wall -Wextra)
 
-get_filename_component(AERONET_SOURCE_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../../../.." ABSOLUTE)
+add_executable(aeronet_network_emulator_node src/network_emulator_node.cpp)
+ament_target_dependencies(aeronet_network_emulator_node rclcpp nav_msgs)
+target_compile_options(aeronet_network_emulator_node PRIVATE -Wall -Wextra)
+
 ament_get_python_install_dir(PYTHON_INSTALL_DIR)
 set(AMENT_CMAKE_ENVIRONMENT_HOOKS_DESC_pythonpath
   "prepend-non-duplicate;PYTHONPATH;${PYTHON_INSTALL_DIR}")
@@ -56,7 +65,7 @@ install(PROGRAMS scripts/mekf_state_estimator_node.py
   RENAME mekf_state_estimator_node
 )
 
-install(TARGETS se3_flight_controller_node
+install(TARGETS se3_flight_controller_node aeronet_network_emulator_node
   DESTINATION lib/${PROJECT_NAME}
 )
 

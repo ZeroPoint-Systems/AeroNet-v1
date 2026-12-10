@@ -1,0 +1,129 @@
+[INFO] [launch]: All log files can be found below /tmp/aeronet_ros_logs/2026-12-11-06-35-08-606265-27JIBUAM-5CD706-49804
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [49866]
+[INFO] [mocap_sensor_node-2]: process started with pid [49867]
+[INFO] [barometer_sensor_node-3]: process started with pid [49868]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [49869]
+[INFO] [se3_flight_controller_node-5]: process started with pid [49870]
+[INFO] [imu_sensor_node-6]: process started with pid [49871]
+[INFO] [mocap_sensor_node-7]: process started with pid [49872]
+[INFO] [barometer_sensor_node-8]: process started with pid [49873]
+[INFO] [mekf_state_estimator_node-9]: process started with pid [49874]
+[INFO] [se3_flight_controller_node-10]: process started with pid [49877]
+[INFO] [imu_sensor_node-11]: process started with pid [49878]
+[INFO] [mocap_sensor_node-12]: process started with pid [49879]
+[INFO] [barometer_sensor_node-13]: process started with pid [49880]
+[INFO] [mekf_state_estimator_node-14]: process started with pid [49881]
+[INFO] [se3_flight_controller_node-15]: process started with pid [49882]
+[INFO] [imu_sensor_node-16]: process started with pid [49883]
+[INFO] [mocap_sensor_node-17]: process started with pid [49884]
+[INFO] [barometer_sensor_node-18]: process started with pid [49885]
+[INFO] [mekf_state_estimator_node-19]: process started with pid [49886]
+[INFO] [se3_flight_controller_node-20]: process started with pid [49887]
+[INFO] [aeronet_network_emulator_node-21]: process started with pid [49890]
+[se3_flight_controller_node-5] [INFO] [1796931309.020511257] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[aeronet_network_emulator_node-21] [INFO] [1796931309.290364053] [aeronet_network_emulator]: network emulator ready: agents=4 topology=ring loss=0.000 latency=0.000 ms bandwidth=0.0 B/s
+[se3_flight_controller_node-20] [INFO] [1796931309.301670575] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-10] [INFO] [1796931309.314788937] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-15] [INFO] [1796931309.330717328] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[mekf_state_estimator_node-4] [WARN] [1796931317.634957922] [uav_0.state_estimator_0]: Large MoCap innovation 0.262 m; position correction 0.003 m, measurement age 0.016 s, position variance [2.4271726836277493e-07, 2.4271726836277493e-07, 2.4271718337649724e-07]
+[mekf_state_estimator_node-4] [WARN] [1796931317.676622097] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.337 m)
+[mekf_state_estimator_node-19] [WARN] [1796931318.193864241] [uav_3.state_estimator_3]: Large MoCap innovation 0.253 m; position correction 0.003 m, measurement age 0.012 s, position variance [3.1645369333105495e-07, 3.1645369333105495e-07, 3.164535488526904e-07]
+[mekf_state_estimator_node-19] [WARN] [1796931318.223561604] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.298 m)
+[mekf_state_estimator_node-19] [WARN] [1796931319.183039833] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.252 m)
+[mekf_state_estimator_node-4] [WARN] [1796931320.477988277] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.277 m)
+[mekf_state_estimator_node-19] [WARN] [1796931321.403564465] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.278 m)
+[mekf_state_estimator_node-4] [WARN] [1796931322.123322265] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.316 m)
+[se3_flight_controller_node-5] [WARN] [1796931322.152396589] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 4.884 N/Nm
+[mekf_state_estimator_node-4] [WARN] [1796931322.437115931] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.318 m)
+[mekf_state_estimator_node-4] [WARN] [1796931322.759623970] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.292 m)
+[mekf_state_estimator_node-19] [WARN] [1796931323.098702371] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.290 m)
+[mekf_state_estimator_node-4] [WARN] [1796931323.119162877] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.293 m)
+[se3_flight_controller_node-20] [WARN] [1796931323.123880845] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 3.348 N/Nm
+[mekf_state_estimator_node-19] [WARN] [1796931323.514139941] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.285 m)
+[mekf_state_estimator_node-4] [WARN] [1796931323.526675922] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.287 m)
+[mekf_state_estimator_node-19] [WARN] [1796931323.984998361] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.267 m)
+[mekf_state_estimator_node-4] [WARN] [1796931324.773366734] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.411 m)
+[mekf_state_estimator_node-4] [WARN] [1796931325.020921574] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.333 m)
+[mekf_state_estimator_node-19] [WARN] [1796931325.089455711] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.333 m)
+[mekf_state_estimator_node-4] [WARN] [1796931325.199086014] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.321 m)
+[mekf_state_estimator_node-19] [WARN] [1796931325.459713960] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.310 m)
+[mekf_state_estimator_node-4] [WARN] [1796931325.470249296] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.348 m)
+[mekf_state_estimator_node-4] [WARN] [1796931325.637716037] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.339 m)
+[mekf_state_estimator_node-19] [WARN] [1796931325.770573440] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.329 m)
+[mekf_state_estimator_node-4] [WARN] [1796931325.982851194] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.309 m)
+[mekf_state_estimator_node-19] [WARN] [1796931326.139343387] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.313 m)
+[mekf_state_estimator_node-4] [WARN] [1796931326.275987574] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.338 m)
+[mekf_state_estimator_node-19] [WARN] [1796931326.402637091] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.285 m)
+[mekf_state_estimator_node-4] [WARN] [1796931326.558087019] [uav_0.state_estimator_0]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.313 m)
+[mekf_state_estimator_node-19] [WARN] [1796931326.942206402] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.278 m)
+[mekf_state_estimator_node-19] [WARN] [1796931327.285784695] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.304 m)
+[mekf_state_estimator_node-19] [WARN] [1796931327.647686479] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.310 m)
+[mekf_state_estimator_node-19] [WARN] [1796931327.994602983] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.305 m)
+[mekf_state_estimator_node-19] [WARN] [1796931328.466404785] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.287 m)
+[se3_flight_controller_node-5] [WARN] [1796931328.849476016] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 4.849 N/Nm
+[mekf_state_estimator_node-19] [WARN] [1796931329.302208180] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.276 m)
+[mekf_state_estimator_node-19] [WARN] [1796931329.850215272] [uav_3.state_estimator_3]: Resetting divergent navigation state after 3 MoCap innovations above 0.250 m (latest 0.282 m)
+[se3_flight_controller_node-20] [WARN] [1796931329.874611660] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 2.482 N/Nm
+[se3_flight_controller_node-5] [WARN] [1796931336.245113144] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 5.587 N/Nm
+[se3_flight_controller_node-20] [WARN] [1796931337.416684286] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 5.985 N/Nm
+[se3_flight_controller_node-5] [WARN] [1796931345.430470628] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.053 N/Nm
+[se3_flight_controller_node-20] [WARN] [1796931346.600773995] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 7.268 N/Nm
+[se3_flight_controller_node-5] [WARN] [1796931352.478719723] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.037 N/Nm
+[se3_flight_controller_node-20] [WARN] [1796931353.846186220] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 7.201 N/Nm
+[se3_flight_controller_node-5] [WARN] [1796931361.271301341] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.034 N/Nm
+[se3_flight_controller_node-20] [WARN] [1796931362.495121840] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 7.234 N/Nm
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [aeronet_network_emulator_node-21]: sending signal 'SIGINT' to process[aeronet_network_emulator_node-21]
+[INFO] [se3_flight_controller_node-20]: sending signal 'SIGINT' to process[se3_flight_controller_node-20]
+[INFO] [mekf_state_estimator_node-19]: sending signal 'SIGINT' to process[mekf_state_estimator_node-19]
+[ERROR] [aeronet_network_emulator_node-21]: process has died [pid 49890, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/aeronet_network_emulator_node --ros-args -r __node:=aeronet_network_emulator --params-file /tmp/launch_params_v6v6c5q5'].
+[INFO] [barometer_sensor_node-18]: sending signal 'SIGINT' to process[barometer_sensor_node-18]
+[INFO] [mocap_sensor_node-17]: sending signal 'SIGINT' to process[mocap_sensor_node-17]
+[INFO] [imu_sensor_node-16]: sending signal 'SIGINT' to process[imu_sensor_node-16]
+[ERROR] [mocap_sensor_node-17]: process has died [pid 49884, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_jex1113u'].
+[INFO] [se3_flight_controller_node-15]: sending signal 'SIGINT' to process[se3_flight_controller_node-15]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 49870]
+[ERROR] [mekf_state_estimator_node-19]: process has died [pid 49886, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_9p290xsv'].
+[INFO] [se3_flight_controller_node-15]: process has finished cleanly [pid 49882]
+[ERROR] [barometer_sensor_node-18]: process has died [pid 49885, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_34qelaxe'].
+[INFO] [mekf_state_estimator_node-14]: sending signal 'SIGINT' to process[mekf_state_estimator_node-14]
+[ERROR] [imu_sensor_node-16]: process has died [pid 49883, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_ovrdmcek'].
+[INFO] [se3_flight_controller_node-20]: process has finished cleanly [pid 49887]
+[INFO] [se3_flight_controller_node-10]: process has finished cleanly [pid 49877]
+[INFO] [barometer_sensor_node-13]: sending signal 'SIGINT' to process[barometer_sensor_node-13]
+[INFO] [mocap_sensor_node-12]: sending signal 'SIGINT' to process[mocap_sensor_node-12]
+[ERROR] [mekf_state_estimator_node-14]: process has died [pid 49881, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_m05k77l0'].
+[INFO] [imu_sensor_node-11]: sending signal 'SIGINT' to process[imu_sensor_node-11]
+[ERROR] [barometer_sensor_node-13]: process has died [pid 49880, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_bxa9q7dx'].
+[ERROR] [mocap_sensor_node-12]: process has died [pid 49879, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_3k_57trl'].
+[INFO] [mekf_state_estimator_node-9]: sending signal 'SIGINT' to process[mekf_state_estimator_node-9]
+[ERROR] [imu_sensor_node-11]: process has died [pid 49878, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_dn8cuqea'].
+[INFO] [barometer_sensor_node-8]: sending signal 'SIGINT' to process[barometer_sensor_node-8]
+[INFO] [mocap_sensor_node-7]: sending signal 'SIGINT' to process[mocap_sensor_node-7]
+[ERROR] [mekf_state_estimator_node-9]: process has died [pid 49874, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_8ybhle2r'].
+[INFO] [imu_sensor_node-6]: sending signal 'SIGINT' to process[imu_sensor_node-6]
+[ERROR] [barometer_sensor_node-8]: process has died [pid 49873, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_mjfxh35t'].
+[ERROR] [mocap_sensor_node-7]: process has died [pid 49872, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_e4vwzmgd'].
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 49869]
+[ERROR] [imu_sensor_node-6]: process has died [pid 49871, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_9654bbx9'].
+[INFO] [barometer_sensor_node-3]: sending signal 'SIGINT' to process[barometer_sensor_node-3]
+[INFO] [mocap_sensor_node-2]: sending signal 'SIGINT' to process[mocap_sensor_node-2]
+[INFO] [imu_sensor_node-1]: sending signal 'SIGINT' to process[imu_sensor_node-1]
+[INFO] [imu_sensor_node-1]: process has finished cleanly [pid 49866]
+[se3_flight_controller_node-15] [INFO] [1796931368.268674113] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [barometer_sensor_node-3]: process has died [pid 49868, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_1zj22ace'].
+[ERROR] [mocap_sensor_node-2]: process has died [pid 49867, exit code -2, cmd '/tmp/aeronet_multi_uav_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_ebco4te2'].
+[se3_flight_controller_node-20] [INFO] [1796931368.269170885] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[aeronet_network_emulator_node-21] [INFO] [1796931368.269634601] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-5] [INFO] [1796931368.272114849] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-10] [INFO] [1796931368.273546704] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1796931368.277476336] [uav_0.state_estimator_0]: Estimator samples: IMU received=3159, integrated=0, non-monotonic=3159, gaps skipped=0, maximum IMU dt=0.000000 s, MoCap=1712, last MoCap time=14.648, last position innovation=0.005816 m
+[mekf_state_estimator_node-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[mekf_state_estimator_node-19] [INFO] [1796931368.287319436] [uav_3.state_estimator_3]: Estimator samples: IMU received=3131, integrated=0, non-monotonic=3131, gaps skipped=0, maximum IMU dt=0.000000 s, MoCap=1668, last MoCap time=14.648, last position innovation=0.009114 m
+[mekf_state_estimator_node-19] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[mekf_state_estimator_node-14] [INFO] [1796931368.571688051] [uav_2.state_estimator_2]: Estimator samples: IMU received=2899, integrated=2843, non-monotonic=0, gaps skipped=2, maximum IMU dt=0.072000 s, MoCap=1676, last MoCap time=14.64, last position innovation=0.007250 m
+[mekf_state_estimator_node-14] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[se3_flight_controller_node-20] [INFO] [1796931368.571709883] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-9] [INFO] [1796931368.589179842] [uav_1.state_estimator_1]: Estimator samples: IMU received=2761, integrated=2759, non-monotonic=0, gaps skipped=1, maximum IMU dt=0.056000 s, MoCap=1677, last MoCap time=14.632, last position innovation=0.006939 m
+[mekf_state_estimator_node-9] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423

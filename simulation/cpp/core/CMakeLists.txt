@@ -8,6 +8,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Eigen3 3.4 REQUIRED NO_MODULE)
 
+option(AERONET_CORE_BUILD_TESTS "Build AeroNet core validation targets" ON)
+option(AERONET_CORE_BUILD_TOOLS "Build AeroNet research executables" ON)
+
 add_library(aeronet_kernels STATIC
     ${CMAKE_CURRENT_SOURCE_DIR}/../c_kernels/src/aeronet_kernels.c
 )
@@ -44,6 +47,7 @@ target_include_directories(aeronet_core_shared PUBLIC
 target_link_libraries(aeronet_core_shared PUBLIC aeronet_kernels Eigen3::Eigen)
 target_compile_options(aeronet_core_shared PRIVATE -Wall -Wextra)
 
+if(AERONET_CORE_BUILD_TESTS)
 enable_testing()
 
 add_executable(test_core tests/test_core.cpp)
@@ -65,6 +69,9 @@ add_test(NAME MultirotorModelTests COMMAND test_multirotor)
 add_executable(test_multirotor_allocator tests/test_multirotor_allocator.cpp)
 target_link_libraries(test_multirotor_allocator PRIVATE aeronet_core)
 add_test(NAME MultirotorAllocatorTests COMMAND test_multirotor_allocator)
+endif()
 
+if(AERONET_CORE_BUILD_TOOLS)
 add_executable(multirotor_allocation_sweep apps/multirotor_allocation_sweep.cpp)
 target_link_libraries(multirotor_allocation_sweep PRIVATE aeronet_core)
+endif()

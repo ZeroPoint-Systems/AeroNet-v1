@@ -2,6 +2,7 @@
 
 import numpy as np
 import rclpy
+from collections import deque
 from geometry_msgs.msg import PoseWithCovarianceStamped
 from nav_msgs.msg import Odometry
 from rclpy.node import Node
@@ -50,6 +51,26 @@ class MekfStateEstimatorNode(Node):
         ).value
         self.estimator = None
         self.last_imu_time = None
+        self.last_pose_time = None
+        self.pose_update_count = 0
+        self.imu_received_count = 0
+        self.imu_update_count = 0
+        self.imu_nonmonotonic_count = 0
+        self.imu_gap_skip_count = 0
+        self.imu_max_dt_s = 0.0
+        self.last_pose_innovation_m = 0.0
+        self.last_innovation_log_time = -1.0
+        self.pose_history = deque(maxlen=5)
+        self.mocap_reset_threshold = float(self.declare_parameter(
+            "mocap_reset_threshold_m", 0.25
+        ).value)
+        self.mocap_reset_consecutive = int(self.declare_parameter(
+            "mocap_reset_consecutive", 3
+        ).value)
+        self.large_innovation_count = 0
+        if (not np.isfinite(self.mocap_reset_threshold) or self.mocap_reset_threshold <= 0.0
+                or self.mocap_reset_consecutive < 1):
+            raise ValueError("MoCap reset threshold and count must be positive")
         self.latest_omega = np.zeros(3)
         self.latest_accel = np.zeros(3)
         self.publisher = self.create_publisher(Odometry, output_topic, 20)
@@ -68,6 +89,7 @@ class MekfStateEstimatorNode(Node):
         return float(stamp.sec) + 1e-9 * float(stamp.nanosec)
 
     def on_imu(self, msg):
+        self.imu_received_count += 1
         omega = msg.angular_velocity
         accel = msg.linear_acceleration
         self.latest_omega = np.array([omega.x, omega.y, omega.z], dtype=float)
@@ -76,17 +98,23 @@ class MekfStateEstimatorNode(Node):
         if self.estimator is None:
             self.last_imu_time = stamp
             return
-        if self.last_imu_time is None or stamp <= self.last_imu_time:
+        if self.last_imu_time is None:
+            self.last_imu_time = stamp
+            return
+        if stamp <= self.last_imu_time:
+            self.imu_nonmonotonic_count += 1
             return
         dt = stamp - self.last_imu_time
         self.last_imu_time = stamp
+        self.imu_max_dt_s = max(self.imu_max_dt_s, dt)
         if dt > 0.05:
-            self.get_logger().warning(f"Skipping IMU gap of {dt:.3f} s")
+            self.imu_gap_skip_count += 1
             return
         self.estimator.propagate_imu(
             self.latest_omega, self.latest_accel, dt,
             sigma_g=self.sigma_gyro, sigma_a=self.sigma_accel,
         )
+        self.imu_update_count += 1
         self.publish_estimate(msg.header)
 
     def on_pose(self, msg):
@@ -98,16 +126,57 @@ class MekfStateEstimatorNode(Node):
             self.get_logger().warning("Ignoring invalid MoCap measurement")
             return
         rotation = quat_to_rotmat(q / np.linalg.norm(q))
+        stamp = self.stamp_seconds(msg.header.stamp)
+        self.pose_history.append((stamp, p.copy()))
         if self.estimator is None:
             self.estimator = MultiplicativeEKF15(
                 p0=p, v0=np.zeros(3), R0=rotation,
                 barometer_bias_random_walk_pa_per_sqrt_s=self.barometer_bias_walk,
             )
         else:
-            self.estimator.update_mocap_pose(
-                p, rotation, sigma_p=self.sigma_position,
-                sigma_rot=self.sigma_attitude,
+            innovation_m = float(np.linalg.norm(p - self.estimator.p))
+            previous_p = self.estimator.p.copy()
+            self.last_pose_innovation_m = innovation_m
+            self.large_innovation_count = (
+                self.large_innovation_count + 1
+                if innovation_m > self.mocap_reset_threshold else 0
             )
+            if self.large_innovation_count >= self.mocap_reset_consecutive:
+                velocity = self.estimator.v.copy()
+                if len(self.pose_history) >= 2:
+                    first_stamp, first_position = self.pose_history[0]
+                    interval = stamp - first_stamp
+                    if 0.02 <= interval <= 0.2:
+                        measured_velocity = (p - first_position) / interval
+                        if np.all(np.isfinite(measured_velocity)) and np.linalg.norm(measured_velocity) <= 30.0:
+                            velocity = measured_velocity
+                self.estimator.reset_navigation_state(
+                    p, rotation, velocity, self.sigma_position, self.sigma_attitude,
+                    sigma_v=0.25,
+                )
+                self.get_logger().warning(
+                    f"Resetting divergent navigation state after {self.large_innovation_count} "
+                    f"MoCap innovations above {self.mocap_reset_threshold:.3f} m "
+                    f"(latest {innovation_m:.3f} m)"
+                )
+                self.large_innovation_count = 0
+                self.last_innovation_log_time = stamp
+            else:
+                self.estimator.update_mocap_pose(
+                    p, rotation, sigma_p=self.sigma_position,
+                    sigma_rot=self.sigma_attitude,
+                )
+            if innovation_m > 0.25 and stamp - self.last_innovation_log_time >= 1.0:
+                correction_m = float(np.linalg.norm(self.estimator.p - previous_p))
+                age_s = max(0.0, self.get_clock().now().nanoseconds * 1e-9 - stamp)
+                self.get_logger().warning(
+                    f"Large MoCap innovation {innovation_m:.3f} m; position correction "
+                    f"{correction_m:.3f} m, measurement age {age_s:.3f} s, "
+                    f"position variance {np.diag(self.estimator.P)[:3].tolist()}"
+                )
+                self.last_innovation_log_time = stamp
+            self.pose_update_count += 1
+        self.last_pose_time = stamp
         self.publish_estimate(msg.header)
 
     def on_barometer(self, msg):
@@ -158,6 +227,16 @@ class MekfStateEstimatorNode(Node):
         msg.twist.covariance[:9] = velocity_covariance.reshape(-1).tolist()
         self.publisher.publish(msg)
 
+    def log_stream_summary(self):
+        self.get_logger().info(
+            f"Estimator samples: IMU received={self.imu_received_count}, "
+            f"integrated={self.imu_update_count}, non-monotonic="
+            f"{self.imu_nonmonotonic_count}, gaps skipped={self.imu_gap_skip_count}, "
+            f"maximum IMU dt={self.imu_max_dt_s:.6f} s, MoCap={self.pose_update_count}, "
+            f"last MoCap time={self.last_pose_time}, last position innovation="
+            f"{self.last_pose_innovation_m:.6f} m"
+        )
+
 
 def main():
     rclpy.init()
@@ -170,6 +249,7 @@ def main():
         if rclpy.ok():
             raise
     finally:
+        node.log_stream_summary()
         node.destroy_node()
         if rclpy.ok():
             rclpy.shutdown()

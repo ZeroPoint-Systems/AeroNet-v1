@@ -165,6 +165,40 @@ class MultiplicativeEKF15:
         Rm = np.diag([sigma_p ** 2] * 3 + [sigma_rot ** 2] * 3)
         self._inject_and_joseph_update(H, y, Rm)
 
+    def reset_navigation_state(
+        self,
+        p_meas: np.ndarray,
+        R_meas: np.ndarray,
+        v_meas: np.ndarray,
+        sigma_p: float,
+        sigma_rot: float,
+        sigma_v: float = 0.25,
+    ) -> None:
+        """Reinitialise navigation states after persistent absolute-pose divergence."""
+        position = np.asarray(p_meas, dtype=float)
+        rotation = np.asarray(R_meas, dtype=float)
+        velocity = np.asarray(v_meas, dtype=float)
+        if position.shape != (3,) or velocity.shape != (3,) or rotation.shape != (3, 3):
+            raise ValueError("Navigation reset requires 3-vectors and a 3 by 3 rotation")
+        if not all(np.all(np.isfinite(value)) for value in (position, rotation, velocity)):
+            raise ValueError("Navigation reset values must be finite")
+        if (not np.isfinite(sigma_p) or sigma_p <= 0.0
+                or not np.isfinite(sigma_rot) or sigma_rot <= 0.0
+                or not np.isfinite(sigma_v) or sigma_v <= 0.0):
+            raise ValueError("Navigation reset uncertainties must be finite and positive")
+        if not np.allclose(rotation.T @ rotation, np.eye(3), atol=1e-6) or np.linalg.det(rotation) <= 0.0:
+            raise ValueError("Navigation reset attitude must be a proper rotation")
+
+        self.p = position.copy()
+        self.v = velocity.copy()
+        self.R = rotation.copy()
+        navigation_indices = np.arange(9)
+        self.P[navigation_indices, :] = 0.0
+        self.P[:, navigation_indices] = 0.0
+        self.P[0:3, 0:3] = np.eye(3) * sigma_p ** 2
+        self.P[3:6, 3:6] = np.eye(3) * sigma_v ** 2
+        self.P[6:9, 6:9] = np.eye(3) * sigma_rot ** 2
+
     def update_position(
         self,
         p_meas: np.ndarray,
