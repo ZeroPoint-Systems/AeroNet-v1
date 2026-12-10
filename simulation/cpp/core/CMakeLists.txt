@@ -22,6 +22,7 @@ set(AERONET_CORE_SOURCES
     src/systems_control_robustness.cpp
     src/eigen_numerical_core.cpp
     src/eigen_integrators_estimation.cpp
+    src/multirotor.cpp
 )
 
 add_library(aeronet_core STATIC ${AERONET_CORE_SOURCES})
@@ -55,3 +56,7 @@ add_test(NAME CoreComprehensiveTests COMMAND test_core_comprehensive)
 add_executable(test_eigen_aerospace_core tests/test_eigen_aerospace_core.cpp)
 target_link_libraries(test_eigen_aerospace_core PRIVATE aeronet_core)
 add_test(NAME EigenAerospaceCoreTests COMMAND test_eigen_aerospace_core)
+
+add_executable(test_multirotor tests/test_multirotor.cpp)
+target_link_libraries(test_multirotor PRIVATE aeronet_core)
+add_test(NAME MultirotorModelTests COMMAND test_multirotor)

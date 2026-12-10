@@ -36,3 +36,20 @@ aircraft dynamics and ROS/Gazebo package as separate milestones. Preserve the
 existing recorded SITL outputs and unresolved failures.
 
 ASJ
+
+## C++ multirotor dynamics
+
+Added `aeronet::vehicles::MultirotorModel` on the recovered C++ SE(3) stepper.
+It accepts explicit mass, inertia and rotor parameters; computes vertical rotor
+thrust and arm/reaction moments; and advances each motor with an exact
+first-order update using separate rise and fall time constants. Four- and
+six-rotor symmetric configurations, single-rotor wrench signs, hover, motor
+rise/fall and invalid time-step handling are covered.
+
+Validation: `cmake --build /tmp/aeronet_cpp_build --parallel 1` completed and
+`ctest --test-dir /tmp/aeronet_cpp_build --output-on-failure` passed 5/5 tests.
+The constants in the new unit test are synthetic analytical fixtures, not
+aircraft calibration. Aerodynamic drag, a control allocator and validation
+against Gazebo or measured aircraft data remain outstanding.
+
+ASJ

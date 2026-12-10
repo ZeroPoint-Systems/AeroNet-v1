@@ -3,9 +3,12 @@
 This C++20/Eigen module is the recovered Antigrav numerical core. It provides
 matrix and stability routines, adaptive ODE and seeded SDE integration,
 SO(3)/SE(3) rigid-body stepping, EKF/UKF estimators, and a simple multi-agent
-double-integrator simulation. It is a research foundation; it is not yet the
-integrated aircraft simulator, and the swarm safety term is not a verified
-collision-avoidance guarantee.
+double-integrator simulation. `core/include/aeronet/vehicles/multirotor.hpp`
+adds parameterised 4+ rotor vertical-thrust dynamics with per-rotor reaction
+moments and asymmetric first-order motor response. It is a research foundation;
+it does not yet include aerodynamic vehicle forces or control allocation and
+is not the integrated aircraft simulator. The swarm safety term is not a
+verified collision-avoidance guarantee.
 
 The original source remains at `Downloads/AeroNet Antigrav`. That directory
 has no Git metadata. The copied source paths and SHA-256 values are recorded in
