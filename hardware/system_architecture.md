@@ -1,31 +1,24 @@
-# System Architecture
+# Proposed hardware architecture
 
-## Diagram
+The recovered records propose three separated system roles:
 
 ```text
-Aircraft
-    |
-Flight controller
-    |
-Companion computer
-    |
-AeroNet autonomy
-    |
-Sensors
-    |
-Research communications
-    |
-Logging
-    |
-Ground truth
+Flight controller ── actuators and flight sensors
+        │ telemetry link
+Companion computer ── AeroNet estimation and research communications
+        │ time-stamped records
+Ground-truth system ── independent reference measurements
 ```
 
-## Separation of concerns
-Clearly separate, in both hardware and documentation:
+The block diagram is a proposal, not an integrated aircraft. The recovered
+avionics specification names an STM32H743 controller, an IMU, a barometer,
+wireless and CAN interfaces, and a companion-computer link. The schematic
+does not yet show all of those parts or their pin-level connections. See the
+[hardware recovery audit](RECOVERED_DESIGN_AUDIT.md) for the BOM/specification
+disagreements.
 
-- **Flight-critical systems**, anything needed to keep the aircraft safely airborne.
-- **Research systems**, AeroNet's autonomy stack, sensing, and communication under test.
-- **Measurement systems**, logging and ground truth, used only to record what happened, never to
-  control the aircraft.
-
-> _Expand this diagram with the actual hardware model numbers and interfaces once selected._
+Any eventual flight-critical configuration needs an independently validated
+flight controller and failsafe. AeroNet's research estimator and telemetry
+must not be required to keep the aircraft airborne. Ground truth must be
+measured independently of the swarm estimates. These are design requirements;
+they have not been verified on hardware.

@@ -10,6 +10,8 @@ The original simulation runner now supports a random-walk Kalman estimator with 
 
 The recovered `aerospace` Python prototype contains rigid-body operations, four-rotor dynamics, synthetic sensors, and an error-state MEKF. Its selected unit suite passes; a motor-response script compares two software implementations of the same first-order filter equation. No Gazebo process ran for that comparison. The model parameters are simulator-authored and unmeasured. See [`aerospace/README.md`](aerospace/README.md).
 
+Four Antigrav hardware records have been recovered: an OpenSCAD frame, a preliminary PCB schematic and architecture note, and a proposed BOM. The PCB records conflict and the schematic is incomplete. They are unfabricated and were not parsed by OpenSCAD or KiCad; see [`hardware/RECOVERED_DESIGN_AUDIT.md`](hardware/RECOVERED_DESIGN_AUDIT.md).
+
 The theorem verification work records a Phase VIII equality counterexample, an audit of a Phase IX proof step, and finite checks for a forward-Euler integrator-chain result. Historical Phase VIII/IX source files have been recovered with checksums in [`research/source_archive`](research/source_archive/README.md). A selected rerun of their numerical scripts is retained under [`outputs/theorem_verification/archive_rerun_20261210`](outputs/theorem_verification/archive_rerun_20261210/README.md). These checks do not establish the broader information-bound claims or a correspondence to nonlinear quadrotor dynamics. See [`docs/execution/THEOREM_SOURCE_MAP.md`](docs/execution/THEOREM_SOURCE_MAP.md) for the current audit.
 
 The complete Python selection after the covariance-intersection integration produced 238 passed, 1 skipped and 1 expected failure. The runner no longer writes a second repository-level manifest when tests use a custom output directory; KD-018 records the earlier side effect and its fix. The discrete-time verifier checks 108 parameter cases by exact symbolic identities and finite numerical eigenvalue calculations. These results are software checks, not physical validation. Execution records, known defects and outstanding work are indexed in [`docs/execution`](docs/execution).
@@ -19,6 +21,7 @@ The complete Python selection after the covariance-intersection integration prod
 - [`research`](research) — research questions, hypotheses, theorem reviews and literature material.
 - [`aeronet2`](aeronet2) — a separately packaged decentralised-estimation prototype and its experiments.
 - [`aerospace`](aerospace) — four-rotor dynamics, sensors, estimation and numerical model checks.
+- [`hardware`](hardware) — recovered preliminary CAD, PCB, BOM and hardware provenance.
 - [`simulation`](simulation) — simulation models and environment components.
 - [`experiments`](experiments) and [`analysis`](analysis) — experiment configurations, runners and analysis tools.
 - [`algorithms`](algorithms) — controller and estimator implementations.

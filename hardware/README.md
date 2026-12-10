@@ -1,19 +1,25 @@
-# hardware/
+# Hardware design records
 
-The physical research platform, the validation instrument, not the scientific novelty by itself.
+The repository contains preliminary mechanical and avionics design material
+recovered from AeroNet Antigrav. None of it has fabrication, bench-test or
+flight-test evidence.
 
-- `system_architecture.md`, the whole-system diagram and separation of concerns.
-- `flight_controller/`, the mature, off-the-shelf flight-control platform (do not develop a novel
-  flight controller unless it becomes scientifically necessary).
-- `companion_computer/`, onboard compute running AeroNet's autonomy stack.
-- `sensing/`, physical sensor documentation (calibration, uncertainty, limitations).
-- `communications/`, the research communication link, independent from the flight-critical link.
-- `mechanical/`, airframe, mounting, payload integration.
-- `power/`, power architecture and monitoring.
-- `ground_truth/`, the independent system used to determine true aircraft position; **the swarm
-  must never validate itself using its own estimate.**
-- `integration/`, how all of the above fit together and are checked as a system.
-- `test_procedures/`, defined procedures for every bench/flight test.
+- [`mechanical/aeronet_quad_frame.scad`](mechanical/aeronet_quad_frame.scad)
+  describes an X-frame quadrotor with nominal dimensions in millimetres.
+- [`pcb/aeronet_flight_companion_pcb.md`](pcb/aeronet_flight_companion_pcb.md)
+  records a proposed avionics architecture and stack-up.
+- [`pcb/aeronet_companion.kicad_sch`](pcb/aeronet_companion.kicad_sch) is an
+  incomplete schematic source; it has no populated symbol library or complete
+  pin/net connectivity.
+- [`bom/aeronet_bom.csv`](bom/aeronet_bom.csv) lists proposed components but
+  is not reconciled with the PCB specification.
+- [`system_architecture.md`](system_architecture.md) records the proposed
+  separation between flight-critical, research and measurement systems.
+- [`RECOVERED_DESIGN_AUDIT.md`](RECOVERED_DESIGN_AUDIT.md) records provenance,
+  conflicts and validation limits.
 
-All physical work must be supervised and compliant with relevant school, laboratory and aviation
-requirements, see `competition/documentation/` for safety/ethics/approval records.
+The frame source, BOM, schematic and board specification were copied from
+`AeroNet Antigrav/hardware/`. Their SHA-256 digests are in
+[`SHA256SUMS`](SHA256SUMS). The source has no Git history. OpenSCAD and KiCad
+command-line validation were unavailable during recovery, so no geometry or
+electrical-rule check is claimed. These files are not manufacturing data.

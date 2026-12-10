@@ -133,93 +133,6 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 
 ASJ
 
-## 2026-12-10 — covariance-intersection estimator integration
-
-The repository already contained covariance-intersection Gaussian fusion
-primitives, but `CovarianceIntersectionEstimator` was a stub and the
-experiment configuration accepted only the local reference filter. Replaced
-the stub with a random-walk Kalman estimator for local observations and CI
-peer updates. The estimator validates initial covariance inputs, uses a
-Joseph-form local covariance update, exposes defensive copies and records the
-weight from the last peer fusion. The CI weight minimises trace on a
-deterministic 1,001-point grid by default.
-
-Connected the estimator to configuration validation and the experiment
-runner. Peer fusion is rejected for the local-only reference filter. The
-runner now avoids writing a second manifest into the repository when a test
-or caller supplies a custom output root; the per-run manifest remains beside
-its output. The earlier pilot-manifest side effect was reproduced during
-testing, the baseline manifest was restored, and KD-018 is resolved. A
-regression test checks that custom-root runs leave the tracked manifest
-unchanged.
-
-The estimator model, architecture and software contracts now describe the
-implemented method and its limits. CI assumes input estimates are consistent
-and refer to the same state and frame. Delayed-state alignment, frame
-transforms and inconsistency detection are not implemented (KD-023). No UAV
-flight or asynchronous telemetry result is claimed.
-
-The seeded finite-sample CI check draws 30,000 pairs of correlated Gaussian
-errors and applies the actual CI matrix gains. Its first version failed
-because the independent test used the information weight as a direct mean
-gain; the calculation was corrected and then passed. The first full-suite
-attempt was interrupted at 30% while the new runner test used an unnecessarily
-long inherited configuration. The test configuration was reduced to three
-agents and 0.3 s, then the suite passed:
-`PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:. python3 -m
-pytest -q -p no:cacheprovider tests aeronet2/tests aerospace/tests` → 238
-passed, 1 skipped and 1 expected failure in 28.65 s. The selected estimator,
-runner and determinism tests also passed 20/20. Ruff was unavailable in the
-validation environment (`No module named ruff`); modified Python files passed
-`py_compile`.
-
-Built `aeronet-0.1.0-py3-none-any.whl` (SHA-256
-`5530c36579e505da4320d09b20bf7fef06720470b5d4f716fbb57626ff9161d1`),
-installed it under `/tmp/aeronet-ci-wheel-install`, and imported and exercised
-the estimator from `/tmp`. This verifies packaging and import behaviour, not
-flight performance or general CI consistency.
-
-ASJ
-
-## 2026-12-10 — Phase VIII/IX theorem-source recovery
-
-Recovered the complete Phase VIII and Phase IX research directories from
-AeroNet Antigrav into `research/source_archive/`, excluding only a generated
-Python `__pycache__` file. The source documents, scripts and recorded JSON
-outputs are unedited copies. Every archived file was checked against the
-SHA-256 manifest. Antigrav has no usable Git history; the original path and
-file hashes are the available provenance. The pre-work source archives were
-also re-hashed and match their recorded digests.
-
-Updated the theorem source map to use repository-relative paths and distinguish
-historical claims from results independently checked here. The Phase VIII
-equality counterexample, Phase IX coefficient counterexample, Novikov gap,
-discrete-time gap and missing quadrotor correspondence remain open as recorded.
-No general theorem is certified by this source recovery. Archived verifier
-output was not treated as a fresh run.
-
-Added `scripts/reverify_archived_theorems.py` to rerun selected source routines
-without modifying archived code or its historical output files. The fresh
-Phase VIII/IX run is retained under
-`outputs/theorem_verification/archive_rerun_20261210/`, with dependency
-versions, captured output and checksums. Phase IX checked 56 finite
-`(r,k,j)` matrix cases; selected controller-optimisation, synthetic error-grid
-and coordinate-invariance routines completed. The historical script advertises
-coupled mechanical and aeroelastic tests that are not present in its executed
-functions. Synthetic error-grid calculations assume a Gaussian estimator
-error model and are not trajectory identification experiments. Optimisation
-search results are not exhaustive. These results do not close the existing
-proof gaps or provide physical evidence.
-
-Four supplementary Phase VIII scripts also exited successfully: the SymPy
-characteristic-polynomial expansion, two frequency-response probes and the
-selected SISO co-stabilisation calculation. Their console output is included
-with the main rerun record. These scripts are exploratory and their numerical
-methods have not been independently validated as general nu-gap or robust
-stability solvers.
-
-ASJ
-
 ## 2026-12-10 — recovered aerospace Python subsystem
 
 Recovered the historical `aerospace` source and its eight test modules from
@@ -276,5 +189,111 @@ passed, 1 skipped and 1 expected failure in 36.51 s. As recorded in KD-018,
 the suite changed the tracked pilot manifest's checkout hash and timestamp; the
 isolated review copy was restored after the run. The test suite checks
 software behaviour and selected analytical cases only.
+
+ASJ
+
+## 2026-12-10 — Phase VIII/IX theorem-source recovery
+
+Recovered the complete Phase VIII and Phase IX research directories from
+AeroNet Antigrav into `research/source_archive/`, excluding only a generated
+Python `__pycache__` file. The source documents, scripts and recorded JSON
+outputs are unedited copies. Every archived file was checked against the
+SHA-256 manifest. Antigrav has no usable Git history; the original path and
+file hashes are the available provenance. The pre-work source archives were
+also re-hashed and match their recorded digests.
+
+Updated the theorem source map to use repository-relative paths and distinguish
+historical claims from results independently checked here. The Phase VIII
+equality counterexample, Phase IX coefficient counterexample, Novikov gap,
+discrete-time gap and missing quadrotor correspondence remain open as recorded.
+No general theorem is certified by this source recovery. Archived verifier
+output was not treated as a fresh run.
+
+Added `scripts/reverify_archived_theorems.py` to rerun selected source routines
+without modifying archived code or its historical output files. The fresh
+Phase VIII/IX run is retained under
+`outputs/theorem_verification/archive_rerun_20261210/`, with dependency
+versions, captured output and checksums. Phase IX checked 56 finite
+`(r,k,j)` matrix cases; selected controller-optimisation, synthetic error-grid
+and coordinate-invariance routines completed. The historical script advertises
+coupled mechanical and aeroelastic tests that are not present in its executed
+functions. Synthetic error-grid calculations assume a Gaussian estimator
+error model and are not trajectory identification experiments. Optimisation
+search results are not exhaustive. These results do not close the existing
+proof gaps or provide physical evidence.
+
+Four supplementary Phase VIII scripts also exited successfully: the SymPy
+characteristic-polynomial expansion, two frequency-response probes and the
+selected SISO co-stabilisation calculation. Their console output is included
+with the main rerun record. These scripts are exploratory and their numerical
+methods have not been independently validated as general nu-gap or robust
+stability solvers.
+
+ASJ
+
+## 2026-12-10 — covariance-intersection estimator integration
+
+The repository already contained covariance-intersection Gaussian fusion
+primitives, but `CovarianceIntersectionEstimator` was a stub and the
+experiment configuration accepted only the local reference filter. Replaced
+the stub with a random-walk Kalman estimator for local observations and CI
+peer updates. The estimator validates initial covariance inputs, uses a
+Joseph-form local covariance update, exposes defensive copies and records the
+weight from the last peer fusion. The CI weight minimises trace on a
+deterministic 1,001-point grid by default.
+
+Connected the estimator to configuration validation and the experiment
+runner. Peer fusion is rejected for the local-only reference filter. The
+runner now avoids writing a second manifest into the repository when a test
+or caller supplies a custom output root; the per-run manifest remains beside
+its output. The earlier pilot-manifest side effect was reproduced during
+testing, the baseline manifest was restored, and KD-018 is resolved. A
+regression test checks that custom-root runs leave the tracked manifest
+unchanged.
+
+The estimator model, architecture and software contracts now describe the
+implemented method and its limits. CI assumes input estimates are consistent
+and refer to the same state and frame. Delayed-state alignment, frame
+transforms and inconsistency detection are not implemented (KD-023). No UAV
+flight or asynchronous telemetry result is claimed.
+
+The seeded finite-sample CI check draws 30,000 pairs of correlated Gaussian
+errors and applies the actual CI matrix gains. Its first version failed
+because the independent test used the information weight as a direct mean
+gain; the calculation was corrected and then passed. The first full-suite
+attempt was interrupted at 30% while the new runner test used an unnecessarily
+long inherited configuration. The test configuration was reduced to three
+agents and 0.3 s, then the suite passed:
+`PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:. python3 -m
+pytest -q -p no:cacheprovider tests aeronet2/tests aerospace/tests` → 238
+passed, 1 skipped and 1 expected failure in 28.65 s. The selected estimator,
+runner and determinism tests also passed 20/20. Ruff was unavailable in the
+validation environment (`No module named ruff`); modified Python files passed
+`py_compile`.
+
+Built `aeronet-0.1.0-py3-none-any.whl` (SHA-256
+`5530c36579e505da4320d09b20bf7fef06720470b5d4f716fbb57626ff9161d1`),
+installed it under `/tmp/aeronet-ci-wheel-install`, and imported and exercised
+the estimator from `/tmp`. This verifies packaging and import behaviour, not
+flight performance or general CI consistency.
+
+ASJ
+
+## 2026-12-10 — preliminary hardware source recovery
+
+Reviewed the four hardware files present only in Antigrav: the OpenSCAD
+quadrotor frame, KiCad schematic, PCB architecture note and BOM. Copied them
+into the existing `hardware/mechanical`, `hardware/pcb` and `hardware/bom`
+directories. All four match their source bytes and pass the repository
+SHA-256 manifest.
+
+The source claims the PCB specification is complete, but the schematic has
+an empty symbol library, partial wiring and no full pin/net connectivity. The
+specification, schematic and BOM disagree about the buck/LDO parts, reference
+designators, radio and CAN devices. No `.kicad_pcb` layout was present.
+OpenSCAD and KiCad CLI were unavailable, so the geometry and electrical rules
+were not validated. The audit, system architecture and hardware README now
+identify the design as preliminary and unfabricated; no hardware performance
+or fabrication claim is made. The inconsistencies are recorded as KD-024.
 
 ASJ

@@ -1,0 +1,11 @@
+designator,component,value,package,qty,subsystem,status
+U1,MCU_ARM_Cortex_M7,STM32H743VIT6,LQFP-100,1,Flight_Controller,DESIGNED
+U2,IMU_6Axis_SPI,ICM-42688-P,LGA-14,1,Inertial_Sensing,DESIGNED
+U3,Barometer_I2C,BMP390,LGA-10,1,Altitude_Sensing,DESIGNED
+U4,Buck_Regulator_5V_3A,TPS54331DR,SOIC-8,1,Power_Regulation,DESIGNED
+U5,LDO_3V3_LowNoise,MIC5504-3.3YM5,SOT-23-5,1,Sensor_Rail,DESIGNED
+M1-M4,Brushless_Motor,T-Motor_F40_Pro_2400KV,2306,4,Propulsion,SPECIFIED
+ESC1,4in1_ESC_DShot600,45A_BLHeli32_4in1,30.5x30.5mm,1,Actuation,SPECIFIED
+BAT1,LiPo_4S_Pack,14.8V_2200mAh_45C,XT60,1,Energy_Storage,SPECIFIED
+J1,ESC_Harness,JST-SH_6Pin,1.0mm_Pitch,1,Interconnect,DESIGNED
+J2,Companion_UART,JST-GH_4Pin,1.25mm_Pitch,1,ROS2_Telemetry,DESIGNED

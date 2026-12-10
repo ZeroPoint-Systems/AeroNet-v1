@@ -21,7 +21,7 @@ the named slice has evidence; it does not imply section completion.
 | 11 | Software architecture | Subsystem boundaries and clean reproducible builds documented for Python/C++/ROS/Gazebo components | Partial: explicit setuptools discovery builds the selected Python packages; C++/ROS/Gazebo builds remain separate workflows |
 | 12 | Testing | Unit, integration, numerical, physics, data and reproducibility suites executed with logs | Partial: root, aeronet2 and aerospace selection: 238 passed, 1 skipped, 1 expected failure; system-level physical validation remains outstanding |
 | 13 | Figures | Figures generated from indexed raw experiment data with scripts and uncertainty | Not assessed |
-| 14 | Portfolio/CAD/PCB | Native editable design files and dated provenance for each artifact; no invented fabrication claims | Not assessed |
+| 14 | Portfolio/CAD/PCB | Native editable design files and dated provenance for each artifact; no invented fabrication claims | Partial: recovered OpenSCAD frame and KiCad schematic source with BOM/specification; schematic and part list conflict, no render/ERC/DRC or fabrication evidence |
 | 15 | Resources | Headless campaigns, monitoring, checkpoint/recovery and storage controls benchmarked | Not assessed |
 | 16 | Phases | Each phase exit evidence in `ROADMAP.md` linked to artifacts and logs | In progress |
 | 17–18 | Deliverables/acceptance | Each aircraft, twin, dashboard, media, campaign, theorem, tests and reproduction workflow demonstrated | Not assessed |
@@ -38,5 +38,6 @@ the named slice has evidence; it does not imply section completion.
 | Gazebo Harmonic + ROS 2 Jazzy | Versioned clean build, bridge/SITL integration run, message provenance | Not assessed |
 | Atmosphere and 6-DoF | Time-varying thermodynamic/wind model and rigid-body verification | Partial: ISA/moist density; periodic weather variation; existing seeded wind coupled to quadrotor relative-air drag |
 | Covariance-intersection estimator | Documented peer-fusion implementation, configuration selection, reproducible tests and stated consistency assumptions | Partial: CI random-walk estimator is wired into the runner and passes seeded, scalar and integration checks; delayed/frame-mismatched estimates and field validation remain outstanding |
+| Hardware recovery | Source-linked CAD, schematic and BOM reviewed for completeness and design consistency | Partial: four Antigrav artifacts recovered and checksummed; specification conflicts and missing electrical/mechanical validation are recorded in `hardware/RECOVERED_DESIGN_AUDIT.md` |
 | Long duration/recovery | Measured multi-hour aggregate simulated time; interrupted campaign resumes without duplicate/lost runs | Not assessed |
 | Scientific datasets and figures | Structured raw data, checksums/manifests, synchronised media and figures reproducible from scripts | Not assessed |
