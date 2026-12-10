@@ -1,0 +1,118 @@
+{
+  "campaign_id": "RMIT-SITL-SENSOR-NOISE-001",
+  "protocol_path": "protocol.json",
+  "completed_replicates": [
+    {
+      "replicate": 1,
+      "run_id": "20261209T184449607439Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184449607439Z",
+      "seed_set": {
+        "mocap": 101,
+        "imu": 211,
+        "barometer": 307
+      },
+      "ros_domain_id": 101,
+      "return_code": 0,
+      "simulated_duration_s": 14.501999999999999,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      }
+    },
+    {
+      "replicate": 2,
+      "run_id": "20261209T184555459324Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184555459324Z",
+      "seed_set": {
+        "mocap": 103,
+        "imu": 223,
+        "barometer": 311
+      },
+      "ros_domain_id": 102,
+      "return_code": 0,
+      "simulated_duration_s": 14.508,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      }
+    },
+    {
+      "replicate": 3,
+      "run_id": "20261209T184701512105Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184701512105Z",
+      "seed_set": {
+        "mocap": 107,
+        "imu": 227,
+        "barometer": 313
+      },
+      "ros_domain_id": 103,
+      "return_code": 0,
+      "simulated_duration_s": 14.532,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      }
+    },
+    {
+      "replicate": 4,
+      "run_id": "20261209T184808140634Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184808140634Z",
+      "seed_set": {
+        "mocap": 109,
+        "imu": 229,
+        "barometer": 317
+      },
+      "ros_domain_id": 104,
+      "return_code": 0,
+      "simulated_duration_s": 14.501999999999999,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      }
+    },
+    {
+      "replicate": 5,
+      "run_id": "20261209T184916498587Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184916498587Z",
+      "seed_set": {
+        "mocap": 113,
+        "imu": 233,
+        "barometer": 331
+      },
+      "ros_domain_id": 105,
+      "return_code": 0,
+      "simulated_duration_s": 14.501999999999999,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      }
+    }
+  ],
+  "failure": null,
+  "status": "completed"
+}

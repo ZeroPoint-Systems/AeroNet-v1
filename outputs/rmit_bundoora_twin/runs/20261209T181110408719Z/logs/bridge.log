@@ -1,0 +1,7 @@
+[INFO] [1796839872.215500725] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aeronet/odom (gz.msgs.Odometry) -> /aeronet/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1796839872.231449530] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aeronet/imu/ideal (gz.msgs.IMU) -> /aeronet/imu/ideal (sensor_msgs/msg/Imu)] (Lazy 0)
+[INFO] [1796839872.242262117] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/aeronet/command/motor_speed (actuator_msgs/msg/Actuators) -> /aeronet/command/motor_speed (gz.msgs.Actuators)] (Lazy 0)
+[INFO] [1796839872.252785267] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/aeronet_arena/model/aeronet_quadrotor/joint_state (gz.msgs.Model) -> /aeronet/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[INFO] [1796839872.259417360] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aeronet/arena_cam/image (gz.msgs.Image) -> /aeronet/arena_cam/image (sensor_msgs/msg/Image)] (Lazy 0)
+[INFO] [1796839872.267724555] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1796839884.242470314] [rclcpp]: signal_handler(SIGINT/SIGTERM)

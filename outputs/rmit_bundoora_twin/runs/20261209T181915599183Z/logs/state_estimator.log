@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 9, in <module>
+    from sensor_msgs.msg import FluidPressure, Imu
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/sensor_msgs/msg/__init__.py", line 1, in <module>
+    from sensor_msgs.msg._battery_state import BatteryState  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/sensor_msgs/msg/_battery_state.py", line 26, in <module>
+    class Metaclass_BatteryState(type):
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/sensor_msgs/msg/_battery_state.py", line 226, in Metaclass_BatteryState
+    @property
+     ^^^^^^^^
+KeyboardInterrupt

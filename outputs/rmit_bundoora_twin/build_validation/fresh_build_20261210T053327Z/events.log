@@ -1,0 +1,399 @@
+[0.000000] (-) TimerEvent: {}
+[0.000089] (aeronet_flight_control) JobQueued: {'identifier': 'aeronet_flight_control', 'dependencies': OrderedDict()}
+[0.000835] (aeronet_flight_control) JobStarted: {'identifier': 'aeronet_flight_control'}
+[0.020386] (aeronet_flight_control) JobProgress: {'identifier': 'aeronet_flight_control', 'progress': 'cmake'}
+[0.021827] (aeronet_flight_control) Command: {'cmd': ['/usr/bin/cmake', '${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control', '-DCMAKE_INSTALL_PREFIX=/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control'], 'cwd': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': '[REDACTED]', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}', 'HOME': '${HOME}', 'OLDPWD': '${AERONET_ROOT}', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'LC_CTYPE': 'C.UTF-8', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'CODEX_TOOL_CALL_ID': 'exec-fa5f4905-b795-4320-b393-a932b62818d3', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'adil', 'NAME': '27JIBUAM-5CD706', 'WSL_INTEROP': '/run/WSL/895_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'TERM': 'xterm-256color', 'GOOGLE_GENERATIVE_AI_API_KEY': '[REDACTED]', 'PATH': '${HOME}/.codex/packages/app-server-daemon/releases/0.175.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.local/bin:${HOME}/.codex/tmp/arg0-linux/codex-arg0pighOR:${HOME}/.codex/packages/app-server-daemon/releases/0.175.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.codex/tmp/arg0-linux/codex-arg0834QdZ:${HOME}/.codex/packages/app-server-daemon/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.codex/tmp/arg0-linux/codex-arg0okvsvu:${HOME}/.codex/packages/standalone/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.local/bin:${HOME}/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:${HOME}/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/HP/HP One Agent:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/WSL/:${AERONET_ROOT} VS Code/bin:${AERONET_ROOT}', 'CODEX_VERSION': '0.175.0', 'CODEX_SESSION_ID': '01a25a01-3992-77a0-af61-c57a50a855ba', 'WT_SESSION': '4c9be228-e383-46ed-94d3-88f59255b5b9', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'C.UTF-8', 'GH_PAGER': 'cat', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a25a01-3992-77a0-af61-c57a50a855ba', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'PWD': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'LC_ALL': 'C.UTF-8', 'GEMINI_API_KEY': '[REDACTED]', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}), 'shell': False}
+[0.099735] (-) TimerEvent: {}
+[0.200024] (-) TimerEvent: {}
+[0.300294] (-) TimerEvent: {}
+[0.355954] (aeronet_flight_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.400458] (-) TimerEvent: {}
+[0.500679] (-) TimerEvent: {}
+[0.593162] (aeronet_flight_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600891] (-) TimerEvent: {}
+[0.701161] (-) TimerEvent: {}
+[0.779192] (aeronet_flight_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.786580] (aeronet_flight_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.788839] (aeronet_flight_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.789844] (aeronet_flight_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.801471] (-) TimerEvent: {}
+[0.818664] (aeronet_flight_control) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.901669] (-) TimerEvent: {}
+[0.965858] (aeronet_flight_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.001895] (-) TimerEvent: {}
+[1.102219] (-) TimerEvent: {}
+[1.139388] (aeronet_flight_control) StdoutLine: {'line': b'-- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.202334] (-) TimerEvent: {}
+[1.301562] (aeronet_flight_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.302434] (-) TimerEvent: {}
+[1.325936] (aeronet_flight_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.364749] (aeronet_flight_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.397529] (aeronet_flight_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.402533] (-) TimerEvent: {}
+[1.502827] (-) TimerEvent: {}
+[1.549638] (aeronet_flight_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.558516] (aeronet_flight_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.603057] (-) TimerEvent: {}
+[1.699855] (aeronet_flight_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.703225] (-) TimerEvent: {}
+[1.798672] (aeronet_flight_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.803383] (-) TimerEvent: {}
+[1.855238] (aeronet_flight_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.903615] (-) TimerEvent: {}
+[2.003835] (-) TimerEvent: {}
+[2.046926] (aeronet_flight_control) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[2.104008] (-) TimerEvent: {}
+[2.108502] (aeronet_flight_control) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[2.154737] (aeronet_flight_control) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[2.191274] (aeronet_flight_control) StdoutLine: {'line': b'-- Found actuator_msgs: 0.0.1 (/opt/ros/jazzy/share/actuator_msgs/cmake)\n'}
+[2.204151] (-) TimerEvent: {}
+[2.218380] (aeronet_flight_control) StdoutLine: {'line': b'-- Found ros_gz_interfaces: 1.0.25 (/opt/ros/jazzy/share/ros_gz_interfaces/cmake)\n'}
+[2.304310] (-) TimerEvent: {}
+[2.404544] (-) TimerEvent: {}
+[2.504867] (-) TimerEvent: {}
+[2.549287] (aeronet_flight_control) StdoutLine: {'line': b'-- Configuring done (2.4s)\n'}
+[2.582983] (aeronet_flight_control) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.587565] (aeronet_flight_control) StdoutLine: {'line': b'-- Build files have been written to: /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control\n'}
+[2.596166] (aeronet_flight_control) CommandEnded: {'returncode': 0}
+[2.596476] (aeronet_flight_control) JobProgress: {'identifier': 'aeronet_flight_control', 'progress': 'build'}
+[2.596532] (aeronet_flight_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', '--', '-j7', '-l7'], 'cwd': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': '[REDACTED]', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}', 'HOME': '${HOME}', 'OLDPWD': '${AERONET_ROOT}', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'LC_CTYPE': 'C.UTF-8', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'CODEX_TOOL_CALL_ID': 'exec-fa5f4905-b795-4320-b393-a932b62818d3', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'adil', 'NAME': '27JIBUAM-5CD706', 'WSL_INTEROP': '/run/WSL/895_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'TERM': 'xterm-256color', 'GOOGLE_GENERATIVE_AI_API_KEY': '[REDACTED]', 'PATH': '${HOME}/.codex/packages/app-server-daemon/releases/0.175.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.local/bin:${HOME}/.codex/tmp/arg0-linux/codex-arg0pighOR:${HOME}/.codex/packages/app-server-daemon/releases/0.175.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.codex/tmp/arg0-linux/codex-arg0834QdZ:${HOME}/.codex/packages/app-server-daemon/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.codex/tmp/arg0-linux/codex-arg0okvsvu:${HOME}/.codex/packages/standalone/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.local/bin:${HOME}/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:${HOME}/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/HP/HP One Agent:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/WSL/:${AERONET_ROOT} VS Code/bin:${AERONET_ROOT}', 'CODEX_VERSION': '0.175.0', 'CODEX_SESSION_ID': '01a25a01-3992-77a0-af61-c57a50a855ba', 'WT_SESSION': '4c9be228-e383-46ed-94d3-88f59255b5b9', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'C.UTF-8', 'GH_PAGER': 'cat', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a25a01-3992-77a0-af61-c57a50a855ba', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'PWD': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'LC_ALL': 'C.UTF-8', 'GEMINI_API_KEY': '[REDACTED]', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}), 'shell': False}
+[2.605280] (-) TimerEvent: {}
+[2.680579] (aeronet_flight_control) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/se3_flight_controller_node.dir/src/se3_flight_controller_node.cpp.o\n'}
+[2.705464] (-) TimerEvent: {}
+[2.805709] (-) TimerEvent: {}
+[2.905983] (-) TimerEvent: {}
+[3.006358] (-) TimerEvent: {}
+[3.106592] (-) TimerEvent: {}
+[3.206909] (-) TimerEvent: {}
+[3.307164] (-) TimerEvent: {}
+[3.407390] (-) TimerEvent: {}
+[3.507707] (-) TimerEvent: {}
+[3.607963] (-) TimerEvent: {}
+[3.708306] (-) TimerEvent: {}
+[3.808614] (-) TimerEvent: {}
+[3.908894] (-) TimerEvent: {}
+[4.009198] (-) TimerEvent: {}
+[4.109543] (-) TimerEvent: {}
+[4.209995] (-) TimerEvent: {}
+[4.310277] (-) TimerEvent: {}
+[4.410596] (-) TimerEvent: {}
+[4.511005] (-) TimerEvent: {}
+[4.611361] (-) TimerEvent: {}
+[4.711691] (-) TimerEvent: {}
+[4.812063] (-) TimerEvent: {}
+[4.912501] (-) TimerEvent: {}
+[5.012910] (-) TimerEvent: {}
+[5.113316] (-) TimerEvent: {}
+[5.213878] (-) TimerEvent: {}
+[5.314213] (-) TimerEvent: {}
+[5.414519] (-) TimerEvent: {}
+[5.514796] (-) TimerEvent: {}
+[5.615211] (-) TimerEvent: {}
+[5.715644] (-) TimerEvent: {}
+[5.815967] (-) TimerEvent: {}
+[5.916309] (-) TimerEvent: {}
+[6.016660] (-) TimerEvent: {}
+[6.116965] (-) TimerEvent: {}
+[6.217307] (-) TimerEvent: {}
+[6.317749] (-) TimerEvent: {}
+[6.418068] (-) TimerEvent: {}
+[6.518469] (-) TimerEvent: {}
+[6.618925] (-) TimerEvent: {}
+[6.719251] (-) TimerEvent: {}
+[6.819676] (-) TimerEvent: {}
+[6.920072] (-) TimerEvent: {}
+[7.020442] (-) TimerEvent: {}
+[7.120718] (-) TimerEvent: {}
+[7.221232] (-) TimerEvent: {}
+[7.321738] (-) TimerEvent: {}
+[7.422097] (-) TimerEvent: {}
+[7.522464] (-) TimerEvent: {}
+[7.622890] (-) TimerEvent: {}
+[7.723257] (-) TimerEvent: {}
+[7.823513] (-) TimerEvent: {}
+[7.923851] (-) TimerEvent: {}
+[8.024201] (-) TimerEvent: {}
+[8.124587] (-) TimerEvent: {}
+[8.224870] (-) TimerEvent: {}
+[8.325193] (-) TimerEvent: {}
+[8.425528] (-) TimerEvent: {}
+[8.525833] (-) TimerEvent: {}
+[8.626155] (-) TimerEvent: {}
+[8.726503] (-) TimerEvent: {}
+[8.826813] (-) TimerEvent: {}
+[8.927136] (-) TimerEvent: {}
+[9.027412] (-) TimerEvent: {}
+[9.127737] (-) TimerEvent: {}
+[9.227971] (-) TimerEvent: {}
+[9.328244] (-) TimerEvent: {}
+[9.428479] (-) TimerEvent: {}
+[9.528871] (-) TimerEvent: {}
+[9.629195] (-) TimerEvent: {}
+[9.729484] (-) TimerEvent: {}
+[9.829799] (-) TimerEvent: {}
+[9.930081] (-) TimerEvent: {}
+[10.030354] (-) TimerEvent: {}
+[10.130717] (-) TimerEvent: {}
+[10.231026] (-) TimerEvent: {}
+[10.331369] (-) TimerEvent: {}
+[10.431823] (-) TimerEvent: {}
+[10.532113] (-) TimerEvent: {}
+[10.632395] (-) TimerEvent: {}
+[10.732664] (-) TimerEvent: {}
+[10.832985] (-) TimerEvent: {}
+[10.933229] (-) TimerEvent: {}
+[11.033509] (-) TimerEvent: {}
+[11.133776] (-) TimerEvent: {}
+[11.234023] (-) TimerEvent: {}
+[11.334276] (-) TimerEvent: {}
+[11.434559] (-) TimerEvent: {}
+[11.534974] (-) TimerEvent: {}
+[11.635223] (-) TimerEvent: {}
+[11.735494] (-) TimerEvent: {}
+[11.835796] (-) TimerEvent: {}
+[11.936130] (-) TimerEvent: {}
+[12.036507] (-) TimerEvent: {}
+[12.136988] (-) TimerEvent: {}
+[12.237240] (-) TimerEvent: {}
+[12.337711] (-) TimerEvent: {}
+[12.438074] (-) TimerEvent: {}
+[12.538417] (-) TimerEvent: {}
+[12.638764] (-) TimerEvent: {}
+[12.739218] (-) TimerEvent: {}
+[12.839628] (-) TimerEvent: {}
+[12.940046] (-) TimerEvent: {}
+[13.040420] (-) TimerEvent: {}
+[13.140853] (-) TimerEvent: {}
+[13.241204] (-) TimerEvent: {}
+[13.341521] (-) TimerEvent: {}
+[13.441834] (-) TimerEvent: {}
+[13.542153] (-) TimerEvent: {}
+[13.642511] (-) TimerEvent: {}
+[13.742885] (-) TimerEvent: {}
+[13.843287] (-) TimerEvent: {}
+[13.943670] (-) TimerEvent: {}
+[14.044045] (-) TimerEvent: {}
+[14.144420] (-) TimerEvent: {}
+[14.244760] (-) TimerEvent: {}
+[14.345073] (-) TimerEvent: {}
+[14.445488] (-) TimerEvent: {}
+[14.545819] (-) TimerEvent: {}
+[14.646107] (-) TimerEvent: {}
+[14.746479] (-) TimerEvent: {}
+[14.846914] (-) TimerEvent: {}
+[14.947280] (-) TimerEvent: {}
+[15.047579] (-) TimerEvent: {}
+[15.147946] (-) TimerEvent: {}
+[15.248290] (-) TimerEvent: {}
+[15.348568] (-) TimerEvent: {}
+[15.449011] (-) TimerEvent: {}
+[15.549445] (-) TimerEvent: {}
+[15.649722] (-) TimerEvent: {}
+[15.750043] (-) TimerEvent: {}
+[15.850417] (-) TimerEvent: {}
+[15.950810] (-) TimerEvent: {}
+[16.051102] (-) TimerEvent: {}
+[16.151387] (-) TimerEvent: {}
+[16.251675] (-) TimerEvent: {}
+[16.352030] (-) TimerEvent: {}
+[16.452366] (-) TimerEvent: {}
+[16.552693] (-) TimerEvent: {}
+[16.653006] (-) TimerEvent: {}
+[16.753350] (-) TimerEvent: {}
+[16.853730] (-) TimerEvent: {}
+[16.953985] (-) TimerEvent: {}
+[17.054379] (-) TimerEvent: {}
+[17.154850] (-) TimerEvent: {}
+[17.255368] (-) TimerEvent: {}
+[17.355680] (-) TimerEvent: {}
+[17.456021] (-) TimerEvent: {}
+[17.556415] (-) TimerEvent: {}
+[17.656767] (-) TimerEvent: {}
+[17.757243] (-) TimerEvent: {}
+[17.857691] (-) TimerEvent: {}
+[17.958157] (-) TimerEvent: {}
+[18.058417] (-) TimerEvent: {}
+[18.158895] (-) TimerEvent: {}
+[18.259189] (-) TimerEvent: {}
+[18.359626] (-) TimerEvent: {}
+[18.459924] (-) TimerEvent: {}
+[18.560369] (-) TimerEvent: {}
+[18.660730] (-) TimerEvent: {}
+[18.761004] (-) TimerEvent: {}
+[18.861587] (-) TimerEvent: {}
+[18.961949] (-) TimerEvent: {}
+[19.062272] (-) TimerEvent: {}
+[19.162683] (-) TimerEvent: {}
+[19.263327] (-) TimerEvent: {}
+[19.363860] (-) TimerEvent: {}
+[19.464317] (-) TimerEvent: {}
+[19.564636] (-) TimerEvent: {}
+[19.664997] (-) TimerEvent: {}
+[19.765258] (-) TimerEvent: {}
+[19.865715] (-) TimerEvent: {}
+[19.965989] (-) TimerEvent: {}
+[20.066329] (-) TimerEvent: {}
+[20.166657] (-) TimerEvent: {}
+[20.266974] (-) TimerEvent: {}
+[20.367213] (-) TimerEvent: {}
+[20.467479] (-) TimerEvent: {}
+[20.567731] (-) TimerEvent: {}
+[20.668081] (-) TimerEvent: {}
+[20.768431] (-) TimerEvent: {}
+[20.868863] (-) TimerEvent: {}
+[20.969308] (-) TimerEvent: {}
+[21.069709] (-) TimerEvent: {}
+[21.170135] (-) TimerEvent: {}
+[21.270369] (-) TimerEvent: {}
+[21.370777] (-) TimerEvent: {}
+[21.471061] (-) TimerEvent: {}
+[21.571363] (-) TimerEvent: {}
+[21.671653] (-) TimerEvent: {}
+[21.772022] (-) TimerEvent: {}
+[21.872272] (-) TimerEvent: {}
+[21.972736] (-) TimerEvent: {}
+[22.073110] (-) TimerEvent: {}
+[22.173527] (-) TimerEvent: {}
+[22.273955] (-) TimerEvent: {}
+[22.374248] (-) TimerEvent: {}
+[22.474590] (-) TimerEvent: {}
+[22.575031] (-) TimerEvent: {}
+[22.675371] (-) TimerEvent: {}
+[22.775711] (-) TimerEvent: {}
+[22.876136] (-) TimerEvent: {}
+[22.976424] (-) TimerEvent: {}
+[23.076890] (-) TimerEvent: {}
+[23.177178] (-) TimerEvent: {}
+[23.277557] (-) TimerEvent: {}
+[23.377863] (-) TimerEvent: {}
+[23.478192] (-) TimerEvent: {}
+[23.578492] (-) TimerEvent: {}
+[23.678989] (-) TimerEvent: {}
+[23.779362] (-) TimerEvent: {}
+[23.879664] (-) TimerEvent: {}
+[23.979987] (-) TimerEvent: {}
+[24.080256] (-) TimerEvent: {}
+[24.180558] (-) TimerEvent: {}
+[24.280847] (-) TimerEvent: {}
+[24.381119] (-) TimerEvent: {}
+[24.481542] (-) TimerEvent: {}
+[24.581752] (-) TimerEvent: {}
+[24.682075] (-) TimerEvent: {}
+[24.782362] (-) TimerEvent: {}
+[24.882758] (-) TimerEvent: {}
+[24.983194] (-) TimerEvent: {}
+[25.083562] (-) TimerEvent: {}
+[25.183794] (-) TimerEvent: {}
+[25.284231] (-) TimerEvent: {}
+[25.384509] (-) TimerEvent: {}
+[25.485072] (-) TimerEvent: {}
+[25.585446] (-) TimerEvent: {}
+[25.685834] (-) TimerEvent: {}
+[25.786142] (-) TimerEvent: {}
+[25.886443] (-) TimerEvent: {}
+[25.986820] (-) TimerEvent: {}
+[26.087118] (-) TimerEvent: {}
+[26.187520] (-) TimerEvent: {}
+[26.287969] (-) TimerEvent: {}
+[26.388426] (-) TimerEvent: {}
+[26.488730] (-) TimerEvent: {}
+[26.589045] (-) TimerEvent: {}
+[26.689469] (-) TimerEvent: {}
+[26.708271] (aeronet_flight_control) StdoutLine: {'line': b'[100%] Linking CXX executable se3_flight_controller_node\n'}
+[26.789665] (-) TimerEvent: {}
+[26.890013] (-) TimerEvent: {}
+[26.990364] (-) TimerEvent: {}
+[27.090679] (-) TimerEvent: {}
+[27.191130] (-) TimerEvent: {}
+[27.291450] (-) TimerEvent: {}
+[27.391847] (-) TimerEvent: {}
+[27.492176] (-) TimerEvent: {}
+[27.592480] (-) TimerEvent: {}
+[27.689201] (aeronet_flight_control) StdoutLine: {'line': b'[100%] Built target se3_flight_controller_node\n'}
+[27.692759] (-) TimerEvent: {}
+[27.709211] (aeronet_flight_control) CommandEnded: {'returncode': 0}
+[27.711444] (aeronet_flight_control) JobProgress: {'identifier': 'aeronet_flight_control', 'progress': 'install'}
+[27.729090] (aeronet_flight_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control'], 'cwd': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': '[REDACTED]', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}', 'HOME': '${HOME}', 'OLDPWD': '${AERONET_ROOT}', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'LC_CTYPE': 'C.UTF-8', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'CODEX_TOOL_CALL_ID': 'exec-fa5f4905-b795-4320-b393-a932b62818d3', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'adil', 'NAME': '27JIBUAM-5CD706', 'WSL_INTEROP': '/run/WSL/895_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'TERM': 'xterm-256color', 'GOOGLE_GENERATIVE_AI_API_KEY': '[REDACTED]', 'PATH': '${HOME}/.codex/packages/app-server-daemon/releases/0.175.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.local/bin:${HOME}/.codex/tmp/arg0-linux/codex-arg0pighOR:${HOME}/.codex/packages/app-server-daemon/releases/0.175.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.codex/tmp/arg0-linux/codex-arg0834QdZ:${HOME}/.codex/packages/app-server-daemon/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.codex/tmp/arg0-linux/codex-arg0okvsvu:${HOME}/.codex/packages/standalone/releases/0.174.0-x86_64-unknown-linux-musl/codex-path:${HOME}/.local/bin:${HOME}/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:${HOME}/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/HP/HP One Agent:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/WSL/:${AERONET_ROOT} VS Code/bin:${AERONET_ROOT}', 'CODEX_VERSION': '0.175.0', 'CODEX_SESSION_ID': '01a25a01-3992-77a0-af61-c57a50a855ba', 'WT_SESSION': '4c9be228-e383-46ed-94d3-88f59255b5b9', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'C.UTF-8', 'GH_PAGER': 'cat', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a25a01-3992-77a0-af61-c57a50a855ba', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'PWD': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'LC_ALL': 'C.UTF-8', 'GEMINI_API_KEY': '[REDACTED]', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}), 'shell': False}
+[27.742643] (aeronet_flight_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[27.744250] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.sh\n'}
+[27.744727] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.dsv\n'}
+[27.760649] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace\n'}
+[27.785958] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators\n'}
+[27.792923] (-) TimerEvent: {}
+[27.814218] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators/motor_dynamics.py\n'}
+[27.858854] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics\n'}
+[27.891532] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics/drag_models.py\n'}
+[27.893045] (-) TimerEvent: {}
+[27.935722] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes\n'}
+[27.976184] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/quadrotor_parameters.py\n'}
+[27.993237] (-) TimerEvent: {}
+[28.041925] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/__init__.py\n'}
+[28.093440] (-) TimerEvent: {}
+[28.095033] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control\n'}
+[28.125682] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control/lee_geometric_se3.py\n'}
+[28.173519] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment\n'}
+[28.193611] (-) TimerEvent: {}
+[28.205010] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/dryden_turbulence.py\n'}
+[28.260993] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/wind_models.py\n'}
+[28.293794] (-) TimerEvent: {}
+[28.308034] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation\n'}
+[28.339933] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/gnss_fusion.py\n'}
+[28.393976] (-) TimerEvent: {}
+[28.396365] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py\n'}
+[28.437357] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments\n'}
+[28.478220] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/motor_response_parity.py\n'}
+[28.494191] (-) TimerEvent: {}
+[28.558312] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/__init__.py\n'}
+[28.594371] (-) TimerEvent: {}
+[28.617475] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor\n'}
+[28.657802] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor/quadrotor_6dof.py\n'}
+[28.694681] (-) TimerEvent: {}
+[28.710552] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body\n'}
+[28.744023] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/geodesy.py\n'}
+[28.794880] (-) TimerEvent: {}
+[28.808204] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/lie_groups.py\n'}
+[28.877337] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/so3_se3.py\n'}
+[28.895095] (-) TimerEvent: {}
+[28.925848] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors\n'}
+[28.956612] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/barometer.py\n'}
+[28.995261] (-) TimerEvent: {}
+[29.008330] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/gnss_pseudorange.py\n'}
+[29.062114] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_mocap.py\n'}
+[29.095441] (-) TimerEvent: {}
+[29.119001] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_noise.py\n'}
+[29.175446] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node\n'}
+[29.195632] (-) TimerEvent: {}
+[29.236826] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node\n'}
+[29.295858] (-) TimerEvent: {}
+[29.299887] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node\n'}
+[29.356501] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node\n'}
+[29.389266] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node\n'}
+[29.396396] (-) TimerEvent: {}
+[29.397967] (aeronet_flight_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node" to ""\n'}
+[29.415054] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/launch\n'}
+[29.451804] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/launch/aeronet_sitl_launch.py\n'}
+[29.496571] (-) TimerEvent: {}
+[29.499780] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/urdf\n'}
+[29.528891] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/urdf/aeronet_quadrotor.urdf\n'}
+[29.574060] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/config\n'}
+[29.596747] (-) TimerEvent: {}
+[29.603638] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/config/quadrotor_x500.json\n'}
+[29.637007] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/ament_index/resource_index/package_run_dependencies/aeronet_flight_control\n'}
+[29.637678] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/ament_index/resource_index/parent_prefix_path/aeronet_flight_control\n'}
+[29.637940] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.sh\n'}
+[29.638765] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.dsv\n'}
+[29.639136] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.sh\n'}
+[29.639212] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.dsv\n'}
+[29.639277] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.bash\n'}
+[29.639342] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.sh\n'}
+[29.639405] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.zsh\n'}
+[29.639592] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.dsv\n'}
+[29.639796] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv\n'}
+[29.640395] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/ament_index/resource_index/packages/aeronet_flight_control\n'}
+[29.640515] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig.cmake\n'}
+[29.640583] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig-version.cmake\n'}
+[29.662839] (aeronet_flight_control) StdoutLine: {'line': b'-- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.xml\n'}
+[29.696935] (-) TimerEvent: {}
+[29.698804] (aeronet_flight_control) CommandEnded: {'returncode': 0}
+[29.739067] (aeronet_flight_control) JobEnded: {'identifier': 'aeronet_flight_control', 'rc': 0}
+[29.740045] (-) EventReactorShutdown: {}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+    main()
+  File "/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 62, in main
+    rclpy.init()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 88, in init
+    context.init(args, domain_id=domain_id)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 99, in init
+    self.__context = _rclpy.Context(
+                     ^^^^^^^^^^^^^^^
+KeyboardInterrupt

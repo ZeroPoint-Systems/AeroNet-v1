@@ -1,0 +1,2 @@
+<?xml version="1.0"?>
+<sdf version="1.9"><model name="campus"><static>true</static><link name="resource_anchor"><visual name="resource_anchor"><geometry><mesh><uri>meshes/building_48221422.obj</uri></mesh></geometry></visual></link></model></sdf>

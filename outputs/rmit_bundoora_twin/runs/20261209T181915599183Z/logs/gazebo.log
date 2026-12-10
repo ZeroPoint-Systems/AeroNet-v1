@@ -1,0 +1,2 @@
+[1;31m[Err] [Server.cc:86] [0m[1;31mError Code [0m[1;31m1[0m[1;31m: [0m[1;31mMsg: [0m[1;31mError parsing XML in file [${AERONET_ROOT}/outputs/rmit_bundoora_twin/generated_v4/rmit_bundoora.sdf]: Error=XML_ERROR_MISMATCHED_ELEMENT ErrorID=14 (0xe) Line number=13: XMLElement name=image[0m[1;31m[0m
+[1;31m[Err] [Server.cc:86] [0m[1;31mError Code [0m[1;31m1[0m[1;31m: [0m[1;31mMsg: [0m[1;31mUnable to read file: [${AERONET_ROOT}/outputs/rmit_bundoora_twin/generated_v4/rmit_bundoora.sdf][0m[1;31m[0m

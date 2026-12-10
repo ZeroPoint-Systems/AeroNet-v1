@@ -1,0 +1,331 @@
+{
+  "source": "OpenStreetMap API map extract",
+  "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=145.050,-37.690,145.080,-37.670",
+  "source_sha256": "e5ceb5dfa110b37663dae9cc3d1f61c8fad4e3913d2096de723cb92b59c0cc71",
+  "licence": "Open Database Licence (ODbL); \u00a9 OpenStreetMap contributors",
+  "acquired_utc_date": "2026-12-10",
+  "source_crs": "EPSG:4326 WGS 84",
+  "simulation_crs": "EPSG:7855 GDA2020 / MGA zone 55; local x=easting-reference, y=northing-reference, z=height above an assumed flat datum",
+  "reference_latitude_longitude": {
+    "latitude_deg": -37.679765,
+    "longitude_deg": 145.067868
+  },
+  "reference_projected_m": {
+    "easting_m": 329620.725416,
+    "northing_m": 5827958.397895
+  },
+  "campus_boundaries": [
+    "RMIT University (Bundoora West Campus)",
+    "RMIT University (Bundoora East Campus)"
+  ],
+  "building_footprints_written": 37,
+  "building_footprints_skipped": [],
+  "building_height_provenance": {
+    "tagged": 13,
+    "assumed": 24
+  },
+  "road_visual_segments": 934,
+  "terrain": "flat plane; no DEM is included",
+  "building_geometry": "OSM way rings extruded to tagged heights, level-derived heights, or a documented 9 m assumption; not surveyed architectural geometry",
+  "limitation": "OSM footprint completeness and positional accuracy are unverified; campus-map polygons are OSM features; relations, inner rings, terrain, facades and vegetation are not reconstructed.",
+  "world": "rmit_bundoora.sdf",
+  "world_sha256": "16746a8f4e4b1d8dd06b0f4aa5b4a17d5bf254c039e3de1b7ebfd1182dcdf435",
+  "buildings": [
+    {
+      "osm_way_id": "48221422",
+      "name": "Building 203",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_48221422.obj"
+    },
+    {
+      "osm_way_id": "48221427",
+      "name": "Building 206",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_48221427.obj"
+    },
+    {
+      "osm_way_id": "48221441",
+      "name": "Building 207",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_48221441.obj"
+    },
+    {
+      "osm_way_id": "48221451",
+      "name": "Building 208",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_48221451.obj"
+    },
+    {
+      "osm_way_id": "48222926",
+      "name": "Building 217",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_48222926.obj"
+    },
+    {
+      "osm_way_id": "48222927",
+      "name": "Building 222 - Multi Level Car Park",
+      "building": "yes",
+      "height_m": 15.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_48222927.obj"
+    },
+    {
+      "osm_way_id": "48223100",
+      "name": "Building 223",
+      "building": "university",
+      "height_m": 12.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_48223100.obj"
+    },
+    {
+      "osm_way_id": "235578135",
+      "name": "Building 202",
+      "building": "university",
+      "height_m": 12.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_235578135.obj"
+    },
+    {
+      "osm_way_id": "235578139",
+      "name": "Building 210",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_235578139.obj"
+    },
+    {
+      "osm_way_id": "235578142",
+      "name": "Building 220",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_235578142.obj"
+    },
+    {
+      "osm_way_id": "235578144",
+      "name": "Building 201",
+      "building": "university",
+      "height_m": 33.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_235578144.obj"
+    },
+    {
+      "osm_way_id": "290486893",
+      "name": "Building 215",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_290486893.obj"
+    },
+    {
+      "osm_way_id": "290486895",
+      "name": null,
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290486895.obj"
+    },
+    {
+      "osm_way_id": "290486896",
+      "name": "RMIT",
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290486896.obj"
+    },
+    {
+      "osm_way_id": "290486901",
+      "name": "Building 204",
+      "building": "university",
+      "height_m": 6.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_290486901.obj"
+    },
+    {
+      "osm_way_id": "290486903",
+      "name": "Building 205",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290486903.obj"
+    },
+    {
+      "osm_way_id": "290486904",
+      "name": "209",
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290486904.obj"
+    },
+    {
+      "osm_way_id": "290486905",
+      "name": "Building 211",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290486905.obj"
+    },
+    {
+      "osm_way_id": "290486907",
+      "name": "Building 213",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290486907.obj"
+    },
+    {
+      "osm_way_id": "290486909",
+      "name": "Building 214",
+      "building": "university",
+      "height_m": 3.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_290486909.obj"
+    },
+    {
+      "osm_way_id": "290486912",
+      "name": "Building 224 - Auditorium",
+      "building": "university",
+      "height_m": 6.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_290486912.obj"
+    },
+    {
+      "osm_way_id": "290489298",
+      "name": "RMIT",
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_290489298.obj"
+    },
+    {
+      "osm_way_id": "309035383",
+      "name": "Building 251",
+      "building": "university",
+      "height_m": 6.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_309035383.obj"
+    },
+    {
+      "osm_way_id": "309035384",
+      "name": "Building 252",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035384.obj"
+    },
+    {
+      "osm_way_id": "309035385",
+      "name": "Building 253",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035385.obj"
+    },
+    {
+      "osm_way_id": "309035386",
+      "name": "254",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035386.obj"
+    },
+    {
+      "osm_way_id": "309035387",
+      "name": "Building 255",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035387.obj"
+    },
+    {
+      "osm_way_id": "309035388",
+      "name": "256",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035388.obj"
+    },
+    {
+      "osm_way_id": "309035389",
+      "name": "257",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035389.obj"
+    },
+    {
+      "osm_way_id": "309035390",
+      "name": "258",
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_309035390.obj"
+    },
+    {
+      "osm_way_id": "815106497",
+      "name": "UniLodge @ RMIT Bundoora - Walert House",
+      "building": "university",
+      "height_m": 21.0,
+      "height_basis": "OSM building:levels \u00d7 3 m",
+      "mesh": "meshes/building_815106497.obj"
+    },
+    {
+      "osm_way_id": "911211956",
+      "name": null,
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_911211956.obj"
+    },
+    {
+      "osm_way_id": "911211957",
+      "name": null,
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_911211957.obj"
+    },
+    {
+      "osm_way_id": "911211959",
+      "name": null,
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_911211959.obj"
+    },
+    {
+      "osm_way_id": "911211960",
+      "name": null,
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_911211960.obj"
+    },
+    {
+      "osm_way_id": "911211961",
+      "name": "Changing Facility",
+      "building": "yes",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_911211961.obj"
+    },
+    {
+      "osm_way_id": "1148190057",
+      "name": null,
+      "building": "university",
+      "height_m": 9.0,
+      "height_basis": "assumed 9 m; no height tag",
+      "mesh": "meshes/building_1148190057.obj"
+    }
+  ]
+}

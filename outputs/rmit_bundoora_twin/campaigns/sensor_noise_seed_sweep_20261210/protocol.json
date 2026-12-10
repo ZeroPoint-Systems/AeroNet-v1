@@ -1,0 +1,73 @@
+{
+  "campaign_id": "RMIT-SITL-SENSOR-NOISE-001",
+  "created_utc": "2026-12-09T18:44:48.769488+00:00",
+  "question": "Do hover, local waypoint tracking and landing limits hold across five fixed-condition sensor-noise seed sets?",
+  "evidence_level": "planned simulated campaign",
+  "vehicle": "existing Gazebo quadrotor with ROS 2 sensor-estimator-controller chain",
+  "world_path": "outputs/rmit_bundoora_twin/generated_v5/rmit_bundoora.sdf",
+  "world_sha256": "5b9cabfa855b2d070ee1101dc88ede08b12583347edb5089ca759f74bfb9caac",
+  "controller_path": "/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node",
+  "controller_sha256": "53a4c061e18d5b8429b5b80073fe88ecdff237fefc87e5ec17afd8a0e77af3ea",
+  "fixed_sensor_model": {
+    "mocap_position_white_noise_std_m": 0.005,
+    "mocap_attitude_white_noise_std_rad": 0.005,
+    "imu_gyro_white_noise_std_radps": 0.005,
+    "imu_accelerometer_white_noise_std_mps2": 0.05,
+    "imu_gyro_bias_walk_radps_per_sqrt_s": 0.0001,
+    "imu_accelerometer_bias_walk_mps2_per_sqrt_s": 0.0005,
+    "barometer_pressure_noise_std_pa": 1.5,
+    "barometer_bias_walk_pa_per_sqrt_s": 0.05
+  },
+  "independent_seed_sets": [
+    {
+      "mocap": 101,
+      "imu": 211,
+      "barometer": 307
+    },
+    {
+      "mocap": 103,
+      "imu": 223,
+      "barometer": 311
+    },
+    {
+      "mocap": 107,
+      "imu": 227,
+      "barometer": 313
+    },
+    {
+      "mocap": 109,
+      "imu": 229,
+      "barometer": 317
+    },
+    {
+      "mocap": 113,
+      "imu": 233,
+      "barometer": 331
+    }
+  ],
+  "simulation_step_s": 0.002,
+  "mission": "take-off to 1.20 m; hold; smooth waypoint to (1.0,0.5,1.2) m; land",
+  "acceptance": {
+    "minimum_simulated_duration_s": 14.5,
+    "minimum_truth_rows": 200,
+    "minimum_rotor_joint_rows": 200,
+    "hover_mean_altitude_m": [
+      1.05,
+      1.35
+    ],
+    "waypoint_mean_east_m": [
+      0.75,
+      1.25
+    ],
+    "waypoint_mean_north_m": [
+      0.25,
+      0.75
+    ],
+    "landing_mean_altitude_max_m": 0.2,
+    "all_process_exit_codes_zero": true
+  },
+  "random_seed_scope": "Only simulated MoCap, IMU and barometer noise seeds vary. Initial conditions, controller, world, model parameters, mission and simulation step remain fixed.",
+  "independent_seed_count": 5,
+  "published_world_sha256": "fb35ece32bfe117355ef73385be01a938aab8cc8103bdba133af272aa21bab44",
+  "source_hash_scope": "world_sha256 identifies the pre-recovery world bytes; published_world_sha256 identifies the path-normalised repository world."
+}

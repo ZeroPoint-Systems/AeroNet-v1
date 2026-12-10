@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/aeronet_motor_reproduction_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 7, in <module>
+    from rclpy.node import Node
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 84, in <module>
+    from rclpy.type_description_service import TypeDescriptionService
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/type_description_service.py", line 27, in <module>
+    from type_description_interfaces.srv import GetTypeDescription
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/type_description_interfaces/srv/__init__.py", line 1, in <module>
+    from type_description_interfaces.srv._get_type_description import GetTypeDescription  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

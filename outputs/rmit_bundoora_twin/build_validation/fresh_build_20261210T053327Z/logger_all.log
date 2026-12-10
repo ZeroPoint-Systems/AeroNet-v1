@@ -1,0 +1,123 @@
+[0.137s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', '--log-base', '/tmp/aeronet_rmit_ros_build/log', 'build', '--base-paths', 'robotics/aeronet_ros2_ws/src', '--build-base', '/tmp/aeronet_rmit_ros_build/build', '--install-base', '/tmp/aeronet_rmit_ros_build/install']
+[0.137s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base='/tmp/aeronet_rmit_ros_build/log', log_level=None, verb_name='build', build_base='/tmp/aeronet_rmit_ros_build/build', install_base='/tmp/aeronet_rmit_ros_build/install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=7, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['robotics/aeronet_ros2_ws/src'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d2725d941d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d2725eb3f20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d2725eb3f20>>)
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.342s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '${AERONET_ROOT}/robotics/aeronet_ros2_ws/src'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'ignore'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'ignore_ament_install'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extensions ['colcon_pkg']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'colcon_pkg'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extensions ['colcon_meta']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'colcon_meta'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extensions ['ros']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'ros'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extensions ['cmake', 'python']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'cmake'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'python'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extensions ['python_setup_py']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src) by extension 'python_setup_py'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extensions ['ignore', 'ignore_ament_install']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extension 'ignore'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extension 'ignore_ament_install'
+[0.633s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extensions ['colcon_pkg']
+[0.633s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extension 'colcon_pkg'
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extensions ['colcon_meta']
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extension 'colcon_meta'
+[0.657s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extensions ['ros']
+[0.657s] Level 1:colcon.colcon_core.package_identification:_identify(robotics/aeronet_ros2_ws/src/aeronet_flight_control) by extension 'ros'
+[0.699s] DEBUG:colcon.colcon_core.package_identification:Package 'robotics/aeronet_ros2_ws/src/aeronet_flight_control' with type 'ros.ament_cmake' and name 'aeronet_flight_control'
+[0.699s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.751s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.751s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.758s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 319 installed packages in /opt/ros/jazzy
+[0.759s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'cmake_args' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'cmake_target' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'aeronet_flight_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.805s] DEBUG:colcon.colcon_core.verb:Building package 'aeronet_flight_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control', 'merge_install': False, 'path': '${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control', 'symlink_install': False, 'test_result_base': None}
+[0.805s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.807s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.807s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control' with build type 'ament_cmake'
+[0.807s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control'
+[0.818s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.818s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.818s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.829s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control
+[3.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control
+[3.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control -- -j7 -l7
+[28.516s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control -- -j7 -l7
+[28.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control
+[30.505s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aeronet_flight_control)
+[30.506s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control
+[30.517s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control' for CMake module files
+[30.518s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control' for CMake config files
+[30.518s] Level 1:colcon.colcon_core.shell:create_environment_hook('aeronet_flight_control', 'cmake_prefix_path')
+[30.519s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/cmake_prefix_path.ps1'
+[30.521s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/cmake_prefix_path.dsv'
+[30.522s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/cmake_prefix_path.sh'
+[30.524s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib'
+[30.524s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/bin'
+[30.524s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/pkgconfig/aeronet_flight_control.pc'
+[30.525s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages'
+[30.525s] Level 1:colcon.colcon_core.shell:create_environment_hook('aeronet_flight_control', 'pythonpath')
+[30.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/pythonpath.ps1'
+[30.526s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/pythonpath.dsv'
+[30.526s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/pythonpath.sh'
+[30.527s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/bin'
+[30.527s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.ps1'
+[30.529s] INFO:colcon.colcon_core.shell:Creating package descriptor '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv'
+[30.530s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.sh'
+[30.532s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.bash'
+[30.534s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.zsh'
+[30.535s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/colcon-core/packages/aeronet_flight_control)
+[30.537s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aeronet_flight_control)
+[30.537s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control' for CMake module files
+[30.538s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control' for CMake config files
+[30.538s] Level 1:colcon.colcon_core.shell:create_environment_hook('aeronet_flight_control', 'cmake_prefix_path')
+[30.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/cmake_prefix_path.ps1'
+[30.539s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/cmake_prefix_path.dsv'
+[30.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/cmake_prefix_path.sh'
+[30.540s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib'
+[30.540s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/bin'
+[30.540s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/pkgconfig/aeronet_flight_control.pc'
+[30.540s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages'
+[30.541s] Level 1:colcon.colcon_core.shell:create_environment_hook('aeronet_flight_control', 'pythonpath')
+[30.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/pythonpath.ps1'
+[30.541s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/pythonpath.dsv'
+[30.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/hook/pythonpath.sh'
+[30.542s] Level 1:colcon.colcon_core.environment:checking '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/bin'
+[30.542s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.ps1'
+[30.543s] INFO:colcon.colcon_core.shell:Creating package descriptor '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv'
+[30.544s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.sh'
+[30.544s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.bash'
+[30.544s] INFO:colcon.colcon_core.shell:Creating package script '/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.zsh'
+[30.545s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/colcon-core/packages/aeronet_flight_control)
+[30.545s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[30.546s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[30.546s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[30.546s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[30.573s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[30.573s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[30.573s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[30.574s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.AccessDenied: Failed to connect to socket /run/user/1000/bus: Operation not permitted
+[30.574s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[30.575s] INFO:colcon.colcon_core.shell:Creating prefix script '/tmp/aeronet_rmit_ros_build/install/local_setup.ps1'
+[30.576s] INFO:colcon.colcon_core.shell:Creating prefix util module '/tmp/aeronet_rmit_ros_build/install/_local_setup_util_ps1.py'
+[30.578s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/tmp/aeronet_rmit_ros_build/install/setup.ps1'
+[30.580s] INFO:colcon.colcon_core.shell:Creating prefix script '/tmp/aeronet_rmit_ros_build/install/local_setup.sh'
+[30.581s] INFO:colcon.colcon_core.shell:Creating prefix util module '/tmp/aeronet_rmit_ros_build/install/_local_setup_util_sh.py'
+[30.582s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/tmp/aeronet_rmit_ros_build/install/setup.sh'
+[30.584s] INFO:colcon.colcon_core.shell:Creating prefix script '/tmp/aeronet_rmit_ros_build/install/local_setup.bash'
+[30.586s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/tmp/aeronet_rmit_ros_build/install/setup.bash'
+[30.588s] INFO:colcon.colcon_core.shell:Creating prefix script '/tmp/aeronet_rmit_ros_build/install/local_setup.zsh'
+[30.589s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/tmp/aeronet_rmit_ros_build/install/setup.zsh'

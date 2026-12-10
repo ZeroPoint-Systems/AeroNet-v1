@@ -1,0 +1,255 @@
+{
+  "campaign_id": "RMIT-SITL-SENSOR-NOISE-001",
+  "evidence_level": "simulated campaign",
+  "independent_sensor_seed_sets": 5,
+  "aggregate_simulated_duration_s": 72.54599999999999,
+  "aggregate_wall_duration_s": 322.12557824700343,
+  "all_replicates_passed_profile": true,
+  "replicate_metrics": [
+    {
+      "run_id": "20261209T184449607439Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184449607439Z",
+      "seeds": {
+        "mocap": 101,
+        "imu": 211,
+        "barometer": 307
+      },
+      "simulated_duration_s": 14.501999999999999,
+      "wall_duration_s": 63.854169696998724,
+      "truth_rows": 2391,
+      "estimate_samples": 8211,
+      "rotor_joint_samples": 7055,
+      "camera_frames": 290,
+      "hover_mean_altitude_m": 1.203720385597079,
+      "waypoint_mean_east_m": 1.0158553805641717,
+      "waypoint_mean_north_m": 0.5076225695404957,
+      "landing_mean_altitude_m": 0.047044027673159634,
+      "tracking_3d_rmse_m": 0.028138292646498416,
+      "state_estimate_3d_rmse_m": 0.0029927251977746854,
+      "max_truth_speed_after_100_ms_mps": 0.6210165113054744,
+      "initial_truth_speed_mps": 19.941139999999997,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      },
+      "passed_profile": true
+    },
+    {
+      "run_id": "20261209T184555459324Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184555459324Z",
+      "seeds": {
+        "mocap": 103,
+        "imu": 223,
+        "barometer": 311
+      },
+      "simulated_duration_s": 14.508,
+      "wall_duration_s": 64.15118008100399,
+      "truth_rows": 2404,
+      "estimate_samples": 8266,
+      "rotor_joint_samples": 7098,
+      "camera_frames": 290,
+      "hover_mean_altitude_m": 1.1995563724497016,
+      "waypoint_mean_east_m": 1.0158720952982487,
+      "waypoint_mean_north_m": 0.5081764254368506,
+      "landing_mean_altitude_m": 0.04718700903576673,
+      "tracking_3d_rmse_m": 0.025334606703558075,
+      "state_estimate_3d_rmse_m": 0.002892463926698021,
+      "max_truth_speed_after_100_ms_mps": 0.6236076604826818,
+      "initial_truth_speed_mps": 19.941139999999997,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      },
+      "passed_profile": true
+    },
+    {
+      "run_id": "20261209T184701512105Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184701512105Z",
+      "seeds": {
+        "mocap": 107,
+        "imu": 227,
+        "barometer": 313
+      },
+      "simulated_duration_s": 14.532,
+      "wall_duration_s": 64.67222090699943,
+      "truth_rows": 2407,
+      "estimate_samples": 8278,
+      "rotor_joint_samples": 7106,
+      "camera_frames": 291,
+      "hover_mean_altitude_m": 1.2005487017282337,
+      "waypoint_mean_east_m": 1.013664083313053,
+      "waypoint_mean_north_m": 0.5085160064121312,
+      "landing_mean_altitude_m": 0.04661331266987725,
+      "tracking_3d_rmse_m": 0.026625174790096292,
+      "state_estimate_3d_rmse_m": 0.0031841476073462315,
+      "max_truth_speed_after_100_ms_mps": 0.6208565077815013,
+      "initial_truth_speed_mps": 19.941139999999997,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      },
+      "passed_profile": true
+    },
+    {
+      "run_id": "20261209T184808140634Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184808140634Z",
+      "seeds": {
+        "mocap": 109,
+        "imu": 229,
+        "barometer": 317
+      },
+      "simulated_duration_s": 14.501999999999999,
+      "wall_duration_s": 66.44311293400096,
+      "truth_rows": 2405,
+      "estimate_samples": 8274,
+      "rotor_joint_samples": 7102,
+      "camera_frames": 290,
+      "hover_mean_altitude_m": 1.1998478914759463,
+      "waypoint_mean_east_m": 1.0143077975851227,
+      "waypoint_mean_north_m": 0.5075123132663294,
+      "landing_mean_altitude_m": 0.05222167256331211,
+      "tracking_3d_rmse_m": 0.025357311693514666,
+      "state_estimate_3d_rmse_m": 0.0028828339539543543,
+      "max_truth_speed_after_100_ms_mps": 0.6178150743138555,
+      "initial_truth_speed_mps": 19.941139999999997,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      },
+      "passed_profile": true
+    },
+    {
+      "run_id": "20261209T184916498587Z",
+      "run_path": "outputs/rmit_bundoora_twin/runs/20261209T184916498587Z",
+      "seeds": {
+        "mocap": 113,
+        "imu": 233,
+        "barometer": 331
+      },
+      "simulated_duration_s": 14.501999999999999,
+      "wall_duration_s": 63.00489462800033,
+      "truth_rows": 2401,
+      "estimate_samples": 8260,
+      "rotor_joint_samples": 7092,
+      "camera_frames": 290,
+      "hover_mean_altitude_m": 1.199508967207019,
+      "waypoint_mean_east_m": 1.015553580321514,
+      "waypoint_mean_north_m": 0.5091924663874806,
+      "landing_mean_altitude_m": 0.04684604199483978,
+      "tracking_3d_rmse_m": 0.025798214493337038,
+      "state_estimate_3d_rmse_m": 0.0027206438958997698,
+      "max_truth_speed_after_100_ms_mps": 0.6125475464739516,
+      "initial_truth_speed_mps": 19.941139999999997,
+      "process_exit_codes": {
+        "barometer_sensor": 0,
+        "bridge": 0,
+        "controller": 0,
+        "gazebo": 0,
+        "imu_sensor": 0,
+        "mocap_sensor": 0,
+        "state_estimator": 0
+      },
+      "passed_profile": true
+    }
+  ],
+  "across_seed_metrics": {
+    "hover_mean_altitude_m": {
+      "mean": 1.200636463691596,
+      "sample_sd": 0.0017732715552176996,
+      "descriptive_95_percent_t_interval": [
+        1.1984346562424435,
+        1.2028382711407486
+      ],
+      "minimum": 1.199508967207019,
+      "maximum": 1.203720385597079
+    },
+    "waypoint_mean_east_m": {
+      "mean": 1.0150505874164222,
+      "sample_sd": 0.001006193251229848,
+      "descriptive_95_percent_t_interval": [
+        1.0138012334811344,
+        1.01629994135171
+      ],
+      "minimum": 1.013664083313053,
+      "maximum": 1.0158720952982487
+    },
+    "waypoint_mean_north_m": {
+      "mean": 0.5082039562086575,
+      "sample_sd": 0.0006876892583336201,
+      "descriptive_95_percent_t_interval": [
+        0.5073500772146332,
+        0.5090578352026819
+      ],
+      "minimum": 0.5075123132663294,
+      "maximum": 0.5091924663874806
+    },
+    "landing_mean_altitude_m": {
+      "mean": 0.0479824127873911,
+      "sample_sd": 0.002379618189352618,
+      "descriptive_95_percent_t_interval": [
+        0.04502772655220112,
+        0.050937099022581075
+      ],
+      "minimum": 0.04661331266987725,
+      "maximum": 0.05222167256331211
+    },
+    "tracking_3d_rmse_m": {
+      "mean": 0.0262507200654009,
+      "sample_sd": 0.0011774283516641317,
+      "descriptive_95_percent_t_interval": [
+        0.024788749670675146,
+        0.027712690460126657
+      ],
+      "minimum": 0.025334606703558075,
+      "maximum": 0.028138292646498416
+    },
+    "state_estimate_3d_rmse_m": {
+      "mean": 0.0029345629163346123,
+      "sample_sd": 0.00017020937602761654,
+      "descriptive_95_percent_t_interval": [
+        0.002723220061964394,
+        0.0031459057707048307
+      ],
+      "minimum": 0.0027206438958997698,
+      "maximum": 0.0031841476073462315
+    },
+    "max_truth_speed_after_100_ms_mps": {
+      "mean": 0.619168660071493,
+      "sample_sd": 0.004232004501429189,
+      "descriptive_95_percent_t_interval": [
+        0.613913932441832,
+        0.6244233877011539
+      ],
+      "minimum": 0.6125475464739516,
+      "maximum": 0.6236076604826818
+    }
+  },
+  "interval_method": "Student t interval for a mean, df=4, t(0.975)=2.776445; descriptive small-sample interval only",
+  "limitations": [
+    "Only the three simulated sensor-noise seeds vary; dynamics, controller, world, wind, mission and step size are fixed.",
+    "Five replicates are too few to establish general stochastic robustness or tail-risk guarantees.",
+    "The initial odometry velocity transient is present in all runs and remains unexplained.",
+    "The campus model is an open-data flat-terrain 2.5D scene with assumed building heights.",
+    "These simulations are not physical flight or an accuracy validation of the campus data."
+  ]
+}

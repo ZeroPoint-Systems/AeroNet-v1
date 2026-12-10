@@ -85,3 +85,42 @@ tested**. Hexacopter and fixed-wing platforms: **not implemented in the
 inspected sources**. Parameter parity, closed-loop Gazebo flight, sensor
 realism, camera recording alignment and physical validation: **not
 established**.
+
+## RMIT SITL recovery follow-up — 10 December 2026
+
+The canonical tree contains ten RMIT and motor-response scripts; Antigrav
+contains the ROS 2 package and additional Gazebo models. The RMIT package
+files match the copies embedded in the canonical motor-response source
+snapshot. The ROS source was recovered into `robotics/aeronet_ros2_ws`, and
+the canonical RMIT scripts and recorded output were recovered under
+`robotics/rmit` and `outputs/rmit_bundoora_twin`.
+
+Nine run manifests record approximately 14.5 simulated seconds each, with
+zero exit codes for Gazebo, bridge, controller, estimator and sensor
+processes. Five sensor-seed runs satisfy the campaign's profile criteria.
+The retained analysis was independently rerun from the telemetry. The seed
+campaign reports 0.02625 m mean 3D tracking RMSE and 0.00293 m time-aligned
+estimator RMSE across five runs. These values describe the configured
+simulation; they do not validate the model against a real vehicle. Two failed
+attempts without manifests remain in the output tree.
+
+Review of the Odometry message semantics found that the original CSV mislabeled
+`twist` values as world-frame. The publisher config sets `child_frame_id` to
+`base_link`; recovered CSV headers and manifests now identify body-frame
+velocity. Numeric samples are unchanged. A 19.94 m/s vertical sample at t=0
+is inconsistent with the adjacent position differences and remains under
+investigation. It is retained in every run.
+
+The scene builder now uses `pyproj` for EPSG:4326 to EPSG:7855 conversion and
+writes model-relative campus mesh resources. A fresh build from the retained
+OSM XML wrote 37 building footprints and 934 road/path visual segments. XML
+parsing and all 74 mesh-resource paths passed checks in the new world. The
+existing `generated_v4` world is malformed XML; its failed Gazebo log and
+files are retained. The current execution image has neither ROS nor Gazebo,
+so the recovered ROS workspace and portable resource rewrite have not been
+rebuilt or launched here. The recorded earlier successful build and run logs
+are historical evidence, not a current-environment rerun.
+
+No high-fidelity, calibrated, or physical-validation claim follows from these
+records. See `robotics/README.md`, `outputs/rmit_bundoora_twin/PROVENANCE.md`,
+KD-003, KD-025 and KD-027.

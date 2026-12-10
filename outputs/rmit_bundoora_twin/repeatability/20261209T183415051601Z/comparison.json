@@ -1,0 +1,76 @@
+{
+  "comparison_id": "RMIT-SITL-REPEAT-001",
+  "evidence_level": "simulated repeatability check",
+  "first_run": "20261209T182017619943Z",
+  "reproduction_run": "20261209T183415051601Z",
+  "first_controller_sha256": "53a4c061e18d5b8429b5b80073fe88ecdff237fefc87e5ec17afd8a0e77af3ea",
+  "reproduction_controller_sha256": "53a4c061e18d5b8429b5b80073fe88ecdff237fefc87e5ec17afd8a0e77af3ea",
+  "controller_binary_hashes_match": true,
+  "all_processes_exited_zero": true,
+  "both_runs_used_sensor_seeds": {
+    "mocap": 17,
+    "imu": 19,
+    "barometer": 23
+  },
+  "independent_random_seed_replicates": 1,
+  "criteria": [
+    {
+      "metric": "Simulated duration (s)",
+      "first": 14.501999999999999,
+      "reproduction": 14.501999999999999,
+      "absolute_difference": 0.0,
+      "limit": 0.01,
+      "passed": true
+    },
+    {
+      "metric": "Mean hover altitude (m)",
+      "first": 1.1992062168988051,
+      "reproduction": 1.1990819526347622,
+      "absolute_difference": 0.0001242642640428837,
+      "limit": 0.05,
+      "passed": true
+    },
+    {
+      "metric": "Mean waypoint East (m)",
+      "first": 1.0151331050494175,
+      "reproduction": 1.015098470172877,
+      "absolute_difference": 3.4634876540540205e-05,
+      "limit": 0.05,
+      "passed": true
+    },
+    {
+      "metric": "Mean waypoint North (m)",
+      "first": 0.506775665815048,
+      "reproduction": 0.5068665737419915,
+      "absolute_difference": 9.090792694355088e-05,
+      "limit": 0.05,
+      "passed": true
+    },
+    {
+      "metric": "Mean landing altitude (m)",
+      "first": 0.053614141817583685,
+      "reproduction": 0.05240056991690761,
+      "absolute_difference": 0.001213571900676072,
+      "limit": 0.05,
+      "passed": true
+    },
+    {
+      "metric": "3D tracking RMSE (m)",
+      "first": 0.02557301890297453,
+      "reproduction": 0.02543000167045298,
+      "absolute_difference": 0.00014301723252155285,
+      "limit": 0.01,
+      "passed": true
+    },
+    {
+      "metric": "Aligned state estimate RMSE (m)",
+      "first": 0.0029770091999632444,
+      "reproduction": 0.0029043660324885143,
+      "absolute_difference": 7.26431674747301e-05,
+      "limit": 0.01,
+      "passed": true
+    }
+  ],
+  "all_repeatability_limits_passed": true,
+  "interpretation": "Two runs of the same fixed sensor seeds check build/run reproducibility for one condition. They are not independent stochastic replicates and do not establish robustness or a statistical confidence interval."
+}

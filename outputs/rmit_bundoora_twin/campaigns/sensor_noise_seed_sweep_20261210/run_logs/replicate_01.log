@@ -1,0 +1,1 @@
+GAZEBO_4ROTOR_SITL | samples=2391 | cam_frames=290 | z_hover=1.204 (ref 1.200) | xy_man=(1.016,0.508) (ref 1.000,0.500) | z_land=0.047 | mp4={'duration': '14.500000', 'size': '44463'}

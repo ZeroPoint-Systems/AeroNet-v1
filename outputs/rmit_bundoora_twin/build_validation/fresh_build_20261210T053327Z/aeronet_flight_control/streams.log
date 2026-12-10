@@ -1,0 +1,95 @@
+[0.022s] Invoking command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control
+[0.355s] -- The CXX compiler identification is GNU 13.3.0
+[0.592s] -- Detecting CXX compiler ABI info
+[0.778s] -- Detecting CXX compiler ABI info - done
+[0.786s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.788s] -- Detecting CXX compile features
+[0.789s] -- Detecting CXX compile features - done
+[0.818s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.965s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+[1.139s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.301s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.325s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.364s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.397s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.549s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.558s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.699s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")
+[1.798s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+[1.854s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.046s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.108s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.154s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.191s] -- Found actuator_msgs: 0.0.1 (/opt/ros/jazzy/share/actuator_msgs/cmake)
+[2.218s] -- Found ros_gz_interfaces: 1.0.25 (/opt/ros/jazzy/share/ros_gz_interfaces/cmake)
+[2.549s] -- Configuring done (2.4s)
+[2.582s] -- Generating done (0.0s)
+[2.587s] -- Build files have been written to: /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control
+[2.595s] Invoked command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake ${AERONET_ROOT}/robotics/aeronet_ros2_ws/src/aeronet_flight_control -DCMAKE_INSTALL_PREFIX=/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control
+[2.596s] Invoking command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control -- -j7 -l7
+[2.680s] [ 50%] Building CXX object CMakeFiles/se3_flight_controller_node.dir/src/se3_flight_controller_node.cpp.o
+[26.708s] [100%] Linking CXX executable se3_flight_controller_node
+[27.689s] [100%] Built target se3_flight_controller_node
+[27.709s] Invoked command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control -- -j7 -l7
+[27.729s] Invoking command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control
+[27.742s] -- Install configuration: ""
+[27.744s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.sh
+[27.744s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.dsv
+[27.760s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace
+[27.785s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators
+[27.814s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators/motor_dynamics.py
+[27.858s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics
+[27.891s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics/drag_models.py
+[27.935s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes
+[27.976s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/quadrotor_parameters.py
+[28.041s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/__init__.py
+[28.094s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control
+[28.125s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control/lee_geometric_se3.py
+[28.173s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment
+[28.204s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/dryden_turbulence.py
+[28.260s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/wind_models.py
+[28.307s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation
+[28.339s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/gnss_fusion.py
+[28.396s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py
+[28.437s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments
+[28.478s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/motor_response_parity.py
+[28.558s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/__init__.py
+[28.617s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor
+[28.657s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor/quadrotor_6dof.py
+[28.710s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body
+[28.743s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/geodesy.py
+[28.808s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/lie_groups.py
+[28.877s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/so3_se3.py
+[28.925s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors
+[28.956s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/barometer.py
+[29.008s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/gnss_pseudorange.py
+[29.061s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_mocap.py
+[29.118s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_noise.py
+[29.175s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node
+[29.236s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node
+[29.299s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node
+[29.356s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node
+[29.389s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node
+[29.397s] -- Set non-toolchain portion of runtime path of "/tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node" to ""
+[29.414s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/launch
+[29.451s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/launch/aeronet_sitl_launch.py
+[29.499s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/urdf
+[29.528s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/urdf/aeronet_quadrotor.urdf
+[29.573s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/config
+[29.603s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/config/quadrotor_x500.json
+[29.636s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/ament_index/resource_index/package_run_dependencies/aeronet_flight_control
+[29.637s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/ament_index/resource_index/parent_prefix_path/aeronet_flight_control
+[29.638s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.sh
+[29.638s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.dsv
+[29.638s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.sh
+[29.638s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.dsv
+[29.638s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.bash
+[29.639s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.sh
+[29.639s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.zsh
+[29.639s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.dsv
+[29.639s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv
+[29.640s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/ament_index/resource_index/packages/aeronet_flight_control
+[29.640s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig.cmake
+[29.640s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig-version.cmake
+[29.662s] -- Installing: /tmp/aeronet_rmit_ros_build/install/aeronet_flight_control/share/aeronet_flight_control/package.xml
+[29.698s] Invoked command in '/tmp/aeronet_rmit_ros_build/build/aeronet_flight_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /tmp/aeronet_rmit_ros_build/build/aeronet_flight_control

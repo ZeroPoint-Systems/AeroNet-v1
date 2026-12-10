@@ -133,6 +133,46 @@ built `aeronet2-0.1.0-py3-none-any.whl` (SHA-256
 
 ASJ
 
+## 2026-12-10 — RMIT robotics recovery and data review
+
+Recovered the canonical RMIT capture, world-builder, analysis and campaign
+scripts, plus the ROS 2 control package and Gazebo resources from Antigrav. The
+ROS package sources match the copies embedded in the canonical run snapshot.
+Nine manifests describe completed 14.5 s simulated runs; two failed attempts
+without manifests remain preserved. Five sensor-seed runs are independently
+re-analysed from raw CSV and reproduce the recorded descriptive summaries.
+
+Corrected the truth-velocity column frame: Gazebo Odometry provides twist in
+`child_frame_id` (`base_link`), not the world frame. The nine CSV headers and
+manifests now state body-frame velocity; numerical samples are unchanged. The
+repeated 19.94 m/s startup value is inconsistent with adjacent position
+differences and remains unresolved. No samples were removed.
+
+Replaced the `cs2cs` subprocess dependency with `pyproj` and declared the
+standalone robotics Python requirements. Rebuilt the campus geometry from the
+retained OSM extract: 37 buildings, 934 road/path visual segments and 24
+assumed building heights. Python XML validation found 74 mesh references and
+all resolved in the new portable `model://campus` asset layout. Four prior
+scene revisions parse; `generated_v4` remains preserved as malformed evidence.
+The runner sets `GZ_SIM_RESOURCE_PATH` for a custom world's local model assets.
+
+Validation performed:
+
+- `python3 -m py_compile robotics/rmit/*.py robotics/gazebo/*.py robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/*.py robotics/aeronet_ros2_ws/src/aeronet_flight_control/launch/*.py` — passed.
+- `PYTHONPATH=/tmp/aeronet-motor-validation-deps python3 robotics/rmit/build_campus_world.py --output outputs/rmit_bundoora_twin/rebuild_check_20261210` — passed; 37 buildings written, none skipped.
+- `MPLCONFIGDIR=/tmp/aeronet-matplotlib PYTHONPATH=/tmp/aeronet-motor-validation-deps python3 robotics/rmit/analyse_rmit_sitl.py --run outputs/rmit_bundoora_twin/runs/20261209T182017619943Z --scene outputs/rmit_bundoora_twin/generated_v5 --output outputs/rmit_bundoora_twin/analysis/recovery_verification_20261210_v3` — passed; 2,398 truth rows, 8,237 estimate samples, 7,077 joint samples, 290 frames, 0.02557 m tracking RMSE and 0.00298 m estimate RMSE.
+- `MPLCONFIGDIR=/tmp/aeronet-matplotlib PYTHONPATH=/tmp/aeronet-motor-validation-deps python3 robotics/rmit/analyse_sensor_noise_campaign.py --campaign outputs/rmit_bundoora_twin/campaigns/sensor_noise_seed_sweep_20261210 --output outputs/rmit_bundoora_twin/campaigns/sensor_noise_seed_sweep_20261210/analysis_reverified_20261210_v2` — passed; all five profile checks pass and the summary reproduces the retained means/intervals using the corrected body-frame CSV labels.
+- `MPLCONFIGDIR=/tmp/aeronet-matplotlib PYTHONPATH=/tmp/aeronet-motor-validation-deps:aeronet2/src:. python3 -m pytest -q -p no:cacheprovider tests aeronet2/tests aerospace/tests` — 238 passed, 1 skipped, 1 expected failure in 37.66 s.
+- The first reproduction attempt of `analyse_rmit_sitl.py` failed because `cs2cs` was absent. Both geospatial scripts now use `pyproj`; the fresh world build and this rerun passed.
+- The current image has no ROS, Gazebo or KiCad executables. The recorded earlier ROS/Gazebo logs were retained, but the recovered ROS package and new portable SDF resource references were not rebuilt or simulator-tested here. `generated_v4` fails XML parsing and was not repaired or removed.
+
+Published manifests and logs have repository-relative paths; credential-like
+environment values were redacted. Raw numeric telemetry, image/video data and
+mesh geometry were kept. Checksum sidecars were regenerated after metadata
+normalisation. See `robotics/README.md` and `outputs/rmit_bundoora_twin/PROVENANCE.md`.
+
+ASJ
+
 ## 2026-12-10 — recovered aerospace Python subsystem
 
 Recovered the historical `aerospace` source and its eight test modules from

@@ -1,0 +1,40 @@
+{
+  "experiment_id": "rmit_bundoora_campus_quadrotor_sitl",
+  "run_id": "20261209T182017619943Z",
+  "evidence_level": "simulated",
+  "simulated_duration_s": 14.501999999999999,
+  "wall_duration_s": 74.1167724199986,
+  "truth_sample_count": 2398,
+  "estimated_sample_count": 8237,
+  "motor_joint_state_sample_count": 7077,
+  "camera_frame_count": 290,
+  "tracking_3d_rmse_m": 0.02557301890297453,
+  "state_estimate_3d_rmse_m_interpolated_to_estimate_times": 0.0029770091999632444,
+  "hover_mean_altitude_m_4_to_6_s": 1.1992062168988051,
+  "maneuver_mean_x_m_9_5_to_10_5_s": 1.0151331050494175,
+  "maneuver_mean_y_m_9_5_to_10_5_s": 0.506775665815048,
+  "landing_mean_altitude_m_after_13_5_s": 0.053614141817583685,
+  "maximum_truth_speed_mps": 19.941139999999997,
+  "ros_process_exit_codes": {
+    "barometer_sensor": 0,
+    "bridge": 0,
+    "controller": 0,
+    "gazebo": 0,
+    "imu_sensor": 0,
+    "mocap_sensor": 0,
+    "state_estimator": 0
+  },
+  "map_reference_latitude_deg": -37.679765,
+  "map_reference_longitude_deg": 145.067868,
+  "map_projection": "EPSG:7855 GDA2020 / MGA zone 55; local x=easting-reference, y=northing-reference, z=height above an assumed flat datum",
+  "map_building_count": 37,
+  "map_visual_road_path_segments": 934,
+  "map_height_assumption_count": 24,
+  "limitations": [
+    "The flight is a short hover, 1 m waypoint manoeuvre and landing; it does not survey both campuses.",
+    "The controller receives simulated noisy MoCap-derived pose, IMU and barometer data; it does not receive GNSS.",
+    "Campus elevation is flat and 24 building heights use an explicit 9 m assumption.",
+    "OpenStreetMap geometry has not been independently surveyed or positionally validated.",
+    "No physical aircraft was flown and no physical campus performance is claimed."
+  ]
+}
