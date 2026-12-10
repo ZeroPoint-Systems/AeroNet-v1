@@ -1,0 +1,20 @@
+{
+  "run_id": "20261210T175933500706Z",
+  "source_csv": "frame_telemetry.csv",
+  "source_csv_sha256": "d61d97b6f148f04688b2fc8b66b4f4d0d340872961868a8311cb6baeb050265d",
+  "plot_script_sha256": "53acc8a8fdc9f1bd40ee04104dabc707a63cdf1c22f0d58e9a8045f4c5abd2c9",
+  "rows": 288,
+  "figures": {
+    "altitude_tracking.png": "3c5a3aa8230516ac76b95ccad6858510379361f4a078308a954f20305b65aebb",
+    "altitude_tracking.svg": "006bcf5e9fc13ce76c68030509674f78ed2c8a1a2fd3a195879830a442ebeabd",
+    "estimated_speed.png": "917c35ed27f0700a2f77e580f2d294099787a23baa0d86c2b819694d74a42910",
+    "estimated_speed.svg": "481a84486af94505a9ac2ea40d8c45e7e8d0b9f8d5b768690cf1506f91b19553",
+    "horizontal_trajectory.png": "0ed8958920503c60f99b59f453683bd30fca42aa4723a790dfccb3c3269eeefc",
+    "horizontal_trajectory.svg": "1890946b58975e07da61f0f2a92fc5c407723ef1899d0778ea0d290f5ace4dc6",
+    "position_error.png": "b6ffbd002d25e5684dea2363c934d7ba9e76cead705e31fad68e13ef03ae8847",
+    "position_error.svg": "ad990da2f0444947a8e59dc2fcdbcd494b7079f255e54449e1e4f110ccbb561f",
+    "rotor_speeds.png": "6024f65879948a53235b6939cfb254835de607286a015a8439a9e8aefe4cc563",
+    "rotor_speeds.svg": "7850f2f90ff5a52f435a0e83822c40daa9f38fa00976d4d0ea998b3bf322e8b2"
+  },
+  "interpretation": "single simulated run; no statistical confidence intervals"
+}

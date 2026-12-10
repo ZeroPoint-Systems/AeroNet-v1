@@ -15,7 +15,9 @@ records source and output SHA-256 values, timestamp handling, collapsed sample
 counts and limitations. The run is a short simulated quadrotor flight with one
 fixed camera. Distant building silhouettes do not establish campus-scale
 navigation; this is not physical flight evidence and contains no network
-telemetry.
+telemetry. The `figures/` subdirectory contains altitude tracking, horizontal
+trajectory, position error, estimated speed and rotor-speed plots in PNG and
+SVG. Its `figure_manifest.json` hashes the source CSV, generator and exports.
 
 Regenerate with:
 

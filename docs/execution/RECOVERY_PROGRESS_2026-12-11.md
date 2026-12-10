@@ -37,6 +37,14 @@ existing recorded SITL outputs and unresolved failures.
 
 ASJ
 
+Five plots were then produced from the frame-aligned CSV: horizontal trajectory,
+altitude tracking, position error, estimated speed and four rotor-joint speeds.
+Each is exported as PNG and SVG. A figure manifest hashes the source CSV,
+generator and ten exports. The plots describe one simulation and contain no
+statistical uncertainty intervals.
+
+ASJ
+
 ## Frame-synchronous flight overlay
 
 Added a renderer for the retained 14.4 s Gazebo camera run. It uses recorded
