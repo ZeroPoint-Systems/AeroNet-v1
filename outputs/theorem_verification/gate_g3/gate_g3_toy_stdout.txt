@@ -1,0 +1,18 @@
+=== 1. NON-NORMALITY & STABILITY RADIUS VS RELATIVE DEGREE r ===
+r=2 | repeated(-1)   | abscissa= -1.00 | kappa(V)=  2.02e+16 | r_C=   0.4142 (w*= 0.00) | Kreiss=   1.00
+r=2 | distinct_slow  | abscissa= -1.00 | kappa(V)=  1.01e+01 | r_C=   0.4930 (w*= 0.00) | Kreiss=   1.00
+r=2 | distinct_fast  | abscissa= -5.00 | kappa(V)=  6.20e+01 | r_C=   0.9388 (w*= 0.00) | Kreiss=   1.59
+r=3 | repeated(-1)   | abscissa= -1.00 | kappa(V)=  5.25e+10 | r_C=   0.2239 (w*= 0.00) | Kreiss=   1.15
+r=3 | distinct_slow  | abscissa= -1.00 | kappa(V)=  9.17e+01 | r_C=   0.3526 (w*= 0.00) | Kreiss=   1.23
+r=3 | distinct_fast  | abscissa= -5.00 | kappa(V)=  2.88e+03 | r_C=   0.3742 (w*= 3.87) | Kreiss=   6.10
+r=4 | repeated(-1)   | abscissa= -1.00 | kappa(V)=  7.14e+12 | r_C=   0.1195 (w*= 0.00) | Kreiss=   1.41
+r=4 | distinct_slow  | abscissa= -1.00 | kappa(V)=  9.05e+02 | r_C=   0.2665 (w*= 0.00) | Kreiss=   2.12
+r=4 | distinct_fast  | abscissa= -5.00 | kappa(V)=  1.23e+05 | r_C=   0.0824 (w*= 6.27) | Kreiss=  33.55
+
+=== 2. PERTURBATION SCALING: eps^(1/r) vs O(eps) ===
+r=2 | repeated(-2)     | r_C=0.7016 | slope_low=0.500, slope_high=0.509 | shifts=[np.float64(0.0021), np.float64(0.0067), np.float64(0.0211), np.float64(0.067), np.float64(0.2141), np.float64(0.6992)]
+r=2 | distinct(-2..-5) | r_C=0.7656 | slope_low=1.000, slope_high=0.926 | shifts=[np.float64(0.0), np.float64(0.0001), np.float64(0.0007), np.float64(0.0066), np.float64(0.0631), np.float64(0.472)]
+r=3 | repeated(-2)     | r_C=0.4899 | slope_low=0.332, slope_high=0.318 | shifts=[np.float64(0.0265), np.float64(0.0571), np.float64(0.1223), np.float64(0.2602), np.float64(0.5466), np.float64(1.1276)]
+r=3 | distinct(-2..-5) | r_C=0.5268 | slope_low=0.999, slope_high=0.724 | shifts=[np.float64(0.0), np.float64(0.0003), np.float64(0.0028), np.float64(0.0269), np.float64(0.1957), np.float64(0.7561)]
+r=4 | repeated(-2)     | r_C=0.3004 | slope_low=0.250, slope_high=0.226 | shifts=[np.float64(0.0539), np.float64(0.0961), np.float64(0.1706), np.float64(0.3008), np.float64(0.5197), np.float64(0.8523)]
+r=4 | distinct(-2..-5) | r_C=0.2192 | slope_low=-0.000, slope_high=7.949 | shifts=[np.float64(-0.0001), np.float64(-0.0008), np.float64(-0.0085), np.float64(-0.1202), np.float64(0.0889), np.float64(0.7923)]

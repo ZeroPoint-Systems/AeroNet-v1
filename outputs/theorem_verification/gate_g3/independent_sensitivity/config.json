@@ -1,0 +1,25 @@
+{
+  "orders": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "epsilon": [
+    1e-08,
+    5.1794746792312124e-08,
+    2.6826957952797275e-07,
+    1.389495494373136e-06,
+    7.196856730011529e-06,
+    3.727593720314938e-05,
+    0.00019306977288832496,
+    0.001
+  ],
+  "matrix_families": {
+    "defective_closure": "-2 I + superdiagonal shift; E=e_(r-1)e_0^T; exact shift \u03b5^(1/r)",
+    "defective_diagonal": "same Jordan matrix; E=e_0e_0^T; exact spectral-abscissa shift \u03b5",
+    "simple_poles_dense": "diag(-2,...,-r-1); E=ones/r; simple-eigenvalue perturbation is O(\u03b5)"
+  },
+  "evidence_class": "deterministic numerical eigensolve with analytic reference; not aerospace validation"
+}

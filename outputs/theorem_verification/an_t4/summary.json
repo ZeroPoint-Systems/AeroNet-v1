@@ -1,0 +1,6 @@
+{
+  "random_cases": 240,
+  "max_relative_GL_invariance_error": 3.1068133188242528e-09,
+  "nested_ordering_violations": 0,
+  "scope": "finite-dimensional numerical identity checks only; no proof of scaling or physical validity"
+}

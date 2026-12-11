@@ -1,0 +1,22 @@
+=== LQR (BUTTERWORTH) BANDWIDTH SCALING OF ROW STABILITY RADII ===
+
+--- Relative degree r = 3 ---
+  wc= 1.0 | r0=0.4364 | r1=0.3361 | r2=0.7831
+  wc= 2.0 | r0=0.5202 | r1=0.5227 | r2=2.4544
+  wc= 4.0 | r0=0.3271 | r1=0.5777 | r2=5.3593
+  wc= 8.0 | r0=0.1700 | r1=0.5904 | r2=10.9293
+  wc=16.0 | r0=0.0857 | r1=0.5934 | r2=21.9617
+  Row 0: empirical slope = -0.966 (theory k-(r-2) = -1)
+  Row 1: empirical slope = +0.019 (theory k-(r-2) = +0)
+  Row 2: empirical slope = +1.017 (theory k-(r-2) = +1)
+
+--- Relative degree r = 4 ---
+  wc= 1.0 | r0=0.3574 | r1=0.2017 | r2=0.2281 | r3=0.6907
+  wc= 2.0 | r0=0.2952 | r1=0.2131 | r2=0.3618 | r3=2.3752
+  wc= 4.0 | r0=0.0855 | r1=0.1219 | r2=0.3890 | r3=5.1703
+  wc= 8.0 | r0=0.0219 | r1=0.0626 | r2=0.3949 | r3=10.5342
+  wc=16.0 | r0=0.0055 | r1=0.0315 | r2=0.3964 | r3=21.1635
+  Row 0: empirical slope = -1.978 (theory k-(r-2) = -2)
+  Row 1: empirical slope = -0.976 (theory k-(r-2) = -1)
+  Row 2: empirical slope = +0.014 (theory k-(r-2) = +0)
+  Row 3: empirical slope = +1.017 (theory k-(r-2) = +1)

@@ -1,0 +1,17 @@
+{
+  "r2_defective_closure": 0.500000000000018,
+  "r2_defective_diagonal": 1.000000000369662,
+  "r2_simple_poles_dense": 1.0000292433147828,
+  "r3_defective_closure": 0.333333332430893,
+  "r3_defective_diagonal": 1.000000000369662,
+  "r3_simple_poles_dense": 1.0000292457543583,
+  "r4_defective_closure": 0.24999999998677455,
+  "r4_defective_diagonal": 1.000000000369662,
+  "r4_simple_poles_dense": 1.0000268147027345,
+  "r5_defective_closure": 0.20000000004818003,
+  "r5_defective_diagonal": 1.000000000369662,
+  "r5_simple_poles_dense": 1.0000243511302784,
+  "r6_defective_closure": 0.16666666662856314,
+  "r6_defective_diagonal": 1.000000000369662,
+  "r6_simple_poles_dense": 1.000022258384209
+}

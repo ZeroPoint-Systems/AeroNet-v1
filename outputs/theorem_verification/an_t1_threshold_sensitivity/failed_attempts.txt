@@ -1,0 +1,2 @@
+2026-12-11 | Initial command: /mnt/c/Python314/python.exe -B research/theorem_verification/an_t1_threshold_sensitivity.py | Failed before calculation: Windows Python did not include the repository python/ package path; ModuleNotFoundError: aeronet_verify. Fixed by adding a path derived from the script location.
+2026-12-11 | Initial syntax check of gate_g3_sensitivity_audit.py | Failed before execution due to a mismatched comprehension parenthesis; corrected before experiment run.

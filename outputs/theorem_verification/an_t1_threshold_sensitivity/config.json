@@ -1,0 +1,18 @@
+{
+  "orders": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "bandwidths": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "perturbation": "-epsilon e_k e_j^T, k<j",
+  "nominal_family": "companion matrix with all poles at -omega_c",
+  "method": "exact SymPy real-root isolation of Routh-Hurwitz principal minors",
+  "scope": "repeated-pole numerical family; does not replace controller-uniform proof"
+}

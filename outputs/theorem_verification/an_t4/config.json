@@ -1,0 +1,18 @@
+{
+  "seed": 20261211,
+  "state_dimensions": [
+    2,
+    4,
+    8
+  ],
+  "input_dimension": 2,
+  "transformation_condition_targets": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "replicates_per_cell": 20,
+  "metric": "tr(Sigma_w^-1 Delta_AB Sigma_aug Delta_AB^T)",
+  "coordinate_transform": "x'=T x; u unchanged; all covariances and operators transformed consistently"
+}
