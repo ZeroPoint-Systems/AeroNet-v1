@@ -1,0 +1,40 @@
+{
+  "model": "dx=(A0+h*epsilon*e_k*e_last^T)x dt + sigma I dW",
+  "informative_policy": "dx_last=-lambda*(x_last-centre)dt+sigma dW; identical under both hypotheses",
+  "decision": "equal-prior likelihood ratio threshold zero",
+  "cases": [
+    [
+      3,
+      0,
+      1.0
+    ],
+    [
+      4,
+      0,
+      2.0
+    ],
+    [
+      4,
+      1,
+      2.0
+    ],
+    [
+      5,
+      2,
+      4.0
+    ]
+  ],
+  "deltas": [
+    0.05,
+    0.1
+  ],
+  "budget_factors": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "replicates_per_hypothesis_case": 5000,
+  "steps": 256,
+  "seed_rule": "20261211 + case_index*1000 + delta_index*100 + factor_index",
+  "classification": "simulated; reduced SDE; one policy; not theorem proof"
+}
