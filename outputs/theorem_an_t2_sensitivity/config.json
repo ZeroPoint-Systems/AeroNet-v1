@@ -1,0 +1,41 @@
+{
+  "claim_scope": "reduced-model simulation only; not a proof or aerospace validation",
+  "model": "same canonical two-point pair and OU informative coordinate as base campaign",
+  "r": 4,
+  "k": 1,
+  "bandwidth": 2.0,
+  "delta": 0.05,
+  "policies_centre_lambda": [
+    [
+      5.0,
+      0.5
+    ],
+    [
+      5.0,
+      2.0
+    ],
+    [
+      10.0,
+      0.5
+    ],
+    [
+      10.0,
+      2.0
+    ]
+  ],
+  "sigma_values": [
+    0.5,
+    1.0
+  ],
+  "resolutions_steps": [
+    128,
+    512
+  ],
+  "horizon_factors": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "replicates_per_hypothesis_case": 3000,
+  "seed_rule": "20261230 + case_index"
+}
