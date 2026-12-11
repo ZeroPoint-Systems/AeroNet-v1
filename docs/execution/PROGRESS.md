@@ -654,3 +654,28 @@ model. Dedicated mission execution and scientific telemetry/figures remain
 outstanding.
 
 ASJ
+
+## 2026-12-11 — Asset and evidence catalogue
+
+Added `scripts/build_asset_evidence_register.py` and generated
+`docs/execution/ASSET_EVIDENCE_REGISTER.csv`. The register indexes 1,266 files
+under `outputs/` and `experiments/`, including content hashes, working-tree
+state, available source revision/branch, run ID, nearest manifest, recorded
+configuration references and sidecar status. Python bytecode caches are
+excluded. Validation found 464 matching sidecar checksums and no mismatches; 802 indexed files have no matching
+sidecar entry. This is an integrity index, not validation of the experiments.
+
+The scan found no satellite/orthophoto or elevation raster. The active Bundoora
+manifest describes OSM-derived extrusions with 24 assumed heights and a flat
+terrain plane. Current Victorian Vicmap Basemap imagery requires a subscription;
+Sentinel-2 is open but its 10 m bands only suit broad campus context. No imagery
+was copied or represented as integrated. New build, ROS, Gazebo or screen
+capture checks could not run in the active environment because the executables
+and supporting Python libraries are absent from `PATH`/Python 3.14. Stored
+simulation videos and frames were indexed without regeneration.
+
+Before editing these already modified execution registers, exact dated copies
+were made in `docs/execution/backups/2026-12-11-asset-evidence-register/` and
+their SHA-256 values compared with the source files.
+
+ASJ
