@@ -1,0 +1,80 @@
+{
+  "run_id": "20261211T122234776285Z",
+  "matching_tolerance_s": 0.03,
+  "metric": "root mean square of six position and velocity component residuals",
+  "records": [
+    {
+      "estimate_kind": "fused_state",
+      "target_vehicle": 0,
+      "matched_records": 1426,
+      "six_state_component_rmse": 0.29357742531151576,
+      "median_component_error": 0.009066061683064177,
+      "p95_component_error": 0.10690688955383316,
+      "mean_declared_data_age_s": 0.18322720897615702
+    },
+    {
+      "estimate_kind": "fused_state",
+      "target_vehicle": 1,
+      "matched_records": 1774,
+      "six_state_component_rmse": 0.3347501637534964,
+      "median_component_error": 0.020060832235963128,
+      "p95_component_error": 0.16069904201705193,
+      "mean_declared_data_age_s": 0.18275084554678694
+    },
+    {
+      "estimate_kind": "fused_state",
+      "target_vehicle": 2,
+      "matched_records": 1016,
+      "six_state_component_rmse": 0.30780696509705857,
+      "median_component_error": 0.010335395102214425,
+      "p95_component_error": 0.09063290779920721,
+      "mean_declared_data_age_s": 0.18707283464566932
+    },
+    {
+      "estimate_kind": "fused_state",
+      "target_vehicle": 3,
+      "matched_records": 814,
+      "six_state_component_rmse": 0.254012104519441,
+      "median_component_error": 0.019138572024365294,
+      "p95_component_error": 0.07522581151814282,
+      "mean_declared_data_age_s": 0.18776658476658475
+    },
+    {
+      "estimate_kind": "remote_state",
+      "target_vehicle": 0,
+      "matched_records": 531,
+      "six_state_component_rmse": 0.30662282592244533,
+      "median_component_error": 0.009277701070811288,
+      "p95_component_error": 0.11758331503733349,
+      "mean_declared_data_age_s": 0.11109227871939743
+    },
+    {
+      "estimate_kind": "remote_state",
+      "target_vehicle": 1,
+      "matched_records": 531,
+      "six_state_component_rmse": 0.3193347396237589,
+      "median_component_error": 0.019829345349513406,
+      "p95_component_error": 0.22378711551733269,
+      "mean_declared_data_age_s": 0.11122787193973654
+    },
+    {
+      "estimate_kind": "remote_state",
+      "target_vehicle": 2,
+      "matched_records": 530,
+      "six_state_component_rmse": 0.379822553997526,
+      "median_component_error": 0.010352613115704236,
+      "p95_component_error": 0.09582182905054581,
+      "mean_declared_data_age_s": 0.11297358490566048
+    },
+    {
+      "estimate_kind": "remote_state",
+      "target_vehicle": 3,
+      "matched_records": 535,
+      "six_state_component_rmse": 0.3190597561139527,
+      "median_component_error": 0.020126860000687762,
+      "p95_component_error": 0.2002848307544282,
+      "mean_declared_data_age_s": 0.11297570093457955
+    }
+  ],
+  "interpretation": "single-run simulation diagnostic; not an inferential comparison"
+}
