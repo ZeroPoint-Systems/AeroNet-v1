@@ -9,6 +9,7 @@
 - [x] Implement same-target remote state tracking and asynchronous CI fusion.
 - [x] Wire and execute own-state, relative-observation, remote-state and same-target fusion pathways in a ROS/Gazebo mission; preserve the mission failure.
 - [ ] Execute degraded-network multi-aircraft missions with repeat seeds and preserve raw records.
+- [ ] Resolve the flight-control/actuator instability before the safety-enabled mission acceptance test.
 - [ ] Assess aircraft dynamics, theorem applicability and mission-level statistical evidence.
 
 The current source architecture broadcasts each vehicle's own state. Such

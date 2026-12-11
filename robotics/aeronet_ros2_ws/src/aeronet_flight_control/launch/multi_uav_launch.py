@@ -26,6 +26,7 @@ def generate_launch_description():
         DeclareLaunchArgument("network_topology", default_value="ring"),
         DeclareLaunchArgument("mission", default_value="ring_waypoints"),
         DeclareLaunchArgument("enable_cbf", default_value="true"),
+        DeclareLaunchArgument("enable_remote_fusion", default_value="true"),
         DeclareLaunchArgument("packet_loss_probability", default_value="0.0"),
         DeclareLaunchArgument("latency_ms", default_value="0.0"),
         DeclareLaunchArgument("bandwidth_bytes_per_s", default_value="0.0"),
@@ -39,6 +40,7 @@ def generate_launch_description():
         if mission_name not in MISSIONS:
             raise RuntimeError(f"unsupported multi-UAV mission: {mission_name}")
         use_cbf = LaunchConfiguration("enable_cbf").perform(context).lower() in ("1", "true", "yes")
+        use_remote_fusion = LaunchConfiguration("enable_remote_fusion").perform(context).lower() in ("1", "true", "yes")
         nodes = []
         for agent, goal in zip(AGENTS, MISSIONS[mission_name]):
             agent = {**agent, "goal": goal}
@@ -75,23 +77,6 @@ def generate_launch_description():
                                   "vehicle_id": f"uav_{index}",
                                   "sigma_gyro_radps": 0.005, "sigma_accel_mps2": 0.05,
                                   "barometer_bias_random_walk_pa_per_sqrt_s": 0.05}]),
-                Node(package="aeronet_flight_control", executable="relative_state_sensor_node",
-                     namespace=f"uav_{index}", name=f"relative_state_sensor_{index}", output="screen",
-                     parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
-                                  "vehicle_count": len(AGENTS), "seed": 3100 + index,
-                                  "position_sigma_m": 0.03, "velocity_sigma_mps": 0.10,
-                                  "max_range_m": 30.0, "rate_hz": 20.0,
-                                  "output_topic": f"{prefix}/relative_state_rx"}]),
-                Node(package="aeronet_flight_control", executable="remote_state_ci_node",
-                     namespace=f"uav_{index}", name=f"remote_state_ci_{index}", output="screen",
-                     parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
-                                  "own_state_topic": f"{prefix}/state_estimate",
-                                  "remote_state_topic": f"{prefix}/remote_state_rx",
-                                  "relative_observation_topic": f"{prefix}/relative_state_rx",
-                                  "fused_state_topic": f"{prefix}/fused_remote_estimate",
-                                  "control_remote_topic": f"{prefix}/local_rx",
-                                  "max_pair_skew_s": 0.05, "max_source_age_s": 0.5,
-                                  "acceleration_spectral_density": 0.25}]),
                 Node(package="aeronet_flight_control", executable="se3_flight_controller_node",
                      namespace=f"uav_{index}", name=f"flight_controller_{index}", output="screen",
                      parameters=[{
@@ -112,6 +97,27 @@ def generate_launch_description():
                          "state_timeout_s": 0.2,
                      }]),
             ])
+
+            if use_remote_fusion:
+                nodes.extend([
+                    Node(package="aeronet_flight_control", executable="relative_state_sensor_node",
+                         namespace=f"uav_{index}", name=f"relative_state_sensor_{index}", output="screen",
+                         parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
+                                      "vehicle_count": len(AGENTS), "seed": 3100 + index,
+                                      "position_sigma_m": 0.03, "velocity_sigma_mps": 0.10,
+                                      "max_range_m": 30.0, "rate_hz": 20.0,
+                                      "output_topic": f"{prefix}/relative_state_rx"}]),
+                    Node(package="aeronet_flight_control", executable="remote_state_ci_node",
+                         namespace=f"uav_{index}", name=f"remote_state_ci_{index}", output="screen",
+                         parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
+                                      "own_state_topic": f"{prefix}/state_estimate",
+                                      "remote_state_topic": f"{prefix}/remote_state_rx",
+                                      "relative_observation_topic": f"{prefix}/relative_state_rx",
+                                      "fused_state_topic": f"{prefix}/fused_remote_estimate",
+                                      "control_remote_topic": f"{prefix}/local_rx",
+                                      "max_pair_skew_s": 0.05, "max_source_age_s": 0.5,
+                                      "acceleration_spectral_density": 0.25}]),
+                ])
 
         nodes.append(Node(
             package="aeronet_flight_control", executable="aeronet_network_emulator_node",

@@ -227,6 +227,7 @@ def main() -> int:
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--mission", choices=("ring_waypoints", "ring_hover", "radial_outbound"), default="ring_waypoints")
     parser.add_argument("--no-cbf", action="store_true", help="Disable decentralised collision-avoidance feedback for an ablation run")
+    parser.add_argument("--no-remote-fusion", action="store_true", help="Disable relative sensing and CI nodes for an integration ablation")
     parser.add_argument("--world", type=Path, default=root / "robotics/gazebo/worlds/aeronet_multi_uav_arena.sdf")
     parser.add_argument("--output-root", type=Path,
                         default=Path(os.environ.get("AERONET_OUTPUT_ROOT", root / "outputs/multi_uav/runs")))
@@ -270,6 +271,7 @@ def main() -> int:
         network_csv = out / "data/network_events.csv"
         launch("fleet", ["ros2", "launch", "aeronet_flight_control", "multi_uav_launch.py",
                           f"mission:={args.mission}", f"enable_cbf:={str(not args.no_cbf).lower()}",
+                          f"enable_remote_fusion:={str(not args.no_remote_fusion).lower()}",
                           f"network_topology:={args.topology}", f"packet_loss_probability:={args.loss}",
                           f"latency_ms:={args.latency_ms}", f"bandwidth_bytes_per_s:={args.bandwidth}",
                           f"partition_start_s:={args.partition_start}",
@@ -376,6 +378,7 @@ def main() -> int:
         "ros_domain_id": int(domain), "requested_simulation_duration_s": args.duration,
         "observed_simulation_time_s": recorder.sim_time if recorder else 0.0, "wall_duration_s": time.monotonic() - started,
         "mission_profile": args.mission, "cbf_enabled": not args.no_cbf,
+        "remote_fusion_enabled": not args.no_remote_fusion,
         "network": {"topology": args.topology, "packet_loss_probability": args.loss, "latency_ms": args.latency_ms,
                     "bandwidth_bytes_per_s_per_link": args.bandwidth, "partition_start_s": args.partition_start,
                     "partition_duration_s": args.partition_duration, "seed": args.seed},

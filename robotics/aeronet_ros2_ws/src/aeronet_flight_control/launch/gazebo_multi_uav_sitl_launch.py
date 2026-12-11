@@ -19,6 +19,7 @@ def generate_launch_description():
         "network_topology": "ring",
         "mission": "ring_waypoints",
         "enable_cbf": "true",
+        "enable_remote_fusion": "true",
         "packet_loss_probability": "0.0",
         "latency_ms": "0.0",
         "bandwidth_bytes_per_s": "0.0",
