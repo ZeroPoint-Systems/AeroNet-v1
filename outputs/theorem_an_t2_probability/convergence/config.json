@@ -1,0 +1,9 @@
+{
+  "T_s": 2.0,
+  "centre": 10.0,
+  "sigma": 1.0,
+  "lambda": 1.0,
+  "replicates_per_resolution": 10000,
+  "design": "same exact-transition OU model as AN-T2 campaign; trapezoid integral",
+  "status": "simulated numerical convergence check; not theorem proof"
+}
