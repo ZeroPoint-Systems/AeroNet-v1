@@ -12,6 +12,7 @@ find_package(nav_msgs REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(actuator_msgs REQUIRED)
 find_package(ros_gz_interfaces REQUIRED)
+find_package(aeronet_state_msgs REQUIRED)
 find_package(Eigen3 3.4 REQUIRED NO_MODULE)
 
 get_filename_component(AERONET_SOURCE_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../../../.." ABSOLUTE)
@@ -35,8 +36,13 @@ ament_target_dependencies(se3_flight_controller_node
 target_compile_options(se3_flight_controller_node PRIVATE -Wall -Wextra)
 
 add_executable(aeronet_network_emulator_node src/network_emulator_node.cpp)
-ament_target_dependencies(aeronet_network_emulator_node rclcpp nav_msgs)
+ament_target_dependencies(aeronet_network_emulator_node rclcpp aeronet_state_msgs)
 target_compile_options(aeronet_network_emulator_node PRIVATE -Wall -Wextra)
+
+add_executable(remote_state_ci_node src/remote_state_ci_node.cpp)
+target_link_libraries(remote_state_ci_node aeronet_core Eigen3::Eigen)
+ament_target_dependencies(remote_state_ci_node rclcpp nav_msgs aeronet_state_msgs)
+target_compile_options(remote_state_ci_node PRIVATE -Wall -Wextra)
 
 ament_get_python_install_dir(PYTHON_INSTALL_DIR)
 set(AMENT_CMAKE_ENVIRONMENT_HOOKS_DESC_pythonpath
@@ -64,8 +70,12 @@ install(PROGRAMS scripts/mekf_state_estimator_node.py
   DESTINATION lib/${PROJECT_NAME}
   RENAME mekf_state_estimator_node
 )
+install(PROGRAMS scripts/relative_state_sensor_node.py
+  DESTINATION lib/${PROJECT_NAME}
+  RENAME relative_state_sensor_node
+)
 
-install(TARGETS se3_flight_controller_node aeronet_network_emulator_node
+install(TARGETS se3_flight_controller_node aeronet_network_emulator_node remote_state_ci_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
@@ -73,6 +83,14 @@ install(DIRECTORY launch urdf config
   DESTINATION share/${PROJECT_NAME}
   PATTERN "__pycache__" EXCLUDE
   PATTERN "*.pyc" EXCLUDE
+)
+install(DIRECTORY "${AERONET_SOURCE_ROOT}/robotics/gazebo/worlds/"
+  DESTINATION share/${PROJECT_NAME}/worlds
+  FILES_MATCHING PATTERN "*.sdf"
+)
+install(DIRECTORY "${AERONET_SOURCE_ROOT}/robotics/gazebo/config/"
+  DESTINATION share/${PROJECT_NAME}/gazebo_config
+  FILES_MATCHING PATTERN "*.yaml"
 )
 
 ament_package()

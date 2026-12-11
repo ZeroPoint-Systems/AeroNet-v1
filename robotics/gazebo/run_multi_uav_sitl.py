@@ -9,6 +9,7 @@ import json
 import os
 import signal
 import subprocess
+import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -16,6 +17,7 @@ from pathlib import Path
 import numpy as np
 import rclpy
 from actuator_msgs.msg import Actuators
+from aeronet_state_msgs.msg import RelativeStateObservation, StateEstimate
 from geometry_msgs.msg import PoseWithCovarianceStamped
 from nav_msgs.msg import Odometry
 from rclpy.node import Node
@@ -37,7 +39,11 @@ class FleetRecorder(Node):
         self.mocap: dict[int, PoseWithCovarianceStamped] = {}
         self.barometer: dict[int, FluidPressure] = {}
         self.motor: dict[int, Actuators] = {}
-        self.counts = {name: [0] * 4 for name in ("truth", "estimate", "mocap", "barometer", "imu", "motor")}
+        self.counts = {name: [0] * 4 for name in (
+            "truth", "estimate", "mocap", "barometer", "imu", "motor",
+            "own_state", "remote_state", "fused_state", "relative_observation")}
+        self.state_records: list[dict] = []
+        self.relative_records: list[dict] = []
         self.frames = 0
         self.snapshot_saved = False
         self.camera_times: list[tuple[int, float]] = []
@@ -51,6 +57,14 @@ class FleetRecorder(Node):
             self.create_subscription(FluidPressure, f"/uav_{i}/barometer", lambda m, i=i: self._sensor("barometer", i, m), qos_profile_sensor_data)
             self.create_subscription(Imu, f"/uav_{i}/imu/measured", lambda m, i=i: self._sensor("imu", i, m), qos_profile_sensor_data)
             self.create_subscription(Actuators, f"/uav_{i}/command/motor_speed", lambda m, i=i: self._sensor("motor", i, m), 20)
+            self.create_subscription(StateEstimate, f"/uav_{i}/state_estimate",
+                                     lambda m, i=i: self._typed_state("own_state", i, m), 40)
+            self.create_subscription(StateEstimate, f"/uav_{i}/remote_state_rx",
+                                     lambda m, i=i: self._typed_state("remote_state", i, m), 100)
+            self.create_subscription(StateEstimate, f"/uav_{i}/fused_remote_estimate",
+                                     lambda m, i=i: self._typed_state("fused_state", i, m), 40)
+            self.create_subscription(RelativeStateObservation, f"/uav_{i}/relative_state_rx",
+                                     lambda m, i=i: self._relative(i, m), 100)
         self.create_subscription(Image, "/aeronet/arena_cam/image", self._image, 5)
         self.create_timer(0.05, self._sample)
 
@@ -68,6 +82,55 @@ class FleetRecorder(Node):
     def _sensor(self, kind: str, agent: int, msg) -> None:
         getattr(self, kind)[agent] = msg
         self.counts[kind][agent] += 1
+
+    def _typed_state(self, kind: str, agent: int, msg: StateEstimate) -> None:
+        stamp = self._time(msg.header.stamp)
+        self.counts[kind][agent] += 1
+        self.state_records.append({
+            "record_type": kind,
+            "simulation_time_s": self.sim_time,
+            "recorded_age_s": self.sim_time - stamp,
+            "stamp_s": stamp,
+            "frame_id": msg.header.frame_id,
+            "sequence_number": msg.sequence_number,
+            "source_vehicle_id": msg.source_vehicle_id,
+            "target_vehicle_id": msg.target_vehicle_id,
+            "estimator_id": msg.estimator_id,
+            "estimate_kind": msg.estimate_kind,
+            "valid": msg.valid,
+            "valid_for_s": msg.valid_for_s,
+            "data_age_s": msg.data_age_s,
+            "position_enu_m": [msg.position_enu_m.x, msg.position_enu_m.y, msg.position_enu_m.z],
+            "velocity_enu_mps": [msg.velocity_enu_mps.x, msg.velocity_enu_mps.y, msg.velocity_enu_mps.z],
+            "covariance_position_velocity_row_major": list(msg.covariance_position_velocity),
+            "provenance": list(msg.provenance),
+            "source_estimator_ids": list(msg.source_estimator_ids),
+        })
+
+    def _relative(self, observer: int, msg: RelativeStateObservation) -> None:
+        self.counts["relative_observation"][observer] += 1
+        stamp = self._time(msg.header.stamp)
+        self.relative_records.append({
+            "simulation_time_s": self.sim_time,
+            "recorded_age_s": self.sim_time - stamp,
+            "stamp_s": stamp,
+            "frame_id": msg.header.frame_id,
+            "sequence_number": msg.sequence_number,
+            "observer_vehicle_id": msg.observer_vehicle_id,
+            "target_vehicle_id": msg.target_vehicle_id,
+            "sensor_id": msg.sensor_id,
+            "valid": msg.valid,
+            "valid_for_s": msg.valid_for_s,
+            "data_age_s": msg.data_age_s,
+            "relative_position_enu_m": [msg.relative_position_enu_m.x,
+                                         msg.relative_position_enu_m.y,
+                                         msg.relative_position_enu_m.z],
+            "relative_velocity_enu_mps": [msg.relative_velocity_enu_mps.x,
+                                           msg.relative_velocity_enu_mps.y,
+                                           msg.relative_velocity_enu_mps.z],
+            "covariance_position_velocity_row_major": list(msg.covariance_position_velocity),
+            "measurement_model": msg.measurement_model,
+        })
 
     def _sample(self) -> None:
         for i in self.agents:
@@ -116,26 +179,38 @@ class FleetRecorder(Node):
         if self.video is None:
             path = self.out / "video" / "arena_overview.mp4"
             path.parent.mkdir(parents=True, exist_ok=True)
-            self.video = subprocess.Popen([
-                "ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                "-s", f"{msg.width}x{msg.height}", "-r", str(self.camera_fps), "-i", "-",
-                "-an", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "fast", "-crf", "18", str(path)
-            ], stdin=subprocess.PIPE)
-        if self.video.stdin:
-            self.video.stdin.write(image.tobytes())
-            self.camera_times.append((self.frames, self._time(msg.header.stamp)))
-            self.frames += 1
+            import cv2
+            codec = cv2.VideoWriter_fourcc(*"mp4v")
+            self.video = cv2.VideoWriter(str(path), codec, self.camera_fps,
+                                         (int(msg.width), int(msg.height)))
+            if not self.video.isOpened():
+                self.video.release()
+                self.video = None
+                raise RuntimeError("OpenCV could not initialise the MP4 video writer")
+        self.video.write(np.ascontiguousarray(image[:, :, ::-1]))
+        self.camera_times.append((self.frames, self._time(msg.header.stamp)))
+        self.frames += 1
 
     def close_video(self) -> int | None:
         if self.video is None:
             return None
-        if self.video.stdin:
-            self.video.stdin.close()
-        return self.video.wait(timeout=30)
+        self.video.release()
+        return 0
 
 
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def git_output(root: Path, *args: str) -> str:
+    command = ["git", "-c", f"safe.directory={root}", *args]
+    result = subprocess.run(command, cwd=root, text=True, capture_output=True, check=False)
+    return result.stdout.strip() if result.returncode == 0 else ""
+
+
+def version_output(*command: str) -> str:
+    result = subprocess.run(command, text=True, capture_output=True, check=False)
+    return (result.stdout or result.stderr).strip().splitlines()[0] if result.returncode == 0 else "unavailable"
 
 
 def main() -> int:
@@ -246,6 +321,15 @@ def main() -> int:
         writer = csv.writer(stream); writer.writerow(columns); writer.writerows(recorder.rows if recorder else [])
     with (out / "data/camera_frame_times.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream); writer.writerow(["frame_index", "time_sim_s"]); writer.writerows(recorder.camera_times if recorder else [])
+    typed_paths = {
+        "state_estimates_jsonl": "data/state_estimates.jsonl",
+        "relative_observations_jsonl": "data/relative_observations.jsonl",
+    }
+    for key, records in (("state_estimates_jsonl", recorder.state_records if recorder else []),
+                         ("relative_observations_jsonl", recorder.relative_records if recorder else [])):
+        with (out / typed_paths[key]).open("w", encoding="utf-8") as stream:
+            for record in records:
+                stream.write(json.dumps(record, allow_nan=False, separators=(",", ":")) + "\n")
     manifest = {
         "experiment_id": f"four_uav_{args.mission}",
         "run_id": run_id,
@@ -253,7 +337,7 @@ def main() -> int:
         "evidence_level": "simulated",
         "world": str(world), "world_sha256": sha256(world),
         "bridge_config": str(bridge_config), "bridge_config_sha256": sha256(bridge_config),
-        "source_revision": subprocess.run(["git", "rev-parse", "HEAD"], cwd=root, text=True, capture_output=True).stdout.strip(),
+        "source_revision": git_output(root, "rev-parse", "HEAD"),
         "source_file_sha256": {
             path.relative_to(root).as_posix(): sha256(path)
             for path in (
@@ -261,6 +345,14 @@ def main() -> int:
                 root / "simulation/cpp/core/src/multirotor_allocator.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/se3_flight_controller_node.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/network_emulator_node.cpp",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/remote_state_ci_node.cpp",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/relative_state_sensor_node.py",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/msg/StateEstimate.msg",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/msg/RelativeStateObservation.msg",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/CMakeLists.txt",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/CMakeLists.txt",
+                root / "simulation/cpp/core/include/aeronet/estimation/covariance_intersection.hpp",
+                root / "simulation/cpp/core/src/covariance_intersection.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/launch/multi_uav_launch.py",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/mekf_state_estimator_node.py",
                 root / "aerospace/estimation/mekf_se3.py",
@@ -269,9 +361,18 @@ def main() -> int:
                 bridge_config,
             )
         },
-        "source_tree_changes_present": bool(subprocess.run(
-            ["git", "status", "--short", "--", "simulation/cpp/core", "robotics/aeronet_ros2_ws/src/aeronet_flight_control", "aerospace/estimation/mekf_se3.py", "robotics/gazebo/run_multi_uav_sitl.py"],
-            cwd=root, text=True, capture_output=True, check=False).stdout.strip()),
+        "source_tree_changes_present": bool(git_output(
+            root, "status", "--short", "--", "simulation/cpp/core",
+            "robotics/aeronet_ros2_ws/src/aeronet_flight_control",
+            "robotics/aeronet_ros2_ws/src/aeronet_state_msgs",
+            "aerospace/estimation/mekf_se3.py", "robotics/gazebo/run_multi_uav_sitl.py")),
+        "software_versions": {
+            "python": sys.version.split()[0],
+            "numpy": np.__version__,
+            "ros_distro": os.environ.get("ROS_DISTRO", "unknown"),
+            "gazebo_sim": version_output("gz", "sim", "--version"),
+            "gcc": version_output("g++", "--version"),
+        },
         "ros_domain_id": int(domain), "requested_simulation_duration_s": args.duration,
         "observed_simulation_time_s": recorder.sim_time if recorder else 0.0, "wall_duration_s": time.monotonic() - started,
         "mission_profile": args.mission, "cbf_enabled": not args.no_cbf,
@@ -279,9 +380,13 @@ def main() -> int:
                     "bandwidth_bytes_per_s_per_link": args.bandwidth, "partition_start_s": args.partition_start,
                     "partition_duration_s": args.partition_duration, "seed": args.seed},
         "sample_counts_by_stream_and_agent": recorder.counts if recorder else {},
-        "telemetry_rows": len(recorder.rows) if recorder else 0, "camera_frames": recorder.frames if recorder else 0, "video_exit_code": video_exit,
+        "telemetry_rows": len(recorder.rows) if recorder else 0,
+        "state_estimate_records": len(recorder.state_records) if recorder else 0,
+        "relative_observation_records": len(recorder.relative_records) if recorder else 0,
+        "camera_frames": recorder.frames if recorder else 0, "video_exit_code": video_exit,
         "process_exit_codes": exits,
         "telemetry_csv": "data/fleet_telemetry.csv", "network_events_csv": "data/network_events.csv",
+        **typed_paths,
         "camera_times_csv": "data/camera_frame_times.csv", "video": "video/arena_overview.mp4",
     }
     goals = {

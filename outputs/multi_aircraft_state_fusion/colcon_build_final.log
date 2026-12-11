@@ -1,0 +1,428 @@
+Starting >>> aeronet_state_msgs
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (13.2s)
+-- Generating done (2.1s)
+-- Build files have been written to: /aeronet-build/build/aeronet_state_msgs
+[  2%] Generating type hashes for ROS interfaces
+[  4%] Generating Rust code for ROS interfaces
+[  4%] Built target ament_cmake_python_copy_aeronet_state_msgs
+running egg_info
+creating aeronet_state_msgs.egg-info
+[  4%] Built target aeronet_state_msgs__rosidl_generator_type_description
+writing aeronet_state_msgs.egg-info/PKG-INFO
+writing dependency_links to aeronet_state_msgs.egg-info/dependency_links.txt
+writing top-level names to aeronet_state_msgs.egg-info/top_level.txt
+writing manifest file 'aeronet_state_msgs.egg-info/SOURCES.txt'
+[  6%] Generating C code for ROS interfaces
+[  6%] Built target aeronet_state_msgs__rs
+[  8%] Generating C++ code for ROS interfaces
+reading manifest file 'aeronet_state_msgs.egg-info/SOURCES.txt'
+writing manifest file 'aeronet_state_msgs.egg-info/SOURCES.txt'
+[  8%] Built target ament_cmake_python_build_aeronet_state_msgs_egg
+[  8%] Built target aeronet_state_msgs__cpp
+[ 13%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_c.dir/rosidl_generator_c/aeronet_state_msgs/msg/detail/state_estimate__description.c.o
+[ 13%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_c.dir/rosidl_generator_c/aeronet_state_msgs/msg/detail/state_estimate__functions.c.o
+[ 15%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_c.dir/rosidl_generator_c/aeronet_state_msgs/msg/detail/state_estimate__type_support.c.o
+[ 20%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_c.dir/rosidl_generator_c/aeronet_state_msgs/msg/detail/relative_state_observation__functions.c.o
+[ 22%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_c.dir/rosidl_generator_c/aeronet_state_msgs/msg/detail/relative_state_observation__description.c.o
+[ 22%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_c.dir/rosidl_generator_c/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.c.o
+[ 24%] Linking C shared library libaeronet_state_msgs__rosidl_generator_c.so
+[ 24%] Built target aeronet_state_msgs__rosidl_generator_c
+[ 35%] Generating C type support dispatch for ROS interfaces
+[ 35%] Generating C++ type support dispatch for ROS interfaces
+[ 35%] Generating C type support for eProsima Fast-RTPS
+[ 35%] Generating C++ introspection for ROS interfaces
+[ 35%] Generating C++ type support for eProsima Fast-RTPS
+[ 37%] Generating C introspection for ROS interfaces
+[ 44%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aeronet_state_msgs/msg/state_estimate__type_support.cpp.o
+[ 44%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aeronet_state_msgs/msg/relative_state_observation__type_support.cpp.o
+[ 44%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aeronet_state_msgs/msg/state_estimate__type_support.cpp.o
+[ 46%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aeronet_state_msgs/msg/detail/state_estimate__type_support.cpp.o
+[ 48%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aeronet_state_msgs/msg/detail/state_estimate__type_support.c.o
+[ 51%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aeronet_state_msgs/msg/detail/state_estimate__type_support_c.cpp.o
+[ 53%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.c.o
+[ 57%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aeronet_state_msgs/msg/detail/dds_fastrtps/state_estimate__type_support.cpp.o
+[ 57%] Linking CXX shared library libaeronet_state_msgs__rosidl_typesupport_c.so
+[ 57%] Built target aeronet_state_msgs__rosidl_typesupport_c
+[ 60%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aeronet_state_msgs/msg/detail/dds_fastrtps/relative_state_observation__type_support.cpp.o
+[ 62%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.cpp.o
+[ 64%] Linking C shared library libaeronet_state_msgs__rosidl_typesupport_introspection_c.so
+[ 64%] Built target aeronet_state_msgs__rosidl_typesupport_introspection_c
+[ 66%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aeronet_state_msgs/msg/detail/relative_state_observation__type_support_c.cpp.o
+[ 68%] Building CXX object CMakeFiles/aeronet_state_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aeronet_state_msgs/msg/relative_state_observation__type_support.cpp.o
+[ 71%] Linking CXX shared library libaeronet_state_msgs__rosidl_typesupport_introspection_cpp.so
+[ 73%] Linking CXX shared library libaeronet_state_msgs__rosidl_typesupport_cpp.so
+[ 75%] Linking CXX shared library libaeronet_state_msgs__rosidl_typesupport_fastrtps_cpp.so
+[ 75%] Built target aeronet_state_msgs__rosidl_typesupport_cpp
+[ 75%] Built target aeronet_state_msgs__rosidl_typesupport_introspection_cpp
+[ 77%] Linking CXX shared library libaeronet_state_msgs__rosidl_typesupport_fastrtps_c.so
+[ 77%] Built target aeronet_state_msgs__rosidl_typesupport_fastrtps_cpp
+[ 77%] Built target aeronet_state_msgs__rosidl_typesupport_fastrtps_c
+[ 77%] Built target aeronet_state_msgs
+[ 80%] Generating Python code for ROS interfaces
+[ 80%] Built target aeronet_state_msgs__py
+[ 82%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_py.dir/rosidl_generator_py/aeronet_state_msgs/msg/_state_estimate_s.c.o
+[ 84%] Building C object CMakeFiles/aeronet_state_msgs__rosidl_generator_py.dir/rosidl_generator_py/aeronet_state_msgs/msg/_relative_state_observation_s.c.o
+[ 86%] Linking C shared library libaeronet_state_msgs__rosidl_generator_py.so
+[ 86%] Built target aeronet_state_msgs__rosidl_generator_py
+[ 88%] Building C object CMakeFiles/aeronet_state_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_c.c.o
+[ 93%] Building C object CMakeFiles/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 93%] Building C object CMakeFiles/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 95%] Linking C shared module rosidl_generator_py/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_c.so
+[ 97%] Linking C shared module rosidl_generator_py/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.so
+[100%] Linking C shared module rosidl_generator_py/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.so
+[100%] Built target aeronet_state_msgs_s__rosidl_typesupport_c
+[100%] Built target aeronet_state_msgs_s__rosidl_typesupport_introspection_c
+[100%] Built target aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c
+-- Install configuration: ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/rosidl_interfaces/aeronet_state_msgs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/StateEstimate.json
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/RelativeStateObservation.json
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__description.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__functions.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__functions.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__struct.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__description.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__functions.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__functions.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__struct.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/relative_state_observation.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/state_estimate.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/library_path.sh
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/library_path.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_generator_c.so" to ""
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_fastrtps_c.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_fastrtps_c.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_introspection_c.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_introspection_c.h
+[Processing: aeronet_state_msgs]
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__builder.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__struct.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__traits.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__builder.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__struct.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__traits.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/relative_state_observation.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/state_estimate.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/dds_fastrtps
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.cpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.cpp
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_cpp.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/pythonpath.sh
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/pythonpath.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/PKG-INFO
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/top_level.txt
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_c.so
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.so
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_relative_state_observation.py
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_relative_state_observation_s.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_state_estimate.py
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_state_estimate_s.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/__init__.py
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_c.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/__init__.py
+Listing '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs'...
+Compiling '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/__init__.py'...
+Listing '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg'...
+Compiling '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/__init__.py'...
+Compiling '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_relative_state_observation.py'...
+Compiling '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_state_estimate.py'...
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_c.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_generator_py.so" to ""
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/build.rs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/Cargo.toml
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/lib.rs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/msg
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/msg/rmw.rs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/msg.rs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/StateEstimate.idl
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/RelativeStateObservation.idl
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/StateEstimate.msg
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/RelativeStateObservation.msg
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/package_run_dependencies/aeronet_state_msgs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/parent_prefix_path/aeronet_state_msgs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/ament_prefix_path.sh
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/ament_prefix_path.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/path.sh
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/path.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.bash
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.sh
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.zsh
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/package.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/packages/aeronet_state_msgs
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_cExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_cppExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cppExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_pyExport.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgsConfig.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgsConfig-version.cmake
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/package.xml
+Finished <<< aeronet_state_msgs [40.4s]
+Starting >>> aeronet_flight_control
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found actuator_msgs: 0.0.1 (/opt/ros/jazzy/share/actuator_msgs/cmake)
+-- Found ros_gz_interfaces: 1.0.25 (/opt/ros/jazzy/share/ros_gz_interfaces/cmake)
+-- Found aeronet_state_msgs: 0.1.0 (/aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake)
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (15.7s)
+-- Generating done (1.4s)
+-- Build files have been written to: /aeronet-build/build/aeronet_flight_control
+[  6%] Building C object aeronet_native_core/CMakeFiles/aeronet_kernels.dir/workspace/simulation/cpp/c_kernels/src/aeronet_kernels.c.o
+[  6%] Building CXX object CMakeFiles/aeronet_network_emulator_node.dir/src/network_emulator_node.cpp.o
+[ 10%] Linking C static library libaeronet_kernels.a
+[ 10%] Built target aeronet_kernels
+[ 17%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/math_matrix.cpp.o
+[ 27%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/math_matrix.cpp.o
+[ 27%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/aeronet_engine.cpp.o
+[ 27%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/aeronet_engine.cpp.o
+[ 27%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/systems_control_robustness.cpp.o
+[ 31%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/eigen_numerical_core.cpp.o
+[ 34%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/systems_control_robustness.cpp.o
+[ 37%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/eigen_integrators_estimation.cpp.o
+[ 41%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/multirotor.cpp.o
+[ 44%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/multirotor_allocator.cpp.o
+[ 48%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/fixed_wing.cpp.o
+[ 51%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/eigen_numerical_core.cpp.o
+[ 55%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core.dir/src/covariance_intersection.cpp.o
+[Processing: aeronet_flight_control]
+[ 58%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/eigen_integrators_estimation.cpp.o
+[ 62%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/multirotor.cpp.o
+[ 65%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/multirotor_allocator.cpp.o
+[Processing: aeronet_flight_control]
+[ 68%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/fixed_wing.cpp.o
+[ 72%] Linking CXX executable aeronet_network_emulator_node
+[ 75%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/src/covariance_intersection.cpp.o
+[Processing: aeronet_flight_control]
+[ 79%] Building CXX object aeronet_native_core/CMakeFiles/aeronet_core_shared.dir/bindings/c_api.cpp.o
+[ 79%] Built target aeronet_network_emulator_node
+[ 82%] Linking CXX static library libaeronet_core.a
+[Processing: aeronet_flight_control]
+[Processing: aeronet_flight_control]
+[ 86%] Linking CXX shared library libaeronet_core.so
+[ 86%] Built target aeronet_core
+[Processing: aeronet_flight_control]
+[Processing: aeronet_flight_control]
+[Processing: aeronet_flight_control]
+[ 93%] Building CXX object CMakeFiles/remote_state_ci_node.dir/src/remote_state_ci_node.cpp.o
+[ 93%] Building CXX object CMakeFiles/se3_flight_controller_node.dir/src/se3_flight_controller_node.cpp.o
+[ 93%] Built target aeronet_core_shared
+[Processing: aeronet_flight_control]
+[ 96%] Linking CXX executable se3_flight_controller_node
+[Processing: aeronet_flight_control]
+[100%] Linking CXX executable remote_state_ci_node
+[100%] Built target se3_flight_controller_node
+[Processing: aeronet_flight_control]
+[100%] Built target remote_state_ci_node
+-- Install configuration: ""
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.sh
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.dsv
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators/motor_dynamics.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics/drag_models.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/quadrotor_parameters.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/__init__.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control/lee_geometric_se3.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/dryden_turbulence.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/wind_models.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/gnss_fusion.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/motor_response_parity.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/__init__.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor/quadrotor_6dof.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/geodesy.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/lie_groups.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/so3_se3.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/barometer.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/gnss_pseudorange.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_mocap.py
+[Processing: aeronet_flight_control]
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_noise.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/relative_state_sensor_node
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node" to ""
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/aeronet_network_emulator_node
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/aeronet_network_emulator_node" to ""
+-- Installing: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/remote_state_ci_node
+-- Set non-toolchain portion of runtime path of "/aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/remote_state_ci_node" to ""
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch/aeronet_sitl_launch.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch/gazebo_multi_uav_sitl_launch.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch/multi_uav_launch.py
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/urdf
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/urdf/aeronet_quadrotor.urdf
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/config
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/config/quadrotor_x500.json
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds/aeronet_flight_arena.sdf
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds/aeronet_multi_uav_arena.sdf
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/gazebo_config
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/gazebo_config/ros_gz_bridge.yaml
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/gazebo_config/ros_gz_multi_bridge.yaml
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/ament_index/resource_index/package_run_dependencies/aeronet_flight_control
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/ament_index/resource_index/parent_prefix_path/aeronet_flight_control
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.sh
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.dsv
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.sh
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.dsv
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.bash
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.sh
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.zsh
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.dsv
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/ament_index/resource_index/packages/aeronet_flight_control
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig.cmake
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig-version.cmake
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/package.xml
+Finished <<< aeronet_flight_control [6min 8s]
+
+Summary: 2 packages finished [6min 48s]

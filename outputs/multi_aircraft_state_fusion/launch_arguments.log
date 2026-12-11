@@ -1,0 +1,45 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'world':
+        no description given
+        (default: '/aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds/aeronet_multi_uav_arena.sdf')
+
+    'network_topology':
+        no description given
+        (default: 'ring')
+
+    'mission':
+        no description given
+        (default: 'ring_waypoints')
+
+    'enable_cbf':
+        no description given
+        (default: 'true')
+
+    'packet_loss_probability':
+        no description given
+        (default: '0.0')
+
+    'latency_ms':
+        no description given
+        (default: '0.0')
+
+    'bandwidth_bytes_per_s':
+        no description given
+        (default: '0.0')
+
+    'partition_start_s':
+        no description given
+        (default: '-1.0')
+
+    'partition_duration_s':
+        no description given
+        (default: '0.0')
+
+    'network_seed':
+        no description given
+        (default: '7')
+
+    'network_telemetry_path':
+        no description given
+        (default: '/tmp/aeronet_network_events.csv')

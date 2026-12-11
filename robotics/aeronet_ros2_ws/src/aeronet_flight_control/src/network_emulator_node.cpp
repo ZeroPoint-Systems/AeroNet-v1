@@ -11,20 +11,20 @@
 #include <utility>
 #include <vector>
 
-#include "nav_msgs/msg/odometry.hpp"
+#include "aeronet_state_msgs/msg/state_estimate.hpp"
 #include "rclcpp/rclcpp.hpp"
 #include "rclcpp/serialization.hpp"
 #include "rclcpp/serialized_message.hpp"
 
 class NetworkEmulatorNode final : public rclcpp::Node {
-    using Odometry = nav_msgs::msg::Odometry;
+    using StateEstimate = aeronet_state_msgs::msg::StateEstimate;
 
     struct PendingMessage {
         double due_time_s;
         std::size_t source;
         std::size_t target;
         std::size_t payload_bytes;
-        Odometry message;
+        StateEstimate message;
     };
 
     struct DueLater {
@@ -65,11 +65,17 @@ public:
         publishers_.reserve(agent_count_);
         for (int i = 0; i < agent_count_; ++i) {
             const auto source = static_cast<std::size_t>(i);
-            subscriptions_.push_back(create_subscription<Odometry>(
-                "/uav_" + std::to_string(i) + "/estimated_odom", 20,
-                [this, source](Odometry::ConstSharedPtr message) { latest_[source] = *message; }));
-            publishers_.push_back(create_publisher<Odometry>(
-                "/uav_" + std::to_string(i) + "/local_rx", 40));
+            subscriptions_.push_back(create_subscription<StateEstimate>(
+                "/uav_" + std::to_string(i) + "/state_estimate", 20,
+                [this, source](StateEstimate::ConstSharedPtr message) {
+                    if (message->valid && message->estimate_kind == StateEstimate::OWN_STATE &&
+                        message->source_vehicle_id == "uav_" + std::to_string(source) &&
+                        message->target_vehicle_id == message->source_vehicle_id) {
+                        latest_[source] = *message;
+                    }
+                }));
+            publishers_.push_back(create_publisher<StateEstimate>(
+                "/uav_" + std::to_string(i) + "/remote_state_rx", 40));
         }
 
         if (!telemetry_path_.empty()) {
@@ -100,8 +106,8 @@ private:
         return distance == 1 || distance == n - 1;
     }
 
-    std::size_t serialized_size(const Odometry& message) const {
-        rclcpp::Serialization<Odometry> serializer;
+    std::size_t serialized_size(const StateEstimate& message) const {
+        rclcpp::Serialization<StateEstimate> serializer;
         rclcpp::SerializedMessage serialized;
         serializer.serialize_message(&message, &serialized);
         return serialized.get_rcl_serialized_message().buffer_length;
@@ -139,6 +145,10 @@ private:
             const std::size_t bytes = serialized_size(*latest_[source]);
             for (std::size_t target = 0; target < latest_.size(); ++target) {
                 if (!linked(source, target)) continue;
+                if (latest_[source]->target_vehicle_id != "uav_" + std::to_string(source)) {
+                    record(time_s, source, target, "invalid_target_drop", bytes, latency_s_);
+                    continue;
+                }
                 if (partitioned) {
                     record(time_s, source, target, "partition_drop", bytes, latency_s_);
                     continue;
@@ -155,8 +165,8 @@ private:
                     record(time_s, source, target, "queue_drop", bytes, latency_s_);
                     continue;
                 }
-                Odometry outgoing = *latest_[source];
-                outgoing.header.frame_id = "uav_" + std::to_string(source);
+                StateEstimate outgoing = *latest_[source];
+                outgoing.estimate_kind = StateEstimate::REMOTE_STATE;
                 pending_.push(PendingMessage{time_s + latency_s_, source, target,
                                              bytes, std::move(outgoing)});
                 record(time_s, source, target, "queued", bytes, latency_s_);
@@ -168,6 +178,9 @@ private:
         while (!pending_.empty() && pending_.top().due_time_s <= time_s) {
             auto packet = pending_.top();
             pending_.pop();
+            const double source_time = static_cast<double>(packet.message.header.stamp.sec) +
+                1e-9 * static_cast<double>(packet.message.header.stamp.nanosec);
+            packet.message.data_age_s = std::max(0.0, time_s - source_time);
             publishers_[packet.target]->publish(packet.message);
             record(time_s, packet.source, packet.target, "delivered",
                    packet.payload_bytes, packet.due_time_s -
@@ -199,11 +212,11 @@ private:
     std::string telemetry_path_;
     std::mt19937 rng_;
     std::uniform_real_distribution<double> uniform_{0.0, 1.0};
-    std::vector<std::optional<Odometry>> latest_;
+    std::vector<std::optional<StateEstimate>> latest_;
     std::vector<double> token_bytes_;
     std::vector<double> token_update_time_;
-    std::vector<rclcpp::Subscription<Odometry>::SharedPtr> subscriptions_;
-    std::vector<rclcpp::Publisher<Odometry>::SharedPtr> publishers_;
+    std::vector<rclcpp::Subscription<StateEstimate>::SharedPtr> subscriptions_;
+    std::vector<rclcpp::Publisher<StateEstimate>::SharedPtr> publishers_;
     std::priority_queue<PendingMessage, std::vector<PendingMessage>, DueLater> pending_;
     std::ofstream telemetry_;
     rclcpp::TimerBase::SharedPtr timer_;

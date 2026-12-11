@@ -3,6 +3,7 @@
 import numpy as np
 import rclpy
 from collections import deque
+from aeronet_state_msgs.msg import StateEstimate
 from geometry_msgs.msg import PoseWithCovarianceStamped
 from nav_msgs.msg import Odometry
 from rclpy.node import Node
@@ -49,6 +50,16 @@ class MekfStateEstimatorNode(Node):
         output_topic = self.declare_parameter(
             "output_topic", "/aeronet/estimated_odom"
         ).value
+        self.vehicle_id = str(self.declare_parameter(
+            "vehicle_id", self.get_namespace().strip("/")
+        ).value)
+        self.state_estimate_topic = str(self.declare_parameter(
+            "state_estimate_topic", "state_estimate"
+        ).value)
+        self.estimator_id = str(self.declare_parameter(
+            "estimator_id", "mekf15_local"
+        ).value)
+        self.state_sequence = 0
         self.estimator = None
         self.last_imu_time = None
         self.last_pose_time = None
@@ -74,6 +85,9 @@ class MekfStateEstimatorNode(Node):
         self.latest_omega = np.zeros(3)
         self.latest_accel = np.zeros(3)
         self.publisher = self.create_publisher(Odometry, output_topic, 20)
+        self.state_estimate_publisher = self.create_publisher(
+            StateEstimate, self.state_estimate_topic, 20
+        )
         self.imu_subscription = self.create_subscription(
             Imu, self.imu_topic, self.on_imu, qos_profile_sensor_data
         )
@@ -226,6 +240,27 @@ class MekfStateEstimatorNode(Node):
         velocity_covariance = self.estimator.P[3:6, 3:6]
         msg.twist.covariance[:9] = velocity_covariance.reshape(-1).tolist()
         self.publisher.publish(msg)
+        state = StateEstimate()
+        state.header = msg.header
+        state.sequence_number = self.state_sequence
+        self.state_sequence += 1
+        state.source_vehicle_id = self.vehicle_id
+        state.target_vehicle_id = self.vehicle_id
+        state.estimator_id = self.estimator_id
+        state.estimate_kind = StateEstimate.OWN_STATE
+        state.valid = bool(np.all(np.isfinite(self.estimator.P[:6, :6])))
+        state.valid_for_s = 0.25
+        state.data_age_s = 0.0
+        state.position_enu_m.x = float(self.estimator.p[0])
+        state.position_enu_m.y = float(self.estimator.p[1])
+        state.position_enu_m.z = float(self.estimator.p[2])
+        state.velocity_enu_mps.x = float(self.estimator.v[0])
+        state.velocity_enu_mps.y = float(self.estimator.v[1])
+        state.velocity_enu_mps.z = float(self.estimator.v[2])
+        state.covariance_position_velocity = self.estimator.P[:6, :6].reshape(-1).tolist()
+        state.provenance = ["imu", "mocap", "barometer"]
+        state.source_estimator_ids = [self.estimator_id]
+        self.state_estimate_publisher.publish(state)
 
     def log_stream_summary(self):
         self.get_logger().info(

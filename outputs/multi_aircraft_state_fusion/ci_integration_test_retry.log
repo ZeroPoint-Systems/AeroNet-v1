@@ -1,0 +1,9 @@
+test_incompatible_frames_are_not_fused (__main__.RemoteStateCiIntegration.test_incompatible_frames_are_not_fused) ... [INFO] [1796990763.062067354] [aeronet_ci_process_test]: publishing test pair for uav_2
+ok
+test_relative_information_changes_same_target_estimate (__main__.RemoteStateCiIntegration.test_relative_information_changes_same_target_estimate) ... [INFO] [1796990763.489907556] [aeronet_ci_process_test]: publishing test pair for uav_1
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.636s
+
+OK

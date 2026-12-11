@@ -33,6 +33,11 @@ struct NeighbourState {
 class Se3FlightControllerNode : public rclcpp::Node {
 public:
     Se3FlightControllerNode() : Node("aeronet_se3_flight_controller") {
+        const std::string namespace_name = get_namespace();
+        const std::size_t namespace_separator = namespace_name.find_last_of('/');
+        const std::string default_vehicle_id = namespace_separator == std::string::npos
+            ? namespace_name : namespace_name.substr(namespace_separator + 1);
+        vehicle_id_ = declare_parameter<std::string>("vehicle_id", default_vehicle_id);
         mass_ = declare_parameter<double>("mass", 0.792);
         wc_pos_ = declare_parameter<double>("wc_pos", 2.8);
         wc_att_ = declare_parameter<double>("wc_att", 14.0);
@@ -145,11 +150,15 @@ private:
     }
 
     void on_local_rx(const nav_msgs::msg::Odometry::SharedPtr msg) {
+        const std::string target_id = msg->child_frame_id;
+        if (target_id.empty() || target_id == vehicle_id_) {
+            return;
+        }
         NeighbourState st;
         st.p << msg->pose.pose.position.x, msg->pose.pose.position.y, msg->pose.pose.position.z;
         st.v << msg->twist.twist.linear.x, msg->twist.twist.linear.y, msg->twist.twist.linear.z;
         st.t_sent = msg->header.stamp.sec + 1e-9 * msg->header.stamp.nanosec;
-        neighbours_[msg->header.frame_id] = st;
+        neighbours_[target_id] = st;
     }
 
     void trajectory_setpoint(double t_rel, Eigen::Vector3d& p_ref, Eigen::Vector3d& v_ref, Eigen::Vector3d& a_ref) const {
@@ -227,6 +236,11 @@ private:
         if (multi_agent_mode_ && enable_cbf_) {
             for (const auto& kv_n : neighbours_) {
                 const auto& nb = kv_n.second;
+                const double message_age = current_time.seconds() - nb.t_sent;
+                if (!std::isfinite(message_age) || message_age < -0.02 ||
+                    message_age > state_timeout_s_) {
+                    continue;
+                }
                 Eigen::Vector3d dp = p_ - nb.p;
                 Eigen::Vector3d dv = v_ - nb.v;
                 double dist_xy = std::hypot(dp.x(), dp.y());
@@ -305,6 +319,7 @@ private:
         wrench_pub_->publish(out);
     }
 
+    std::string vehicle_id_;
     double mass_{0.792}, wc_pos_{2.8}, wc_att_{14.0}, rate_hz_{250.0};
     double arm_xy_{0.15556}, k_thrust_{8.54858e-06}, c_torque_{0.016}, max_motor_rad_s_{1100.0};
     bool multi_agent_mode_{false};

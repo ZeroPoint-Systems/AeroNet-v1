@@ -1,0 +1,269 @@
+Starting >>> aeronet_state_msgs
+[  2%] Built target aeronet_state_msgs__rosidl_generator_type_description
+[  4%] Built target aeronet_state_msgs__rs
+[  6%] Built target aeronet_state_msgs__cpp
+[  6%] Built target ament_cmake_python_copy_aeronet_state_msgs
+[ 24%] Built target aeronet_state_msgs__rosidl_generator_c
+running egg_info
+writing aeronet_state_msgs.egg-info/PKG-INFO
+writing dependency_links to aeronet_state_msgs.egg-info/dependency_links.txt
+writing top-level names to aeronet_state_msgs.egg-info/top_level.txt
+reading manifest file 'aeronet_state_msgs.egg-info/SOURCES.txt'
+writing manifest file 'aeronet_state_msgs.egg-info/SOURCES.txt'
+[ 24%] Built target ament_cmake_python_build_aeronet_state_msgs_egg
+[ 33%] Built target aeronet_state_msgs__rosidl_typesupport_c
+[ 42%] Built target aeronet_state_msgs__rosidl_typesupport_introspection_c
+[ 51%] Built target aeronet_state_msgs__rosidl_typesupport_cpp
+[ 60%] Built target aeronet_state_msgs__rosidl_typesupport_introspection_cpp
+[ 68%] Built target aeronet_state_msgs__rosidl_typesupport_fastrtps_c
+[ 77%] Built target aeronet_state_msgs__rosidl_typesupport_fastrtps_cpp
+[ 77%] Built target aeronet_state_msgs
+[ 80%] Built target aeronet_state_msgs__py
+[ 86%] Built target aeronet_state_msgs__rosidl_generator_py
+[ 95%] Built target aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c
+[ 95%] Built target aeronet_state_msgs_s__rosidl_typesupport_c
+[100%] Built target aeronet_state_msgs_s__rosidl_typesupport_introspection_c
+-- Install configuration: ""
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/rosidl_interfaces/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/StateEstimate.json
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/RelativeStateObservation.json
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__description.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__functions.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__functions.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__struct.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__description.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__functions.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__functions.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__struct.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/relative_state_observation.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_generator_c__visibility_control.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/state_estimate.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/library_path.sh
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/library_path.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_generator_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__builder.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__struct.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__traits.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__builder.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__struct.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__traits.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/relative_state_observation.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/state_estimate.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/dds_fastrtps
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_fastrtps_cpp.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/relative_state_observation__type_support.cpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/include/aeronet_state_msgs/aeronet_state_msgs/msg/detail/state_estimate__type_support.cpp
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_introspection_cpp.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_typesupport_cpp.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/pythonpath.sh
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/pythonpath.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/PKG-INFO
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs-0.1.0-py3.12.egg-info/top_level.txt
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_relative_state_observation.py
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_relative_state_observation_s.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_state_estimate.py
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/_state_estimate_s.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg/__init__.py
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_c.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/_aeronet_state_msgs_s.ep.rosidl_typesupport_introspection_c.c
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/__init__.py
+Listing '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs'...
+Listing '/aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/msg'...
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/python3.12/site-packages/aeronet_state_msgs/aeronet_state_msgs_s__rosidl_typesupport_c.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/lib/libaeronet_state_msgs__rosidl_generator_py.so
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/build.rs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/Cargo.toml
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/lib.rs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/msg/rmw.rs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/rust/src/msg.rs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/StateEstimate.idl
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/RelativeStateObservation.idl
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/StateEstimate.msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/msg/RelativeStateObservation.msg
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/package_run_dependencies/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/parent_prefix_path/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/ament_prefix_path.sh
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/ament_prefix_path.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/path.sh
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/environment/path.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.bash
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.sh
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.zsh
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/local_setup.dsv
+-- Installing: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/package.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/ament_index/resource_index/packages/aeronet_state_msgs
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_cExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_cExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_cppExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cppExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cppExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_pyExport.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/export_aeronet_state_msgs__rosidl_generator_pyExport-noconfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgsConfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/cmake/aeronet_state_msgsConfig-version.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_state_msgs/share/aeronet_state_msgs/package.xml
+Finished <<< aeronet_state_msgs [8.08s]
+Starting >>> aeronet_flight_control
+[  6%] Built target aeronet_kernels
+[ 41%] Built target aeronet_core
+[ 79%] Built target aeronet_core_shared
+[ 86%] Built target se3_flight_controller_node
+[ 93%] Built target aeronet_network_emulator_node
+[100%] Built target remote_state_ci_node
+-- Install configuration: ""
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.sh
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/pythonpath.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/actuators/motor_dynamics.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/aerodynamics/drag_models.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/quadrotor_parameters.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/airframes/__init__.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/control/lee_geometric_se3.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/dryden_turbulence.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/environment/wind_models.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/gnss_fusion.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/estimation/mekf_se3.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/motor_response_parity.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/experiments/__init__.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/multirotor/quadrotor_6dof.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/geodesy.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/lie_groups.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/rigid_body/so3_se3.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/barometer.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/gnss_pseudorange.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_mocap.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/python3.12/site-packages/aerospace/sensors/imu_noise.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/relative_state_sensor_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/aeronet_network_emulator_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/lib/aeronet_flight_control/remote_state_ci_node
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch/aeronet_sitl_launch.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch/gazebo_multi_uav_sitl_launch.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/launch/multi_uav_launch.py
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/urdf
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/urdf/aeronet_quadrotor.urdf
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/config
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/config/quadrotor_x500.json
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds/aeronet_flight_arena.sdf
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/worlds/aeronet_multi_uav_arena.sdf
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/gazebo_config
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/gazebo_config/ros_gz_bridge.yaml
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/gazebo_config/ros_gz_multi_bridge.yaml
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/ament_index/resource_index/package_run_dependencies/aeronet_flight_control
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/ament_index/resource_index/parent_prefix_path/aeronet_flight_control
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.sh
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/ament_prefix_path.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.sh
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/environment/path.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.bash
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.sh
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.zsh
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/local_setup.dsv
+-- Installing: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/package.dsv
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/ament_index/resource_index/packages/aeronet_flight_control
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/cmake/aeronet_flight_controlConfig-version.cmake
+-- Up-to-date: /aeronet-build/install/aeronet_flight_control/share/aeronet_flight_control/package.xml
+Finished <<< aeronet_flight_control [5.18s]
+
+Summary: 2 packages finished [13.6s]
+test_incompatible_frames_are_not_fused (__main__.RemoteStateCiIntegration.test_incompatible_frames_are_not_fused) ... [INFO] [1796991673.411609072] [aeronet_ci_process_test]: publishing test pair for uav_2
+ok
+test_noncanonical_frame_is_not_fused (__main__.RemoteStateCiIntegration.test_noncanonical_frame_is_not_fused) ... [INFO] [1796991673.829974082] [aeronet_ci_process_test]: publishing test pair for uav_3
+ok
+test_relative_information_changes_same_target_estimate (__main__.RemoteStateCiIntegration.test_relative_information_changes_same_target_estimate) ... [INFO] [1796991674.247780263] [aeronet_ci_process_test]: publishing test pair for uav_1
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.071s
+
+OK

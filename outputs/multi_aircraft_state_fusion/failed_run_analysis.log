@@ -1,0 +1,62 @@
+{
+  "run": "/workspace/outputs/multi_aircraft_state_fusion/runs/20261211T121216290649Z",
+  "result_status": "mission_failure",
+  "figures": [
+    "figures/fleet_mission_diagnostics.png",
+    "figures/fleet_mission_diagnostics.pdf"
+  ],
+  "agent_metrics": [
+    {
+      "agent_id": 0,
+      "samples": 1503,
+      "horizontal_position_rmse_m": 0.021235971692433506,
+      "maximum_horizontal_position_error_m": 0.1358263412806527,
+      "position_3d_rmse_m": 0.03399398902405062,
+      "maximum_position_3d_error_m": 0.24017105961649576,
+      "maximum_altitude_m": 1.2767032770315185,
+      "final_window_horizontal_goal_error_m": 0.4414810001331844,
+      "final_window_mean_altitude_m": 0.049999750547612534,
+      "imu_samples": 3140,
+      "motor_samples": 3308
+    },
+    {
+      "agent_id": 1,
+      "samples": 1503,
+      "horizontal_position_rmse_m": 0.025066506962387058,
+      "maximum_horizontal_position_error_m": 0.7456617582941105,
+      "position_3d_rmse_m": 0.041367950756156235,
+      "maximum_position_3d_error_m": 1.1795512646029027,
+      "maximum_altitude_m": 1.273435431738429,
+      "final_window_horizontal_goal_error_m": 4.359043325556236,
+      "final_window_mean_altitude_m": 0.049999728565432715,
+      "imu_samples": 3127,
+      "motor_samples": 3303
+    },
+    {
+      "agent_id": 2,
+      "samples": 1503,
+      "horizontal_position_rmse_m": 0.08483412464240975,
+      "maximum_horizontal_position_error_m": 0.6826378213768476,
+      "position_3d_rmse_m": 0.10798649676415206,
+      "maximum_position_3d_error_m": 0.8754409591806219,
+      "maximum_altitude_m": 2.661235793693043,
+      "final_window_horizontal_goal_error_m": 0.014637573539518136,
+      "final_window_mean_altitude_m": 1.1807793828245663,
+      "imu_samples": 3115,
+      "motor_samples": 3305
+    },
+    {
+      "agent_id": 3,
+      "samples": 1503,
+      "horizontal_position_rmse_m": 0.008841222461645483,
+      "maximum_horizontal_position_error_m": 0.09634281277614681,
+      "position_3d_rmse_m": 0.021228786172198342,
+      "maximum_position_3d_error_m": 0.32897566717641946,
+      "maximum_altitude_m": 1.2561366403007004,
+      "final_window_horizontal_goal_error_m": 2.946957720254341,
+      "final_window_mean_altitude_m": 0.04999934888401036,
+      "imu_samples": 3112,
+      "motor_samples": 3300
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+test_incompatible_frames_are_not_fused (__main__.RemoteStateCiIntegration.test_incompatible_frames_are_not_fused) ... [INFO] [1796990712.996135852] [aeronet_ci_process_test]: publishing test pair for uav_2
+FAIL
+test_relative_information_changes_same_target_estimate (__main__.RemoteStateCiIntegration.test_relative_information_changes_same_target_estimate) ... [INFO] [1796990713.339546813] [aeronet_ci_process_test]: publishing test pair for uav_1
+ok
+
+======================================================================
+FAIL: test_incompatible_frames_are_not_fused (__main__.RemoteStateCiIntegration.test_incompatible_frames_are_not_fused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/robotics/aeronet_ros2_ws/tests/remote_state_ci_integration.py", line 129, in test_incompatible_frames_are_not_fused
+    self.assertFalse(any(item.target_vehicle_id == "uav_2"
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.751s
+
+FAILED (failures=1)
