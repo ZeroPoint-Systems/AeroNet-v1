@@ -86,6 +86,21 @@ therefore compatible with these observations but conservative in this design.
 When KL grows, `(1/4) exp(-KL)` tends rapidly to zero and becomes practically
 uninformative. No simulated case was a counterexample to the inequality.
 
+A longer-horizon tightness run used 20,000 paths per hypothesis at factors
+1, 2, 5, 10 and 20. Errors were respectively 0.184725, 0.102700, 0.022475,
+0.002050 and 0.000075. Their Bonferroni 95% intervals were
+`[0.17865,0.19095]`, `[0.09799,0.10761]`, `[0.02024,0.02495]`,
+`[0.00145,0.00290]`, and `[0.0000153,0.0003858]`. The corresponding BH
+bounds were `0.05`, `0.01`, `8e-5`, `2.56e-8`, and `2.62e-15`. At factor 20
+only three errors were observed in 40,000 trials; the interval is consequently
+wide, but even its lower endpoint is many orders above the bound. This is
+evidence of looseness in this policy and horizon regime, not a counterexample
+to the inequality.
+
+Generator and raw data are in
+`research/theorem_verification/an_t2_bound_tightness.py` and
+`outputs/theorem_an_t2_bound_tightness/`.
+
 ## Counterexample and proof limitations
 
 The associated deterministic AN-T1 claim that the perturbation is strictly

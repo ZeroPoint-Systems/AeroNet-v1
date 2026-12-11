@@ -1,0 +1,17 @@
+{
+  "r": 4,
+  "k": 1,
+  "bandwidth": 2.0,
+  "delta": 0.05,
+  "policy": "OU, centre=10, lambda=1, sigma=1",
+  "steps": 512,
+  "horizon_factors": [
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    20.0
+  ],
+  "replicates_per_hypothesis_case": 20000,
+  "classification": "reduced-model simulation; bound tightness illustration only"
+}

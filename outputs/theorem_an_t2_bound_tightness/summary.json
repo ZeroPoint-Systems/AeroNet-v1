@@ -1,0 +1,7 @@
+{
+  "cases": 5,
+  "mean_error_to_bh_ratio": 5722061973.042894,
+  "minimum_bh_bound": 2.6214400000000026e-15,
+  "maximum_bh_bound": 0.05,
+  "scope": "observed conservatism in one simulated policy; does not challenge theorem validity"
+}
