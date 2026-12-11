@@ -1,0 +1,74 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/aeronet-core-build
+[1/39] Building C object CMakeFiles/aeronet_kernels.dir/workspace/simulation/cpp/c_kernels/src/aeronet_kernels.c.o
+[2/39] Linking C static library libaeronet_kernels.a
+[3/39] Building CXX object CMakeFiles/aeronet_core.dir/src/math_matrix.cpp.o
+[4/39] Building CXX object CMakeFiles/aeronet_core.dir/src/aeronet_engine.cpp.o
+[5/39] Building CXX object CMakeFiles/aeronet_core.dir/src/systems_control_robustness.cpp.o
+[6/39] Building CXX object CMakeFiles/aeronet_core.dir/src/eigen_integrators_estimation.cpp.o
+[7/39] Building CXX object CMakeFiles/aeronet_core.dir/src/multirotor.cpp.o
+[8/39] Building CXX object CMakeFiles/aeronet_core.dir/src/multirotor_allocator.cpp.o
+[9/39] Building CXX object CMakeFiles/aeronet_core.dir/src/fixed_wing.cpp.o
+[10/39] Building CXX object CMakeFiles/aeronet_core.dir/src/covariance_intersection.cpp.o
+[11/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/aeronet_engine.cpp.o
+[12/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/math_matrix.cpp.o
+[13/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/systems_control_robustness.cpp.o
+[14/39] Building CXX object CMakeFiles/aeronet_core.dir/src/eigen_numerical_core.cpp.o
+[15/39] Linking CXX static library libaeronet_core.a
+[16/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/eigen_integrators_estimation.cpp.o
+[17/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/multirotor.cpp.o
+[18/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/multirotor_allocator.cpp.o
+[19/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/fixed_wing.cpp.o
+[20/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/covariance_intersection.cpp.o
+[21/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/bindings/c_api.cpp.o
+[22/39] Building CXX object CMakeFiles/test_core.dir/tests/test_core.cpp.o
+[23/39] Linking CXX executable test_core
+[24/39] Building CXX object CMakeFiles/test_core_comprehensive.dir/tests/test_core_comprehensive.cpp.o
+[25/39] Linking CXX executable test_core_comprehensive
+[26/39] Building CXX object CMakeFiles/aeronet_core_shared.dir/src/eigen_numerical_core.cpp.o
+[27/39] Linking CXX shared library libaeronet_core.so
+[28/39] Building CXX object CMakeFiles/test_multirotor.dir/tests/test_multirotor.cpp.o
+[29/39] Linking CXX executable test_multirotor
+[30/39] Building CXX object CMakeFiles/test_eigen_aerospace_core.dir/tests/test_eigen_aerospace_core.cpp.o
+[31/39] Linking CXX executable test_eigen_aerospace_core
+[32/39] Building CXX object CMakeFiles/test_multirotor_allocator.dir/tests/test_multirotor_allocator.cpp.o
+[33/39] Linking CXX executable test_multirotor_allocator
+[34/39] Building CXX object CMakeFiles/test_fixed_wing_model.dir/tests/test_fixed_wing_model.cpp.o
+[35/39] Linking CXX executable test_fixed_wing_model
+[36/39] Building CXX object CMakeFiles/multirotor_allocation_sweep.dir/apps/multirotor_allocation_sweep.cpp.o
+[37/39] Linking CXX executable multirotor_allocation_sweep
+[38/39] Building CXX object CMakeFiles/test_covariance_intersection.dir/tests/test_covariance_intersection.cpp.o
+[39/39] Linking CXX executable test_covariance_intersection
+Internal ctest changing into directory: /tmp/aeronet-core-build
+Test project /tmp/aeronet-core-build
+    Start 1: CoreUnitTests
+1/7 Test #1: CoreUnitTests ....................   Passed    0.01 sec
+    Start 2: CoreComprehensiveTests
+2/7 Test #2: CoreComprehensiveTests ...........   Passed    0.00 sec
+    Start 3: EigenAerospaceCoreTests
+3/7 Test #3: EigenAerospaceCoreTests ..........   Passed    0.00 sec
+    Start 4: MultirotorModelTests
+4/7 Test #4: MultirotorModelTests .............   Passed    0.00 sec
+    Start 5: MultirotorAllocatorTests
+5/7 Test #5: MultirotorAllocatorTests .........   Passed    0.00 sec
+    Start 6: FixedWingModelTests
+6/7 Test #6: FixedWingModelTests ..............   Passed    0.00 sec
+    Start 7: CovarianceIntersectionTests
+7/7 Test #7: CovarianceIntersectionTests ......   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   0.03 sec

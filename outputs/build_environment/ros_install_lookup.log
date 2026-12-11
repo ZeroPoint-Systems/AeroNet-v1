@@ -1,0 +1,14 @@
+Starting >>> aeronet_flight_control
+[Processing: aeronet_flight_control]
+[Processing: aeronet_flight_control]
+[Processing: aeronet_flight_control]
+[Processing: aeronet_flight_control]
+Finished <<< aeronet_flight_control [2min 15s]
+
+Summary: 1 package finished [2min 15s]
+aeronet_flight_control aeronet_network_emulator_node
+aeronet_flight_control barometer_sensor_node
+aeronet_flight_control imu_sensor_node
+aeronet_flight_control mekf_state_estimator_node
+aeronet_flight_control mocap_sensor_node
+aeronet_flight_control se3_flight_controller_node

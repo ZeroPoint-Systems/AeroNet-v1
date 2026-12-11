@@ -1,0 +1,14 @@
+ROS_DISTRO=jazzy
+ros2_cli=available
+Gazebo Sim, version 8.15.0
+Copyright (C) 2018 Open Source Robotics Foundation.
+Released under the Apache 2.0 License.
+
+cmake version 3.28.3
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+
+
+libeigen3-dev 3.4.0-4build0.1
+ros-jazzy-ros-gz 1.0.25-1noble.20261105.155008
+ros-jazzy-ros-gz-bridge 1.0.25-1noble.20261105.093704
