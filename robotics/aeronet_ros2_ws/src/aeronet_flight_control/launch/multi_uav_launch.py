@@ -39,6 +39,7 @@ def generate_launch_description():
         DeclareLaunchArgument("partition_start_s", default_value="-1.0"),
         DeclareLaunchArgument("partition_duration_s", default_value="0.0"),
         DeclareLaunchArgument("network_seed", default_value="7"),
+        DeclareLaunchArgument("sensor_seed", default_value="7"),
         DeclareLaunchArgument("network_telemetry_path", default_value="/tmp/aeronet_network_events.csv"),
     ]
     def launch_nodes(context):
@@ -54,8 +55,11 @@ def generate_launch_description():
         use_remote_ci = LaunchConfiguration("enable_remote_ci").perform(context).lower() in ("1", "true", "yes")
         relative_sensor_node_count = int(LaunchConfiguration("relative_sensor_node_count").perform(context))
         remote_ci_node_count = int(LaunchConfiguration("remote_ci_node_count").perform(context))
+        sensor_seed = int(LaunchConfiguration("sensor_seed").perform(context))
         if not 0 <= relative_sensor_node_count <= len(AGENTS) or not 0 <= remote_ci_node_count <= len(AGENTS):
             raise RuntimeError("fusion node counts must lie between zero and the fleet size")
+        if not 0 <= sensor_seed <= 2_147_480_000:
+            raise RuntimeError("sensor_seed must be a non-negative 32-bit seed")
         use_network = LaunchConfiguration("enable_network").perform(context).lower() in ("1", "true", "yes")
         nodes = []
         for agent, goal in zip(AGENTS, MISSIONS[mission_name]):
@@ -71,19 +75,19 @@ def generate_launch_description():
                                   "output_topic": f"{prefix}/imu/measured",
                                   "sigma_gyro_radps": 0.005, "sigma_accel_mps2": 0.05,
                                   "gyro_bias_walk": 1e-4, "accel_bias_walk": 5e-4,
-                                  "seed": 1900 + index}]),
+                                  "seed": sensor_seed + 1000 + index}]),
                 Node(package="aeronet_flight_control", executable="mocap_sensor_node",
                      namespace=f"uav_{index}", name=f"mocap_sensor_{index}", output="screen",
                      parameters=[{**common_sensor, "truth_topic": f"{prefix}/odom",
                                   "measurement_topic": f"{prefix}/mocap/pose",
-                                  "seed": 1700 + index}]),
+                                  "seed": sensor_seed + 2000 + index}]),
                 Node(package="aeronet_flight_control", executable="barometer_sensor_node",
                      namespace=f"uav_{index}", name=f"barometer_sensor_{index}", output="screen",
                      parameters=[{"use_sim_time": True, "truth_topic": f"{prefix}/odom",
                                   "measurement_topic": f"{prefix}/barometer",
                                   "pressure_noise_std_pa": 1.5,
                                   "bias_random_walk_pa_per_sqrt_s": 0.05,
-                                  "seed": 2300 + index}]),
+                                  "seed": sensor_seed + 3000 + index}]),
                 Node(package="aeronet_flight_control", executable="mekf_state_estimator_node",
                      namespace=f"uav_{index}", name=f"state_estimator_{index}", output="screen",
                      parameters=[{**common_sensor, "imu_topic": f"{prefix}/imu/measured",
@@ -114,15 +118,6 @@ def generate_launch_description():
                      }]),
             ])
 
-            if use_remote_fusion and use_relative_sensor and index < relative_sensor_node_count:
-                nodes.append(
-                    Node(package="aeronet_flight_control", executable="relative_state_sensor_node",
-                         namespace=f"uav_{index}", name=f"relative_state_sensor_{index}", output="screen",
-                         parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
-                                      "vehicle_count": len(AGENTS), "seed": 3100 + index,
-                                      "position_sigma_m": 0.03, "velocity_sigma_mps": 0.10,
-                                      "max_range_m": 30.0, "rate_hz": 20.0,
-                                      "output_topic": f"{prefix}/relative_state_rx"}]))
             if use_remote_fusion and use_remote_ci and index < remote_ci_node_count:
                 nodes.append(
                     Node(package="aeronet_flight_control", executable="remote_state_ci_node",
@@ -135,6 +130,17 @@ def generate_launch_description():
                                       "control_remote_topic": f"{prefix}/local_rx",
                                       "max_pair_skew_s": 0.05, "max_source_age_s": 0.5,
                                       "acceleration_spectral_density": 0.25}]))
+
+        if use_remote_fusion and use_relative_sensor and relative_sensor_node_count > 0:
+            nodes.append(Node(
+                package="aeronet_flight_control", executable="relative_state_sensor_node",
+                name="relative_state_sensor_fleet", output="screen",
+                parameters=[{"use_sim_time": True, "vehicle_count": len(AGENTS),
+                             "observer_count": relative_sensor_node_count,
+                             "seed": sensor_seed + 4000,
+                             "position_sigma_m": 0.03, "velocity_sigma_mps": 0.10,
+                             "max_range_m": 30.0, "rate_hz": 20.0,
+                             "output_topic_prefix": "/uav_"}]))
 
         if use_network:
             nodes.append(Node(

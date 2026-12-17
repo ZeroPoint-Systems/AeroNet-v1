@@ -1,0 +1,25 @@
+protocol: four-aircraft nominal ring-waypoint acceptance
+protocol_date: 2026-12-17
+evidence_level: simulated
+evaluation:
+  takeoff_settling_exclusion_s: 4.0
+  minimum_simulation_duration_s: 14.5
+fleet:
+  aircraft_count: 4
+  all_goals_required: true
+  normal_process_exit_required: true
+flight:
+  maximum_body_tilt_deg: 15.0
+  position_rmse_m: 0.10
+  attitude_rmse_deg: 5.0
+  post_settling_altitude_min_m: 1.0
+  post_settling_altitude_max_m: 1.4
+  post_settling_motor_saturation_allowed: 0
+control_timing:
+  simulation_cycle_p95_max_s: 0.020
+  odometry_age_p95_max_s: 0.050
+  imu_age_p95_max_s: 0.050
+campaign:
+  screening_seeds_minimum: 10
+  paired_comparison_required_for_sensor_architecture_claim: true
+  retain_failed_runs: true

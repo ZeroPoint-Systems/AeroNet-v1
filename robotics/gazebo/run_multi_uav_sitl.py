@@ -304,6 +304,7 @@ def main() -> int:
                           f"latency_ms:={args.latency_ms}", f"bandwidth_bytes_per_s:={args.bandwidth}",
                           f"partition_start_s:={args.partition_start}",
                           f"partition_duration_s:={args.partition_duration}", f"network_seed:={args.seed}",
+                          f"sensor_seed:={args.seed}",
                           f"network_telemetry_path:={network_csv}"])
         end_wall = time.monotonic() + args.wall_timeout
         executor = rclpy.executors.SingleThreadedExecutor()
@@ -420,6 +421,7 @@ def main() -> int:
         "observed_simulation_time_s": recorder.sim_time if recorder else 0.0,
         "wall_duration_s": time.monotonic() - started,
         "process_shutdown_timeout_s": args.shutdown_timeout,
+        "sensor_seed": args.seed,
         "mission_profile": args.mission, "cbf_enabled": not args.no_cbf,
         "controller_state_source": args.controller_state_source,
         "remote_fusion_enabled": not args.no_remote_fusion,

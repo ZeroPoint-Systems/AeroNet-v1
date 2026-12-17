@@ -1,0 +1,5 @@
+vehicle,rows,first simulation time s,last simulation time s,median wall cycle s,p95 wall cycle s,p99 wall cycle s,max wall cycle s,median simulation cycle s,p95 simulation cycle s,max simulation cycle s,cycles over 8 ms sim,cycles over 20 ms sim,p95 odometry age s,p95 IMU age s,age over 50 ms,age over 100 ms,age over 200 ms,allocation saturation rows,allocation failure rows,max attitude error rad,max allocation residual
+uav_0,2684,0.758,14.54,0.041405459,0.115006651,0.165513499,0.409582314,0.004,0.012,0.036,343,45,0.024,0.024,0,0,0,0,0,0.105127551854,1.24112808919e-09
+uav_1,2684,0.716,14.536,0.040943719,0.116718855,0.172873953,0.473803942,0.004,0.012,0.036,338,39,0.024,0.024,0,0,0,0,0,0.15050086453,1.91707982822e-09
+uav_2,2690,0.676,14.538,0.041180312,0.112735147,0.180884387,0.427632096,0.004,0.012,0.036,349,46,0.024,0.024,1,0,0,0,0,0.0738286658448,1.14551568231e-09
+uav_3,2713,0.616,14.54,0.041911431,0.113820705,0.17191912,0.417999555,0.004,0.012,0.038,335,45,0.024,0.022,0,0,0,0,0,0.0986181272504,1.851468312e-09
