@@ -1,0 +1,123 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-21-59-24-801960-27JIBUAM-5CD706-22026
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [22056]
+[INFO] [mocap_sensor_node-2]: process started with pid [22057]
+[INFO] [barometer_sensor_node-3]: process started with pid [22058]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [22059]
+[INFO] [se3_flight_controller_node-5]: process started with pid [22060]
+[INFO] [relative_state_sensor_node-6]: process started with pid [22061]
+[INFO] [remote_state_ci_node-7]: process started with pid [22062]
+[INFO] [imu_sensor_node-8]: process started with pid [22063]
+[INFO] [mocap_sensor_node-9]: process started with pid [22064]
+[INFO] [barometer_sensor_node-10]: process started with pid [22065]
+[INFO] [mekf_state_estimator_node-11]: process started with pid [22068]
+[INFO] [se3_flight_controller_node-12]: process started with pid [22069]
+[INFO] [relative_state_sensor_node-13]: process started with pid [22070]
+[INFO] [remote_state_ci_node-14]: process started with pid [22073]
+[INFO] [imu_sensor_node-15]: process started with pid [22074]
+[INFO] [mocap_sensor_node-16]: process started with pid [22075]
+[INFO] [barometer_sensor_node-17]: process started with pid [22078]
+[INFO] [mekf_state_estimator_node-18]: process started with pid [22080]
+[INFO] [se3_flight_controller_node-19]: process started with pid [22082]
+[INFO] [relative_state_sensor_node-20]: process started with pid [22084]
+[INFO] [remote_state_ci_node-21]: process started with pid [22085]
+[INFO] [imu_sensor_node-22]: process started with pid [22089]
+[INFO] [mocap_sensor_node-23]: process started with pid [22093]
+[INFO] [barometer_sensor_node-24]: process started with pid [22096]
+[INFO] [mekf_state_estimator_node-25]: process started with pid [22100]
+[INFO] [se3_flight_controller_node-26]: process started with pid [22105]
+[INFO] [relative_state_sensor_node-27]: process started with pid [22115]
+[INFO] [remote_state_ci_node-28]: process started with pid [22121]
+[INFO] [aeronet_network_emulator_node-29]: process started with pid [22130]
+[se3_flight_controller_node-12] [INFO] [1797505167.078424071] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[remote_state_ci_node-7] [INFO] [1797505167.928700183] [uav_0.remote_state_ci_0]: same-target CI receiver ready for vehicle uav_0
+[se3_flight_controller_node-5] [INFO] [1797505167.987580442] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-19] [INFO] [1797505168.407418805] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[remote_state_ci_node-21] [INFO] [1797505168.549089505] [uav_2.remote_state_ci_2]: same-target CI receiver ready for vehicle uav_2
+[se3_flight_controller_node-26] [INFO] [1797505168.953318795] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[remote_state_ci_node-14] [INFO] [1797505169.269271679] [uav_1.remote_state_ci_1]: same-target CI receiver ready for vehicle uav_1
+[aeronet_network_emulator_node-29] [INFO] [1797505169.351093811] [aeronet_network_emulator]: network emulator ready: agents=4 topology=ring loss=0.000 latency=0.000 ms bandwidth=0.0 B/s
+[remote_state_ci_node-28] [INFO] [1797505169.892102540] [uav_3.remote_state_ci_3]: same-target CI receiver ready for vehicle uav_3
+[se3_flight_controller_node-26] [WARN] [1797505193.521625741] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 3.875 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797505193.563358467] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 0.8259 N/Nm
+[se3_flight_controller_node-19] [WARN] [1797505202.586275246] [uav_2.flight_controller_2]: Native rotor allocation reached a speed bound; wrench residual 0.1982 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797505212.966577613] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 1.609 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797505212.979809593] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 3.154 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797505214.732087360] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 0.1739 N/Nm
+[mekf_state_estimator_node-4] [WARN] [1797505221.615711916] [uav_0.state_estimator_0]: Ignoring invalid barometer measurement: altitude or time is outside the atmosphere model
+[se3_flight_controller_node-12] [WARN] [1797505228.323442020] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 8.632 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797505228.334235674] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 2.406 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797505229.560445702] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 4.21 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797505242.868404967] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 13.87 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797505242.892789769] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 4.487 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797505243.976365925] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.479 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797505258.561313700] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 14.15 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797505258.664948688] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 4.819 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797505260.596120927] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.513 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797505270.603543408] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 4.964 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797505270.608864863] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 14.14 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797505271.303845834] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.48 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797505280.125451420] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 4.935 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797505280.139228854] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 14.28 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797505280.832603827] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 6.47 N/Nm
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[se3_flight_controller_node-26] [INFO] [1797505282.908712768] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-27] [INFO] [1797505282.908838688] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-11] [INFO] [1797505282.908933735] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-13] [INFO] [1797505282.909042149] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-6] [INFO] [1797505282.909210339] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-20] [INFO] [1797505282.910365393] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-25] [INFO] [1797505282.910689107] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-19] [INFO] [1797505282.911028912] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [aeronet_network_emulator_node-29]: sending signal 'SIGINT' to process[aeronet_network_emulator_node-29]
+[INFO] [remote_state_ci_node-28]: sending signal 'SIGINT' to process[remote_state_ci_node-28]
+[INFO] [relative_state_sensor_node-27]: sending signal 'SIGINT' to process[relative_state_sensor_node-27]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 22060]
+[INFO] [mekf_state_estimator_node-11]: process has finished cleanly [pid 22068]
+[ERROR] [remote_state_ci_node-28]: process has died [pid 22121, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/remote_state_ci_node --ros-args -r __node:=remote_state_ci_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_4v_cjt1j'].
+[INFO] [relative_state_sensor_node-27]: process has finished cleanly [pid 22115]
+[INFO] [se3_flight_controller_node-26]: sending signal 'SIGINT' to process[se3_flight_controller_node-26]
+child process pid 22105 exit status already read:  will report returncode 255
+[INFO] [mekf_state_estimator_node-25]: process has finished cleanly [pid 22100]
+[INFO] [relative_state_sensor_node-20]: process has finished cleanly [pid 22084]
+[ERROR] [se3_flight_controller_node-26]: process has died [pid 22105, exit code 255, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_jwulh3u2'].
+[INFO] [remote_state_ci_node-7]: process has finished cleanly [pid 22062]
+[INFO] [se3_flight_controller_node-12]: process has finished cleanly [pid 22069]
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 22059]
+[INFO] [mekf_state_estimator_node-18]: process has finished cleanly [pid 22080]
+[INFO] [se3_flight_controller_node-19]: process has finished cleanly [pid 22082]
+[INFO] [relative_state_sensor_node-6]: process has finished cleanly [pid 22061]
+[INFO] [barometer_sensor_node-24]: sending signal 'SIGINT' to process[barometer_sensor_node-24]
+[INFO] [aeronet_network_emulator_node-29]: process has finished cleanly [pid 22130]
+[INFO] [remote_state_ci_node-14]: process has finished cleanly [pid 22073]
+[INFO] [remote_state_ci_node-21]: process has finished cleanly [pid 22085]
+[INFO] [relative_state_sensor_node-13]: process has finished cleanly [pid 22070]
+[INFO] [mocap_sensor_node-23]: sending signal 'SIGINT' to process[mocap_sensor_node-23]
+[ERROR] [barometer_sensor_node-24]: process has died [pid 22096, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_x7p5pfq_'].
+[INFO] [imu_sensor_node-22]: sending signal 'SIGINT' to process[imu_sensor_node-22]
+[INFO] [mocap_sensor_node-9]: process has finished cleanly [pid 22064]
+[INFO] [imu_sensor_node-15]: process has finished cleanly [pid 22074]
+[INFO] [mocap_sensor_node-2]: process has finished cleanly [pid 22057]
+[ERROR] [mocap_sensor_node-23]: process has died [pid 22093, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_5l52tb9l'].
+[ERROR] [imu_sensor_node-22]: process has died [pid 22089, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params__0d7ylp8'].
+[INFO] [imu_sensor_node-8]: process has finished cleanly [pid 22063]
+[INFO] [mocap_sensor_node-16]: process has finished cleanly [pid 22075]
+[INFO] [barometer_sensor_node-17]: sending signal 'SIGINT' to process[barometer_sensor_node-17]
+[INFO] [imu_sensor_node-1]: process has finished cleanly [pid 22056]
+[INFO] [barometer_sensor_node-17]: process has finished cleanly [pid 22078]
+[INFO] [barometer_sensor_node-10]: process has finished cleanly [pid 22065]
+[INFO] [barometer_sensor_node-3]: process has finished cleanly [pid 22058]
+[aeronet_network_emulator_node-29] [INFO] [1797505282.911926147] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797505282.913815659] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797505282.926945443] [uav_0.state_estimator_0]: MEKF input diagnostics vehicle=uav_0 IMU received=2458 integrated=2455 gaps_skipped=1 nonmonotonic=0 max_dt=0.056000 age={n=2458,max_s=0.05,future=21,bins_4_8_12_20_50_100ms_gt=1322:599:232:231:52:1:0}; MoCap updates=1543 nonmonotonic=0 age={n=1544,max_s=0.04,future=19,bins_4_8_12_20_50_100ms_gt=730:367:192:158:78:0:0}; barometer updates=1380 nonmonotonic=0 age={n=1413,max_s=0.044,future=16,bins_4_8_12_20_50_100ms_gt=744:366:169:77:41:0:0}
+[se3_flight_controller_node-12] [INFO] [1797505282.914024596] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-5] [INFO] [1797505282.915058173] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-7] [INFO] [1797505282.919210506] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-14] [INFO] [1797505282.919793948] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-21] [INFO] [1797505282.920843379] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-18] [INFO] [1797505282.921471365] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-18] [INFO] [1797505282.923595182] [uav_2.state_estimator_2]: MEKF input diagnostics vehicle=uav_2 IMU received=2327 integrated=2323 gaps_skipped=1 nonmonotonic=0 max_dt=0.056000 age={n=2327,max_s=0.046,future=37,bins_4_8_12_20_50_100ms_gt=1308:483:203:219:77:0:0}; MoCap updates=1504 nonmonotonic=0 age={n=1505,max_s=0.054,future=21,bins_4_8_12_20_50_100ms_gt=768:341:165:127:80:3:0}; barometer updates=1512 nonmonotonic=0 age={n=1513,max_s=0.058,future=30,bins_4_8_12_20_50_100ms_gt=879:308:150:90:55:1:0}
+[remote_state_ci_node-28] [INFO] [1797505282.921501418] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-25] [INFO] [1797505282.924560511] [uav_3.state_estimator_3]: MEKF input diagnostics vehicle=uav_3 IMU received=2336 integrated=2334 gaps_skipped=0 nonmonotonic=0 max_dt=0.044000 age={n=2336,max_s=0.046,future=42,bins_4_8_12_20_50_100ms_gt=1358:490:206:187:53:0:0}; MoCap updates=1529 nonmonotonic=0 age={n=1530,max_s=0.046,future=20,bins_4_8_12_20_50_100ms_gt=736:363:188:146:77:0:0}; barometer updates=1464 nonmonotonic=0 age={n=1488,max_s=0.048,future=34,bins_4_8_12_20_50_100ms_gt=888:321:128:73:44:0:0}
+[mekf_state_estimator_node-11] [INFO] [1797505282.925514216] [uav_1.state_estimator_1]: MEKF input diagnostics vehicle=uav_1 IMU received=2323 integrated=2319 gaps_skipped=3 nonmonotonic=0 max_dt=0.068000 age={n=2323,max_s=0.076,future=32,bins_4_8_12_20_50_100ms_gt=1347:480:218:197:47:2:0}; MoCap updates=1520 nonmonotonic=0 age={n=1521,max_s=0.056,future=18,bins_4_8_12_20_50_100ms_gt=777:340:166:134:82:4:0}; barometer updates=1460 nonmonotonic=0 age={n=1488,max_s=0.04,future=27,bins_4_8_12_20_50_100ms_gt=909:285:127:92:48:0:0}
+[aeronet_network_emulator_node-29] [INFO] [1797505283.406601021] [rclcpp]: signal_handler(SIGINT/SIGTERM)

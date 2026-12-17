@@ -10,6 +10,7 @@
 #include <deque>
 #include <memory>
 #include <numbers>
+#include <sstream>
 #include <stdexcept>
 #include <string>
 
@@ -31,6 +32,13 @@ class MekfStateEstimatorNode final : public rclcpp::Node {
     struct PoseRecord {
         double time{};
         Vector3 position{Vector3::Zero()};
+    };
+
+    struct AgeStats {
+        std::array<std::uint64_t, 7> bins{};
+        std::uint64_t count{};
+        std::uint64_t future{};
+        double maximum{};
     };
 
 public:
@@ -89,11 +97,56 @@ public:
             });
     }
 
+    ~MekfStateEstimatorNode() override {
+        RCLCPP_INFO(get_logger(),
+            "MEKF input diagnostics vehicle=%s IMU received=%llu integrated=%llu "
+            "gaps_skipped=%llu nonmonotonic=%llu max_dt=%.6f age={%s}; "
+            "MoCap updates=%llu nonmonotonic=%llu age={%s}; "
+            "barometer updates=%llu nonmonotonic=%llu age={%s}",
+            vehicleId_.c_str(),
+            static_cast<unsigned long long>(imuReceived_),
+            static_cast<unsigned long long>(imuIntegrated_),
+            static_cast<unsigned long long>(imuGapsSkipped_),
+            static_cast<unsigned long long>(imuNonmonotonic_), maximumImuDt_,
+            ageSummary(imuAge_).c_str(),
+            static_cast<unsigned long long>(poseUpdates_),
+            static_cast<unsigned long long>(poseNonmonotonic_), ageSummary(poseAge_).c_str(),
+            static_cast<unsigned long long>(barometerUpdates_),
+            static_cast<unsigned long long>(barometerNonmonotonic_),
+            ageSummary(barometerAge_).c_str());
+    }
+
 private:
     static bool positive(double value) { return std::isfinite(value) && value > 0.0; }
 
     static double stampSeconds(const builtin_interfaces::msg::Time& stamp) {
         return static_cast<double>(stamp.sec) + 1e-9 * static_cast<double>(stamp.nanosec);
+    }
+
+    void recordAge(AgeStats& stats, double stamp) {
+        const double age = now().seconds() - stamp;
+        if (!std::isfinite(age)) return;
+        ++stats.count;
+        stats.maximum = std::max(stats.maximum, age);
+        if (age < 0.0) {
+            ++stats.future;
+            return;
+        }
+        constexpr std::array<double, 6> limits{0.004, 0.008, 0.012, 0.020, 0.050, 0.100};
+        std::size_t bin = 0;
+        while (bin < limits.size() && age > limits[bin]) ++bin;
+        ++stats.bins[bin];
+    }
+
+    static std::string ageSummary(const AgeStats& stats) {
+        std::ostringstream value;
+        value << "n=" << stats.count << ",max_s=" << stats.maximum
+              << ",future=" << stats.future << ",bins_4_8_12_20_50_100ms_gt=";
+        for (std::size_t i = 0; i < stats.bins.size(); ++i) {
+            if (i) value << ':';
+            value << stats.bins[i];
+        }
+        return value.str();
     }
 
     static Matrix3 hat(const Vector3& value) {
@@ -262,12 +315,13 @@ private:
 
     void onImu(const sensor_msgs::msg::Imu& message) {
         ++imuReceived_;
+        const double stamp = stampSeconds(message.header.stamp);
+        recordAge(imuAge_, stamp);
         latestOmega_ << message.angular_velocity.x, message.angular_velocity.y,
                         message.angular_velocity.z;
         latestAcceleration_ << message.linear_acceleration.x,
                                message.linear_acceleration.y,
                                message.linear_acceleration.z;
-        const double stamp = stampSeconds(message.header.stamp);
         if (!initialised_) {
             lastImuTime_ = stamp;
             return;
@@ -293,6 +347,9 @@ private:
     }
 
     void onPose(const geometry_msgs::msg::PoseWithCovarianceStamped& message) {
+        const double stamp = stampSeconds(message.header.stamp);
+        recordAge(poseAge_, stamp);
+        if (std::isfinite(lastPoseTime_) && stamp <= lastPoseTime_) ++poseNonmonotonic_;
         const auto& pose = message.pose.pose;
         const Vector3 measuredPosition(pose.position.x, pose.position.y, pose.position.z);
         Eigen::Quaterniond quaternion(pose.orientation.w, pose.orientation.x,
@@ -303,7 +360,6 @@ private:
             return;
         }
         const Matrix3 measuredRotation = quaternion.normalized().toRotationMatrix();
-        const double stamp = stampSeconds(message.header.stamp);
         poseHistory_.push_back({stamp, measuredPosition});
         if (poseHistory_.size() > 5) poseHistory_.pop_front();
         if (!initialised_) {
@@ -342,10 +398,14 @@ private:
     }
 
     void onBarometer(const sensor_msgs::msg::FluidPressure& message) {
+        const double time = stampSeconds(message.header.stamp);
+        recordAge(barometerAge_, time);
+        if (std::isfinite(lastBarometerTime_) && time <= lastBarometerTime_)
+            ++barometerNonmonotonic_;
+        lastBarometerTime_ = time;
         if (!initialised_) return;
         const double measured = message.fluid_pressure;
         const double variance = message.variance;
-        const double time = stampSeconds(message.header.stamp);
         if (!positive(measured) || !positive(variance)) return;
         double expected{};
         try {
@@ -364,6 +424,7 @@ private:
         Eigen::Matrix<double, 1, 1> noise;
         noise(0, 0) = variance;
         josephUpdate<1>(observation, residual, noise);
+        ++barometerUpdates_;
         publishEstimate(message.header);
     }
 
@@ -442,11 +503,14 @@ private:
     Covariance covariance_{Covariance::Zero()};
     double barometerBias_{};
     double lastImuTime_{NAN}, lastPoseTime_{NAN}, lastPoseInnovation_{};
+    double lastBarometerTime_{NAN};
     double maximumImuDt_{};
     int largeInnovationCount_{};
     std::uint64_t stateSequence_{};
     std::uint64_t imuReceived_{}, imuIntegrated_{}, imuNonmonotonic_{}, imuGapsSkipped_{};
     std::uint64_t poseUpdates_{};
+    std::uint64_t poseNonmonotonic_{}, barometerUpdates_{}, barometerNonmonotonic_{};
+    AgeStats imuAge_{}, poseAge_{}, barometerAge_{};
     bool initialised_{};
     std::deque<PoseRecord> poseHistory_;
     rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr odometryPublisher_;
