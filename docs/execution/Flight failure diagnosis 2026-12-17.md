@@ -38,3 +38,9 @@ Re-running the auditor on the latest run validates 4,802 wrench samples: all val
 The aircraft failure is reproduced, and the tested single-factor conditions narrow the cause to the fusion-node execution path when active. The exact initiating defect is unresolved. Remote message delivery, process scheduling, callback timing and sensor/controller sample alignment require instrumented comparison. No gain change or acceptance-threshold relaxation is justified by this evidence. Keep the run failed and do not begin the large confirmatory flight campaign yet.
 
 **Record:** ASJ
+
+## Truth-state control cross-check
+
+A C++ trace audit of `20261217T092417025151Z` confirms that estimated-state feedback was not required for the failure. This run used truth-state control, CBF disabled, fusion nodes enabled and the network disabled. The manifest records zero remote-state and zero fused-state records. Truth-estimate attitude error first exceeded 5 degrees from 4.22 to 4.43 s across vehicles; truth body tilt exceeded 15 degrees at 4.22, 4.68 and 4.77 s for three vehicles, and at 11.29 s for the fourth. The per-vehicle summary is retained at `outputs/flight stability/runs/20261217T092417025151Z/analysis/first divergence.csv`.
+
+This narrows the correlation further to the extra relative-sensor/remote-fusion process group or a runtime interaction. It still does not identify whether scheduling, callback load, sensor timing or another shared effect initiates the divergence. The run’s controller wrench stream predates the force-semantics correction and must not be interpreted as physically valid force telemetry.
