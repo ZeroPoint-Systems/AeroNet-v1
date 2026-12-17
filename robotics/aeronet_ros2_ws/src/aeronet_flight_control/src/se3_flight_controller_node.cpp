@@ -4,8 +4,13 @@
 #include <array>
 #include <chrono>
 #include <cmath>
+#include <cstdint>
+#include <cstdlib>
+#include <fstream>
+#include <iomanip>
 #include <map>
 #include <memory>
+#include <stdexcept>
 #include <string>
 
 #include "actuator_msgs/msg/actuators.hpp"
@@ -38,6 +43,24 @@ public:
         const std::string default_vehicle_id = namespace_separator == std::string::npos
             ? namespace_name : namespace_name.substr(namespace_separator + 1);
         vehicle_id_ = declare_parameter<std::string>("vehicle_id", default_vehicle_id);
+        if (const char* directory = std::getenv("AERONET_CONTROLLER_TELEMETRY_DIR")) {
+            const std::string path = std::string(directory) + "/" + vehicle_id_ + ".csv";
+            controller_telemetry_.open(path, std::ios::out | std::ios::trunc);
+            if (!controller_telemetry_) {
+                throw std::runtime_error("cannot open controller telemetry: " + path);
+            }
+            controller_telemetry_
+                << "simulation_time_s,wall_time_s,wall_cycle_s,vehicle,odom_age_s,imu_age_s,"
+                << "position_x_m,position_y_m,position_z_m,velocity_x_mps,velocity_y_mps,velocity_z_mps,"
+                << "reference_x_m,reference_y_m,reference_z_m,reference_velocity_x_mps,"
+                << "reference_velocity_y_mps,reference_velocity_z_mps,acceleration_x_mps2,"
+                << "acceleration_y_mps2,acceleration_z_mps2,attitude_error_x_rad,"
+                << "attitude_error_y_rad,attitude_error_z_rad,angular_rate_x_radps,"
+                << "angular_rate_y_radps,angular_rate_z_radps,force_x_n,force_y_n,force_z_n,"
+                << "thrust_n,torque_x_nm,torque_y_nm,torque_z_nm,allocation_converged,"
+                << "allocation_saturated,residual_norm,motor_0_radps,motor_1_radps,"
+                << "motor_2_radps,motor_3_radps\n";
+        }
         mass_ = declare_parameter<double>("mass", 0.792);
         wc_pos_ = declare_parameter<double>("wc_pos", 2.8);
         wc_att_ = declare_parameter<double>("wc_att", 14.0);
@@ -288,6 +311,35 @@ private:
             -kR_.cwiseProduct(eR) - kOm_.cwiseProduct(eOm) + omega_.cross(inertia_ * omega_);
 
         const auto allocation = allocator_->allocate({thrust, torque});
+        if (controller_telemetry_) {
+            const auto wall_now = std::chrono::steady_clock::now();
+            const double wall_time = std::chrono::duration<double>(wall_now - wall_start_).count();
+            const double wall_cycle = have_wall_cycle_
+                ? std::chrono::duration<double>(wall_now - last_wall_cycle_).count() : 0.0;
+            last_wall_cycle_ = wall_now;
+            have_wall_cycle_ = true;
+            controller_telemetry_ << std::setprecision(12) << current_time.seconds() << ','
+                << wall_time << ',' << wall_cycle << ',' << vehicle_id_ << ','
+                << (current_time - last_odom_stamp_).seconds() << ','
+                << (current_time - last_imu_stamp_).seconds() << ','
+                << p_.x() << ',' << p_.y() << ',' << p_.z() << ','
+                << v_.x() << ',' << v_.y() << ',' << v_.z() << ','
+                << p_ref.x() << ',' << p_ref.y() << ',' << p_ref.z() << ','
+                << v_ref.x() << ',' << v_ref.y() << ',' << v_ref.z() << ','
+                << a_nom.x() << ',' << a_nom.y() << ',' << a_nom.z() << ','
+                << eR.x() << ',' << eR.y() << ',' << eR.z() << ','
+                << eOm.x() << ',' << eOm.y() << ',' << eOm.z() << ','
+                << F_des.x() << ',' << F_des.y() << ',' << F_des.z() << ','
+                << thrust << ',' << torque.x() << ',' << torque.y() << ',' << torque.z() << ','
+                << (allocation.converged ? 1 : 0) << ',' << (allocation.saturated ? 1 : 0) << ','
+                << allocation.residual.norm();
+            for (std::size_t i = 0; i < 4; ++i) {
+                controller_telemetry_ << ',' << (i < allocation.motor_speeds_rad_s.size()
+                    ? allocation.motor_speeds_rad_s[i] : 0.0);
+            }
+            controller_telemetry_ << '\n';
+            if ((controller_telemetry_rows_++ % 100) == 0) controller_telemetry_.flush();
+        }
         actuator_msgs::msg::Actuators act_msg;
         act_msg.header.stamp = now();
         if (!allocation.converged) {
@@ -334,6 +386,11 @@ private:
     Eigen::Matrix3d R_{Eigen::Matrix3d::Identity()};
     std::map<std::string, NeighbourState> neighbours_;
     std::unique_ptr<aeronet::control::MultirotorAllocator> allocator_;
+    std::ofstream controller_telemetry_;
+    std::chrono::steady_clock::time_point wall_start_{std::chrono::steady_clock::now()};
+    std::chrono::steady_clock::time_point last_wall_cycle_{};
+    std::uint64_t controller_telemetry_rows_{0};
+    bool have_wall_cycle_{false};
     rclcpp::Time t_start_;
     rclcpp::Time last_odom_stamp_;
     rclcpp::Time last_imu_stamp_;

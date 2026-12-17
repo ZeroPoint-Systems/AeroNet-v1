@@ -1,0 +1,5 @@
+vehicle,rows,min altitude m,max altitude m,max speed after 0.05 s mps,max body tilt deg,max truth estimate attitude error deg,max estimate mocap attitude error deg,max gyro radps,first body tilt over 15 deg s,first truth estimate error over 5 deg s,first estimate mocap error over 5 deg s,first motor bound s,first descent below 0.8 m s
+uav 0,599,0.0893771134781,1.27453704773,0.883903696202,6.7599628809,5.30641557801,2.91471427071,1.09837086768,nan,11.394,nan,2.36,nan
+uav 1,598,0.0893931344173,1.26854310807,0.794402359349,10.4245160471,12.5866620303,6.55185902141,2.30884364767,nan,9.134,11.358,nan,nan
+uav 2,597,0.0894090801949,1.27477224232,0.792681024992,3.69621337551,3.85487558608,1.8117670789,0.898219112895,nan,nan,nan,nan,nan
+uav 3,597,0.0894091211902,1.27815599351,0.805358721065,5.25822791114,4.69562222301,2.00328106036,0.958052871701,nan,nan,nan,nan,nan

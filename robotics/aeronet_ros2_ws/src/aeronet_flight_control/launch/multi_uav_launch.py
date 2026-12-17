@@ -25,8 +25,14 @@ def generate_launch_description():
     arguments = [
         DeclareLaunchArgument("network_topology", default_value="ring"),
         DeclareLaunchArgument("mission", default_value="ring_waypoints"),
+        DeclareLaunchArgument("controller_state_source", default_value="estimated"),
         DeclareLaunchArgument("enable_cbf", default_value="true"),
         DeclareLaunchArgument("enable_remote_fusion", default_value="true"),
+        DeclareLaunchArgument("enable_relative_sensor", default_value="true"),
+        DeclareLaunchArgument("enable_remote_ci", default_value="true"),
+        DeclareLaunchArgument("relative_sensor_node_count", default_value="4"),
+        DeclareLaunchArgument("remote_ci_node_count", default_value="4"),
+        DeclareLaunchArgument("enable_network", default_value="true"),
         DeclareLaunchArgument("packet_loss_probability", default_value="0.0"),
         DeclareLaunchArgument("latency_ms", default_value="0.0"),
         DeclareLaunchArgument("bandwidth_bytes_per_s", default_value="0.0"),
@@ -39,8 +45,18 @@ def generate_launch_description():
         mission_name = LaunchConfiguration("mission").perform(context)
         if mission_name not in MISSIONS:
             raise RuntimeError(f"unsupported multi-UAV mission: {mission_name}")
+        state_source = LaunchConfiguration("controller_state_source").perform(context)
+        if state_source not in ("estimated", "truth"):
+            raise RuntimeError("controller_state_source must be 'estimated' or 'truth'")
         use_cbf = LaunchConfiguration("enable_cbf").perform(context).lower() in ("1", "true", "yes")
         use_remote_fusion = LaunchConfiguration("enable_remote_fusion").perform(context).lower() in ("1", "true", "yes")
+        use_relative_sensor = LaunchConfiguration("enable_relative_sensor").perform(context).lower() in ("1", "true", "yes")
+        use_remote_ci = LaunchConfiguration("enable_remote_ci").perform(context).lower() in ("1", "true", "yes")
+        relative_sensor_node_count = int(LaunchConfiguration("relative_sensor_node_count").perform(context))
+        remote_ci_node_count = int(LaunchConfiguration("remote_ci_node_count").perform(context))
+        if not 0 <= relative_sensor_node_count <= len(AGENTS) or not 0 <= remote_ci_node_count <= len(AGENTS):
+            raise RuntimeError("fusion node counts must lie between zero and the fleet size")
+        use_network = LaunchConfiguration("enable_network").perform(context).lower() in ("1", "true", "yes")
         nodes = []
         for agent, goal in zip(AGENTS, MISSIONS[mission_name]):
             agent = {**agent, "goal": goal}
@@ -81,7 +97,7 @@ def generate_launch_description():
                      namespace=f"uav_{index}", name=f"flight_controller_{index}", output="screen",
                      parameters=[{
                          "use_sim_time": True,
-                         "odom_topic": f"{prefix}/estimated_odom",
+                         "odom_topic": f"{prefix}/{'estimated_odom' if state_source == 'estimated' else 'odom'}",
                          "imu_topic": f"{prefix}/imu/measured",
                          "motor_topic": f"{prefix}/command/motor_speed",
                          "wrench_topic": f"{prefix}/wrench_cmd",
@@ -98,15 +114,17 @@ def generate_launch_description():
                      }]),
             ])
 
-            if use_remote_fusion:
-                nodes.extend([
+            if use_remote_fusion and use_relative_sensor and index < relative_sensor_node_count:
+                nodes.append(
                     Node(package="aeronet_flight_control", executable="relative_state_sensor_node",
                          namespace=f"uav_{index}", name=f"relative_state_sensor_{index}", output="screen",
                          parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
                                       "vehicle_count": len(AGENTS), "seed": 3100 + index,
                                       "position_sigma_m": 0.03, "velocity_sigma_mps": 0.10,
                                       "max_range_m": 30.0, "rate_hz": 20.0,
-                                      "output_topic": f"{prefix}/relative_state_rx"}]),
+                                      "output_topic": f"{prefix}/relative_state_rx"}]))
+            if use_remote_fusion and use_remote_ci and index < remote_ci_node_count:
+                nodes.append(
                     Node(package="aeronet_flight_control", executable="remote_state_ci_node",
                          namespace=f"uav_{index}", name=f"remote_state_ci_{index}", output="screen",
                          parameters=[{"use_sim_time": True, "vehicle_id": f"uav_{index}",
@@ -116,23 +134,23 @@ def generate_launch_description():
                                       "fused_state_topic": f"{prefix}/fused_remote_estimate",
                                       "control_remote_topic": f"{prefix}/local_rx",
                                       "max_pair_skew_s": 0.05, "max_source_age_s": 0.5,
-                                      "acceleration_spectral_density": 0.25}]),
-                ])
+                                      "acceleration_spectral_density": 0.25}]))
 
-        nodes.append(Node(
-            package="aeronet_flight_control", executable="aeronet_network_emulator_node",
-            name="aeronet_network_emulator", output="screen",
-            parameters=[{
-                "use_sim_time": True, "agent_count": len(AGENTS),
-                "topology": LaunchConfiguration("network_topology"),
-                "packet_loss_probability": LaunchConfiguration("packet_loss_probability"),
-                "latency_ms": LaunchConfiguration("latency_ms"),
-                "bandwidth_bytes_per_s": LaunchConfiguration("bandwidth_bytes_per_s"),
-                "partition_start_s": LaunchConfiguration("partition_start_s"),
-                "partition_duration_s": LaunchConfiguration("partition_duration_s"),
-                "seed": LaunchConfiguration("network_seed"),
-                "telemetry_path": LaunchConfiguration("network_telemetry_path"),
-                "publish_rate_hz": 20.0,
-            }]))
+        if use_network:
+            nodes.append(Node(
+                package="aeronet_flight_control", executable="aeronet_network_emulator_node",
+                name="aeronet_network_emulator", output="screen",
+                parameters=[{
+                    "use_sim_time": True, "agent_count": len(AGENTS),
+                    "topology": LaunchConfiguration("network_topology"),
+                    "packet_loss_probability": LaunchConfiguration("packet_loss_probability"),
+                    "latency_ms": LaunchConfiguration("latency_ms"),
+                    "bandwidth_bytes_per_s": LaunchConfiguration("bandwidth_bytes_per_s"),
+                    "partition_start_s": LaunchConfiguration("partition_start_s"),
+                    "partition_duration_s": LaunchConfiguration("partition_duration_s"),
+                    "seed": LaunchConfiguration("network_seed"),
+                    "telemetry_path": LaunchConfiguration("network_telemetry_path"),
+                    "publish_rate_hz": 20.0,
+                }]))
         return nodes
     return LaunchDescription(arguments + [OpaqueFunction(function=launch_nodes)])

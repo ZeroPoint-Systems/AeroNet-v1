@@ -19,6 +19,7 @@ import rclpy
 from actuator_msgs.msg import Actuators
 from aeronet_state_msgs.msg import RelativeStateObservation, StateEstimate
 from geometry_msgs.msg import PoseWithCovarianceStamped
+from geometry_msgs.msg import WrenchStamped
 from nav_msgs.msg import Odometry
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
@@ -44,6 +45,7 @@ class FleetRecorder(Node):
             "own_state", "remote_state", "fused_state", "relative_observation")}
         self.state_records: list[dict] = []
         self.relative_records: list[dict] = []
+        self.wrench_records: list[list[float | int | str]] = []
         self.frames = 0
         self.snapshot_saved = False
         self.camera_times: list[tuple[int, float]] = []
@@ -57,6 +59,7 @@ class FleetRecorder(Node):
             self.create_subscription(FluidPressure, f"/uav_{i}/barometer", lambda m, i=i: self._sensor("barometer", i, m), qos_profile_sensor_data)
             self.create_subscription(Imu, f"/uav_{i}/imu/measured", lambda m, i=i: self._sensor("imu", i, m), qos_profile_sensor_data)
             self.create_subscription(Actuators, f"/uav_{i}/command/motor_speed", lambda m, i=i: self._sensor("motor", i, m), 20)
+            self.create_subscription(WrenchStamped, f"/uav_{i}/wrench_cmd", lambda m, i=i: self._wrench(i, m), 100)
             self.create_subscription(StateEstimate, f"/uav_{i}/state_estimate",
                                      lambda m, i=i: self._typed_state("own_state", i, m), 40)
             self.create_subscription(StateEstimate, f"/uav_{i}/remote_state_rx",
@@ -131,6 +134,14 @@ class FleetRecorder(Node):
             "covariance_position_velocity_row_major": list(msg.covariance_position_velocity),
             "measurement_model": msg.measurement_model,
         })
+
+    def _wrench(self, agent: int, msg: WrenchStamped) -> None:
+        wrench = msg.wrench
+        self.wrench_records.append([
+            self._time(msg.header.stamp), self.sim_time, agent, msg.header.frame_id,
+            wrench.force.x, wrench.force.y, wrench.force.z,
+            wrench.torque.x, wrench.torque.y, wrench.torque.z,
+        ])
 
     def _sample(self) -> None:
         for i in self.agents:
@@ -226,14 +237,22 @@ def main() -> int:
     parser.add_argument("--partition-duration", type=float, default=0.0)
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--mission", choices=("ring_waypoints", "ring_hover", "radial_outbound"), default="ring_waypoints")
+    parser.add_argument("--controller-state-source", choices=("estimated", "truth"), default="estimated",
+                        help="Use fused estimator odometry or simulator truth for controller odometry; truth is diagnostic only")
     parser.add_argument("--no-cbf", action="store_true", help="Disable decentralised collision-avoidance feedback for an ablation run")
     parser.add_argument("--no-remote-fusion", action="store_true", help="Disable relative sensing and CI nodes for an integration ablation")
+    parser.add_argument("--no-relative-sensor", action="store_true", help="Disable relative-state sensor publishers while retaining CI receivers")
+    parser.add_argument("--no-remote-ci", action="store_true", help="Disable CI receivers while retaining relative-state sensor publishers")
+    parser.add_argument("--relative-sensor-nodes", type=int, default=4, help="Number of relative sensor processes, from zero to four")
+    parser.add_argument("--remote-ci-nodes", type=int, default=4, help="Number of CI receiver processes, from zero to four")
+    parser.add_argument("--no-network", action="store_true", help="Disable the network emulator for a runtime-load ablation")
     parser.add_argument("--world", type=Path, default=root / "robotics/gazebo/worlds/aeronet_multi_uav_arena.sdf")
     parser.add_argument("--output-root", type=Path,
                         default=Path(os.environ.get("AERONET_OUTPUT_ROOT", root / "outputs/multi_uav/runs")))
     args = parser.parse_args()
-    if args.duration <= 0 or args.wall_timeout <= 0 or not 0 <= args.loss <= 1:
-        parser.error("duration and timeout must be positive; loss must be in [0, 1]")
+    if (args.duration <= 0 or args.wall_timeout <= 0 or not 0 <= args.loss <= 1
+            or not 0 <= args.relative_sensor_nodes <= 4 or not 0 <= args.remote_ci_nodes <= 4):
+        parser.error("duration and timeout must be positive; loss and fusion node counts are out of range")
     world = args.world.resolve()
     bridge_config = root / "robotics/gazebo/config/ros_gz_multi_bridge.yaml"
     for path in (world, bridge_config):
@@ -271,7 +290,13 @@ def main() -> int:
         network_csv = out / "data/network_events.csv"
         launch("fleet", ["ros2", "launch", "aeronet_flight_control", "multi_uav_launch.py",
                           f"mission:={args.mission}", f"enable_cbf:={str(not args.no_cbf).lower()}",
+                          f"controller_state_source:={args.controller_state_source}",
                           f"enable_remote_fusion:={str(not args.no_remote_fusion).lower()}",
+                          f"enable_relative_sensor:={str(not (args.no_remote_fusion or args.no_relative_sensor)).lower()}",
+                          f"enable_remote_ci:={str(not (args.no_remote_fusion or args.no_remote_ci)).lower()}",
+                          f"relative_sensor_node_count:={args.relative_sensor_nodes}",
+                          f"remote_ci_node_count:={args.remote_ci_nodes}",
+                          f"enable_network:={str(not args.no_network).lower()}",
                           f"network_topology:={args.topology}", f"packet_loss_probability:={args.loss}",
                           f"latency_ms:={args.latency_ms}", f"bandwidth_bytes_per_s:={args.bandwidth}",
                           f"partition_start_s:={args.partition_start}",
@@ -323,6 +348,12 @@ def main() -> int:
         writer = csv.writer(stream); writer.writerow(columns); writer.writerows(recorder.rows if recorder else [])
     with (out / "data/camera_frame_times.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream); writer.writerow(["frame_index", "time_sim_s"]); writer.writerows(recorder.camera_times if recorder else [])
+    with (out / "data/controller_wrench.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["message_time_sim_s", "record_time_sim_s", "agent_id", "frame_id",
+                         "force_x_n", "force_y_n", "force_z_n", "torque_x_nm",
+                         "torque_y_nm", "torque_z_nm"])
+        writer.writerows(recorder.wrench_records if recorder else [])
     typed_paths = {
         "state_estimates_jsonl": "data/state_estimates.jsonl",
         "relative_observations_jsonl": "data/relative_observations.jsonl",
@@ -332,6 +363,11 @@ def main() -> int:
         with (out / typed_paths[key]).open("w", encoding="utf-8") as stream:
             for record in records:
                 stream.write(json.dumps(record, allow_nan=False, separators=(",", ":")) + "\n")
+    if not network_csv.exists():
+        network_csv.write_text(
+            "time_sim_s,source,target,event,payload_bytes,latency_s,queue_depth\n",
+            encoding="utf-8",
+        )
     manifest = {
         "experiment_id": f"four_uav_{args.mission}",
         "run_id": run_id,
@@ -348,6 +384,7 @@ def main() -> int:
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/se3_flight_controller_node.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/network_emulator_node.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/remote_state_ci_node.cpp",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/relative state sensor node.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/relative_state_sensor_node.py",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/msg/StateEstimate.msg",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/msg/RelativeStateObservation.msg",
@@ -378,7 +415,9 @@ def main() -> int:
         "ros_domain_id": int(domain), "requested_simulation_duration_s": args.duration,
         "observed_simulation_time_s": recorder.sim_time if recorder else 0.0, "wall_duration_s": time.monotonic() - started,
         "mission_profile": args.mission, "cbf_enabled": not args.no_cbf,
+        "controller_state_source": args.controller_state_source,
         "remote_fusion_enabled": not args.no_remote_fusion,
+        "network_enabled": not args.no_network,
         "network": {"topology": args.topology, "packet_loss_probability": args.loss, "latency_ms": args.latency_ms,
                     "bandwidth_bytes_per_s_per_link": args.bandwidth, "partition_start_s": args.partition_start,
                     "partition_duration_s": args.partition_duration, "seed": args.seed},
@@ -389,6 +428,7 @@ def main() -> int:
         "camera_frames": recorder.frames if recorder else 0, "video_exit_code": video_exit,
         "process_exit_codes": exits,
         "telemetry_csv": "data/fleet_telemetry.csv", "network_events_csv": "data/network_events.csv",
+        "controller_wrench_csv": "data/controller_wrench.csv",
         **typed_paths,
         "camera_times_csv": "data/camera_frame_times.csv", "video": "video/arena_overview.mp4",
     }

@@ -11,3 +11,11 @@
 | VAL-THM-02 | Sampled-data identity and threshold campaign | PASS: 108 exact identities, 108 cancellations and 108 numerical above-threshold cases | `/tmp/aeronet theorem discrete verification 20261217.json`; finite settings and orders only. |
 
 **Record:** ASJ
+
+## Fusion process screen
+
+The post hoc seed-4205 screen used the same estimated-state mission with CBF and network disabled. Mission completion passed with no added sensor/CI processes and failed for relative-sensor-only and CI-only configurations, including a single process from either group. Full-group estimated-state control failed, while full-group truth-state control passed. Every condition reached the target simulated duration; all ROS/Gazebo subprocesses exited zero. Remote-state and fused-state record counts were zero in the isolated process conditions.
+
+This is one run per condition and condition order was not randomised. It is evidence of a seed-specific association, not a causal estimate or general stability result. The paired confirmation design and full conditions are recorded in `Fusion process screening 2026-12-17.md`.
+
+**Record:** ASJ

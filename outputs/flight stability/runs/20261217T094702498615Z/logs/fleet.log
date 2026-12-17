@@ -1,0 +1,139 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-20-47-05-228987-27JIBUAM-5CD706-13718
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [13780]
+[INFO] [mocap_sensor_node-2]: process started with pid [13781]
+[INFO] [barometer_sensor_node-3]: process started with pid [13782]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [13783]
+[INFO] [se3_flight_controller_node-5]: process started with pid [13784]
+[INFO] [imu_sensor_node-6]: process started with pid [13785]
+[INFO] [mocap_sensor_node-7]: process started with pid [13786]
+[INFO] [barometer_sensor_node-8]: process started with pid [13787]
+[INFO] [mekf_state_estimator_node-9]: process started with pid [13788]
+[INFO] [se3_flight_controller_node-10]: process started with pid [13789]
+[INFO] [imu_sensor_node-11]: process started with pid [13792]
+[INFO] [mocap_sensor_node-12]: process started with pid [13795]
+[INFO] [barometer_sensor_node-13]: process started with pid [13796]
+[INFO] [mekf_state_estimator_node-14]: process started with pid [13797]
+[INFO] [se3_flight_controller_node-15]: process started with pid [13798]
+[INFO] [imu_sensor_node-16]: process started with pid [13799]
+[INFO] [mocap_sensor_node-17]: process started with pid [13800]
+[INFO] [barometer_sensor_node-18]: process started with pid [13801]
+[INFO] [mekf_state_estimator_node-19]: process started with pid [13804]
+[INFO] [se3_flight_controller_node-20]: process started with pid [13805]
+[se3_flight_controller_node-15] [INFO] [1797500825.591046388] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-5] [INFO] [1797500825.596594089] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-10] [INFO] [1797500825.618601888] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-20] [INFO] [1797500825.713298393] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[se3_flight_controller_node-20] [INFO] [1797500857.833788904] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-10] [INFO] [1797500857.834797671] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [se3_flight_controller_node-20]: sending signal 'SIGINT' to process[se3_flight_controller_node-20]
+[INFO] [mekf_state_estimator_node-19]: sending signal 'SIGINT' to process[mekf_state_estimator_node-19]
+[INFO] [barometer_sensor_node-18]: sending signal 'SIGINT' to process[barometer_sensor_node-18]
+[INFO] [mocap_sensor_node-17]: sending signal 'SIGINT' to process[mocap_sensor_node-17]
+[INFO] [imu_sensor_node-16]: sending signal 'SIGINT' to process[imu_sensor_node-16]
+[ERROR] [barometer_sensor_node-18]: process has died [pid 13801, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_mw6bsl1q'].
+[INFO] [se3_flight_controller_node-15]: sending signal 'SIGINT' to process[se3_flight_controller_node-15]
+[ERROR] [mocap_sensor_node-17]: process has died [pid 13800, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_sr1f69r4'].
+[INFO] [mekf_state_estimator_node-14]: sending signal 'SIGINT' to process[mekf_state_estimator_node-14]
+[ERROR] [imu_sensor_node-16]: process has died [pid 13799, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_yg286w3n'].
+[INFO] [barometer_sensor_node-13]: sending signal 'SIGINT' to process[barometer_sensor_node-13]
+[ERROR] [se3_flight_controller_node-15]: process has died [pid 13798, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_0r4q58zc'].
+[INFO] [mocap_sensor_node-12]: sending signal 'SIGINT' to process[mocap_sensor_node-12]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 13784]
+[INFO] [se3_flight_controller_node-20]: process has finished cleanly [pid 13805]
+[INFO] [imu_sensor_node-11]: sending signal 'SIGINT' to process[imu_sensor_node-11]
+[ERROR] [barometer_sensor_node-13]: process has died [pid 13796, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_hmaouwj_'].
+[INFO] [se3_flight_controller_node-10]: process has finished cleanly [pid 13789]
+[ERROR] [mocap_sensor_node-12]: process has died [pid 13795, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_hvusy66k'].
+[INFO] [mekf_state_estimator_node-9]: sending signal 'SIGINT' to process[mekf_state_estimator_node-9]
+[ERROR] [imu_sensor_node-11]: process has died [pid 13792, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_imr_yw_o'].
+[INFO] [barometer_sensor_node-8]: sending signal 'SIGINT' to process[barometer_sensor_node-8]
+[INFO] [mocap_sensor_node-7]: sending signal 'SIGINT' to process[mocap_sensor_node-7]
+[ERROR] [mekf_state_estimator_node-9]: process has died [pid 13788, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_epkr4822'].
+[INFO] [imu_sensor_node-6]: sending signal 'SIGINT' to process[imu_sensor_node-6]
+[ERROR] [barometer_sensor_node-8]: process has died [pid 13787, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_1tdu8gms'].
+[ERROR] [mocap_sensor_node-7]: process has died [pid 13786, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_f0_r3aeh'].
+[INFO] [mekf_state_estimator_node-4]: sending signal 'SIGINT' to process[mekf_state_estimator_node-4]
+[ERROR] [imu_sensor_node-6]: process has died [pid 13785, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_k_70gp8l'].
+[INFO] [barometer_sensor_node-3]: sending signal 'SIGINT' to process[barometer_sensor_node-3]
+[ERROR] [mekf_state_estimator_node-19]: process has died [pid 13804, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_3 -r __ns:=/uav_3 --params-file /tmp/launch_params__2e_uz89'].
+[INFO] [mocap_sensor_node-2]: sending signal 'SIGINT' to process[mocap_sensor_node-2]
+[ERROR] [mekf_state_estimator_node-4]: process has died [pid 13783, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_s3kcds5i'].
+[INFO] [imu_sensor_node-1]: sending signal 'SIGINT' to process[imu_sensor_node-1]
+[ERROR] [mekf_state_estimator_node-14]: process has died [pid 13797, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_xidqo6zm'].
+[ERROR] [barometer_sensor_node-3]: process has died [pid 13782, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_y3x4db7h'].
+[se3_flight_controller_node-5] [INFO] [1797500857.837217396] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [mocap_sensor_node-2]: process has died [pid 13781, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_udij38ur'].
+[se3_flight_controller_node-15] [INFO] [1797500857.837279218] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [imu_sensor_node-1]: process has died [pid 13780, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_1sg5x9u5'].
+[se3_flight_controller_node-20] [INFO] [1797500857.982065477] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-19] Traceback (most recent call last):
+[mekf_state_estimator_node-19]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 294, in <module>
+[mekf_state_estimator_node-19]     main()
+[mekf_state_estimator_node-19]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 287, in main
+[mekf_state_estimator_node-19]     node.log_stream_summary()
+[mekf_state_estimator_node-19]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 266, in log_stream_summary
+[mekf_state_estimator_node-19]     self.get_logger().info(
+[mekf_state_estimator_node-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 343, in info
+[mekf_state_estimator_node-19]     return self.log(message, LoggingSeverity.INFO, **kwargs)
+[mekf_state_estimator_node-19]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 301, in log
+[mekf_state_estimator_node-19]     caller_id = CallerId()
+[mekf_state_estimator_node-19]                 ^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 59, in __new__
+[mekf_state_estimator_node-19]     frame = _find_caller(inspect.currentframe())
+[mekf_state_estimator_node-19]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 50, in _find_caller
+[mekf_state_estimator_node-19]     file_path = os.path.realpath(inspect.getframeinfo(frame).filename)
+[mekf_state_estimator_node-19]                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "/usr/lib/python3.12/inspect.py", line 1707, in getframeinfo
+[mekf_state_estimator_node-19]     lines, lnum = findsource(frame)
+[mekf_state_estimator_node-19]                   ^^^^^^^^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "/usr/lib/python3.12/inspect.py", line 1071, in findsource
+[mekf_state_estimator_node-19]     file = getsourcefile(object)
+[mekf_state_estimator_node-19]            ^^^^^^^^^^^^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "/usr/lib/python3.12/inspect.py", line 960, in getsourcefile
+[mekf_state_estimator_node-19]     if os.path.exists(filename):
+[mekf_state_estimator_node-19]        ^^^^^^^^^^^^^^^^^^^^^^^^
+[mekf_state_estimator_node-19]   File "<frozen genericpath>", line 19, in exists
+[mekf_state_estimator_node-19] KeyboardInterrupt
+[mekf_state_estimator_node-9] [INFO] [1797500858.026315202] [uav_1.state_estimator_1]: Estimator samples: IMU received=2534, integrated=2528, non-monotonic=0, gaps skipped=5, maximum IMU dt=0.108000 s, MoCap=1647, last MoCap time=14.512, last position innovation=0.012699 m
+[mekf_state_estimator_node-9] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[mekf_state_estimator_node-4] [INFO] [1797500858.033938664] [uav_0.state_estimator_0]: Estimator samples: IMU received=2451, integrated=2446, non-monotonic=0, gaps skipped=4, maximum IMU dt=0.196000 s, MoCap=1601, last MoCap time=14.512, last position innovation=0.007499 m
+[mekf_state_estimator_node-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[mekf_state_estimator_node-14] [INFO] [1797500858.103412592] [uav_2.state_estimator_2]: Estimator samples: IMU received=2560, integrated=2492, non-monotonic=0, gaps skipped=1, maximum IMU dt=0.056000 s, MoCap=1486, last MoCap time=14.52, last position innovation=0.007895 m
+[mekf_state_estimator_node-14] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[mekf_state_estimator_node-14] Traceback (most recent call last):
+[mekf_state_estimator_node-14]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 294, in <module>
+[mekf_state_estimator_node-14]     main()
+[mekf_state_estimator_node-14]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node", line 288, in main
+[mekf_state_estimator_node-14]     node.destroy_node()
+[mekf_state_estimator_node-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[mekf_state_estimator_node-14]     self.destroy_service(self._services[0])
+[mekf_state_estimator_node-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[mekf_state_estimator_node-14]     service.destroy()
+[mekf_state_estimator_node-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[mekf_state_estimator_node-14]     self.__service.destroy_when_not_in_use()
+[mekf_state_estimator_node-14] KeyboardInterrupt
+[imu_sensor_node-6] Traceback (most recent call last):
+[imu_sensor_node-6]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+[imu_sensor_node-6]     main()
+[imu_sensor_node-6]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 65, in main
+[imu_sensor_node-6]     rclpy.spin(node)
+[imu_sensor_node-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[imu_sensor_node-6]     executor.spin_once()
+[imu_sensor_node-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[imu_sensor_node-6]     self._spin_once_impl(timeout_sec)
+[imu_sensor_node-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[imu_sensor_node-6]     raise handler.exception()
+[imu_sensor_node-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[imu_sensor_node-6]     result = coro.send(None)
+[imu_sensor_node-6]              ^^^^^^^^^^^^^^^
+[imu_sensor_node-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[imu_sensor_node-6]     call_coroutine = take_from_wait_list(entity)
+[imu_sensor_node-6]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[imu_sensor_node-6]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[imu_sensor_node-6]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-6] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
