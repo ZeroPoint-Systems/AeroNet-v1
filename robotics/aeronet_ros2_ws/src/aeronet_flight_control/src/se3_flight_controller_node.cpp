@@ -310,8 +310,8 @@ private:
         geometry_msgs::msg::WrenchStamped out;
         out.header.stamp = now();
         out.header.frame_id = "base_link";
-        out.wrench.force.x = p_ref.x() - p_.x();
-        out.wrench.force.y = p_ref.y() - p_.y();
+        out.wrench.force.x = 0.0;
+        out.wrench.force.y = 0.0;
         out.wrench.force.z = thrust;
         out.wrench.torque.x = torque.x();
         out.wrench.torque.y = torque.y();

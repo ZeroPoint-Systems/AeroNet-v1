@@ -44,6 +44,10 @@ target_link_libraries(remote_state_ci_node aeronet_core Eigen3::Eigen)
 ament_target_dependencies(remote_state_ci_node rclcpp nav_msgs aeronet_state_msgs)
 target_compile_options(remote_state_ci_node PRIVATE -Wall -Wextra)
 
+add_executable(relative_state_sensor_node "src/relative state sensor node.cpp")
+ament_target_dependencies(relative_state_sensor_node rclcpp nav_msgs aeronet_state_msgs)
+target_compile_options(relative_state_sensor_node PRIVATE -Wall -Wextra)
+
 ament_get_python_install_dir(PYTHON_INSTALL_DIR)
 set(AMENT_CMAKE_ENVIRONMENT_HOOKS_DESC_pythonpath
   "prepend-non-duplicate;PYTHONPATH;${PYTHON_INSTALL_DIR}")
@@ -70,12 +74,8 @@ install(PROGRAMS scripts/mekf_state_estimator_node.py
   DESTINATION lib/${PROJECT_NAME}
   RENAME mekf_state_estimator_node
 )
-install(PROGRAMS scripts/relative_state_sensor_node.py
-  DESTINATION lib/${PROJECT_NAME}
-  RENAME relative_state_sensor_node
-)
-
-install(TARGETS se3_flight_controller_node aeronet_network_emulator_node remote_state_ci_node
+install(TARGETS se3_flight_controller_node aeronet_network_emulator_node
+  remote_state_ci_node relative_state_sensor_node
   DESTINATION lib/${PROJECT_NAME}
 )
 

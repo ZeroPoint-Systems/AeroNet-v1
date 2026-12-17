@@ -1,0 +1,6 @@
+Result: PASS
+Valid samples: 4802
+Invalid samples: 0
+Frame: base_link
+Maximum lateral force: 0 N
+Vertical thrust and all three body torques must be finite; thrust must be non-negative.
