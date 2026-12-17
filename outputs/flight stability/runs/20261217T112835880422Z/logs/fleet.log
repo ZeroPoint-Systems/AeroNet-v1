@@ -1,0 +1,112 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-22-28-40-427050-27JIBUAM-5CD706-26708
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [26768]
+[INFO] [mocap_sensor_node-2]: process started with pid [26769]
+[INFO] [barometer_sensor_node-3]: process started with pid [26770]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [26771]
+[INFO] [se3_flight_controller_node-5]: process started with pid [26772]
+[INFO] [remote_state_ci_node-6]: process started with pid [26773]
+[INFO] [imu_sensor_node-7]: process started with pid [26774]
+[INFO] [mocap_sensor_node-8]: process started with pid [26775]
+[INFO] [barometer_sensor_node-9]: process started with pid [26776]
+[INFO] [mekf_state_estimator_node-10]: process started with pid [26777]
+[INFO] [se3_flight_controller_node-11]: process started with pid [26780]
+[INFO] [remote_state_ci_node-12]: process started with pid [26784]
+[INFO] [imu_sensor_node-13]: process started with pid [26785]
+[INFO] [mocap_sensor_node-14]: process started with pid [26786]
+[INFO] [barometer_sensor_node-15]: process started with pid [26789]
+[INFO] [mekf_state_estimator_node-16]: process started with pid [26790]
+[INFO] [se3_flight_controller_node-17]: process started with pid [26791]
+[INFO] [remote_state_ci_node-18]: process started with pid [26792]
+[INFO] [imu_sensor_node-19]: process started with pid [26838]
+[INFO] [mocap_sensor_node-20]: process started with pid [26839]
+[INFO] [barometer_sensor_node-21]: process started with pid [26846]
+[INFO] [mekf_state_estimator_node-22]: process started with pid [26848]
+[INFO] [se3_flight_controller_node-23]: process started with pid [26855]
+[INFO] [remote_state_ci_node-24]: process started with pid [26858]
+[INFO] [relative_state_sensor_node-25]: process started with pid [26859]
+[INFO] [aeronet_network_emulator_node-26]: process started with pid [26869]
+[se3_flight_controller_node-5] [INFO] [1797506921.096723181] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[remote_state_ci_node-12] [INFO] [1797506921.489712851] [uav_1.remote_state_ci_1]: same-target CI receiver ready for vehicle uav_1
+[remote_state_ci_node-6] [INFO] [1797506921.924827294] [uav_0.remote_state_ci_0]: same-target CI receiver ready for vehicle uav_0
+[remote_state_ci_node-18] [INFO] [1797506922.534175819] [uav_2.remote_state_ci_2]: same-target CI receiver ready for vehicle uav_2
+[remote_state_ci_node-24] [INFO] [1797506922.707627402] [uav_3.remote_state_ci_3]: same-target CI receiver ready for vehicle uav_3
+[se3_flight_controller_node-23] [INFO] [1797506922.708623585] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-11] [INFO] [1797506922.713882574] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-17] [INFO] [1797506923.137790736] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[aeronet_network_emulator_node-26] [INFO] [1797506923.304449924] [aeronet_network_emulator]: network emulator ready: agents=4 topology=ring loss=0.000 latency=0.000 ms bandwidth=0.0 B/s
+[se3_flight_controller_node-23] [WARN] [1797507048.259289328] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 0.2101 N/Nm
+[se3_flight_controller_node-11] [WARN] [1797507054.982474058] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 0.4802 N/Nm
+[mekf_state_estimator_node-22] [WARN] [1797507057.095969523] [uav_3.state_estimator_3]: Ignoring invalid barometer measurement: altitude or time is outside the atmosphere model
+[mekf_state_estimator_node-10] [WARN] [1797507059.174321369] [uav_1.state_estimator_1]: Ignoring invalid barometer measurement: altitude or time is outside the atmosphere model
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[mekf_state_estimator_node-4] [INFO] [1797507089.006221271] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [remote_state_ci_node-12]: process has finished cleanly [pid 26784]
+[INFO] [relative_state_sensor_node-25]: process has finished cleanly [pid 26859]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 26772]
+[INFO] [mekf_state_estimator_node-10]: process has finished cleanly [pid 26777]
+[INFO] [aeronet_network_emulator_node-26]: process has finished cleanly [pid 26869]
+[remote_state_ci_node-6] [INFO] [1797507089.007304869] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-17] [INFO] [1797507089.007435604] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [se3_flight_controller_node-23]: process has finished cleanly [pid 26855]
+[INFO] [imu_sensor_node-1]: process has finished cleanly [pid 26768]
+[INFO] [barometer_sensor_node-3]: process has finished cleanly [pid 26770]
+[mekf_state_estimator_node-10] [INFO] [1797507089.010986049] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-10] [INFO] [1797507089.012652703] [uav_1.state_estimator_1]: MEKF input diagnostics vehicle=uav_1 IMU received=2135 integrated=2130 gaps_skipped=4 nonmonotonic=0 max_dt=0.076000 age={n=2135,max_s=0.088,future=32,bins_4_8_12_20_50_100ms_gt=1164:429:214:232:62:2:0}; MoCap updates=1430 nonmonotonic=0 age={n=1431,max_s=0.056,future=19,bins_4_8_12_20_50_100ms_gt=664:321:190:147:88:2:0}; barometer updates=1386 nonmonotonic=0 age={n=1397,max_s=0.044,future=30,bins_4_8_12_20_50_100ms_gt=770:284:139:97:77:0:0}
+[INFO] [se3_flight_controller_node-17]: process has finished cleanly [pid 26791]
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 26771]
+[INFO] [remote_state_ci_node-24]: process has finished cleanly [pid 26858]
+[INFO] [se3_flight_controller_node-11]: process has finished cleanly [pid 26780]
+[INFO] [remote_state_ci_node-6]: process has finished cleanly [pid 26773]
+[se3_flight_controller_node-11] [INFO] [1797507089.013130213] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [remote_state_ci_node-18]: process has finished cleanly [pid 26792]
+[INFO] [mocap_sensor_node-2]: process has finished cleanly [pid 26769]
+[INFO] [mocap_sensor_node-20]: process has finished cleanly [pid 26839]
+[INFO] [mekf_state_estimator_node-16]: process has finished cleanly [pid 26790]
+[relative_state_sensor_node-25] [INFO] [1797507089.016154359] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-25] [INFO] [1797507089.020019428] [relative_state_sensor_fleet]: Relative sensor diagnostics vehicles=4 observers=4 odometry_received=6965 observations_published=3480
+[INFO] [barometer_sensor_node-9]: process has finished cleanly [pid 26776]
+[INFO] [imu_sensor_node-19]: process has finished cleanly [pid 26838]
+[INFO] [barometer_sensor_node-15]: process has finished cleanly [pid 26789]
+[INFO] [mekf_state_estimator_node-22]: sending signal 'SIGINT' to process[mekf_state_estimator_node-22]
+[INFO] [mekf_state_estimator_node-22]: process has finished cleanly [pid 26848]
+[INFO] [barometer_sensor_node-21]: sending signal 'SIGINT' to process[barometer_sensor_node-21]
+[INFO] [barometer_sensor_node-21]: process has finished cleanly [pid 26846]
+[INFO] [imu_sensor_node-7]: process has finished cleanly [pid 26774]
+[INFO] [mocap_sensor_node-8]: process has finished cleanly [pid 26775]
+[INFO] [mocap_sensor_node-14]: sending signal 'SIGINT' to process[mocap_sensor_node-14]
+[INFO] [mocap_sensor_node-14]: process has finished cleanly [pid 26786]
+[INFO] [imu_sensor_node-13]: sending signal 'SIGINT' to process[imu_sensor_node-13]
+[ERROR] [imu_sensor_node-13]: process has died [pid 26785, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_z7qcfvbm'].
+[aeronet_network_emulator_node-26] [INFO] [1797507089.023280008] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-5] [INFO] [1797507089.024175035] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-16] [INFO] [1797507089.025075670] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-16] [INFO] [1797507089.040202411] [uav_2.state_estimator_2]: MEKF input diagnostics vehicle=uav_2 IMU received=2158 integrated=2126 gaps_skipped=3 nonmonotonic=0 max_dt=0.060000 age={n=2158,max_s=0.042,future=28,bins_4_8_12_20_50_100ms_gt=1117:471:249:230:63:0:0}; MoCap updates=1423 nonmonotonic=0 age={n=1424,max_s=0.046,future=19,bins_4_8_12_20_50_100ms_gt=618:333:197:155:102:0:0}; barometer updates=1408 nonmonotonic=0 age={n=1434,max_s=0.046,future=21,bins_4_8_12_20_50_100ms_gt=789:297:172:98:57:0:0}
+[se3_flight_controller_node-23] [INFO] [1797507089.027048536] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-12] [INFO] [1797507089.027947011] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797507089.039137298] [uav_0.state_estimator_0]: MEKF input diagnostics vehicle=uav_0 IMU received=2204 integrated=2185 gaps_skipped=3 nonmonotonic=0 max_dt=0.076000 age={n=2204,max_s=0.074,future=22,bins_4_8_12_20_50_100ms_gt=1087:462:279:283:68:3:0}; MoCap updates=1470 nonmonotonic=0 age={n=1471,max_s=0.062,future=12,bins_4_8_12_20_50_100ms_gt=691:303:195:173:95:2:0}; barometer updates=1342 nonmonotonic=0 age={n=1353,max_s=0.054,future=21,bins_4_8_12_20_50_100ms_gt=727:303:139:101:61:1:0}
+[mekf_state_estimator_node-22] [INFO] [1797507089.068963418] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-22] [INFO] [1797507089.073867121] [uav_3.state_estimator_3]: MEKF input diagnostics vehicle=uav_3 IMU received=2232 integrated=2205 gaps_skipped=3 nonmonotonic=0 max_dt=0.068000 age={n=2232,max_s=0.054,future=33,bins_4_8_12_20_50_100ms_gt=1225:447:229:230:66:2:0}; MoCap updates=1483 nonmonotonic=0 age={n=1484,max_s=0.046,future=19,bins_4_8_12_20_50_100ms_gt=700:311:185:164:105:0:0}; barometer updates=1349 nonmonotonic=0 age={n=1350,max_s=0.044,future=14,bins_4_8_12_20_50_100ms_gt=759:302:135:89:51:0:0}
+[remote_state_ci_node-18] [INFO] [1797507089.095341380] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-24] [INFO] [1797507089.185769249] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[imu_sensor_node-13] Traceback (most recent call last):
+[imu_sensor_node-13]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+[imu_sensor_node-13]     main()
+[imu_sensor_node-13]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 65, in main
+[imu_sensor_node-13]     rclpy.spin(node)
+[imu_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[imu_sensor_node-13]     executor.spin_once()
+[imu_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[imu_sensor_node-13]     self._spin_once_impl(timeout_sec)
+[imu_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[imu_sensor_node-13]     raise handler.exception()
+[imu_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[imu_sensor_node-13]     result = coro.send(None)
+[imu_sensor_node-13]              ^^^^^^^^^^^^^^^
+[imu_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[imu_sensor_node-13]     call_coroutine = take_from_wait_list(entity)
+[imu_sensor_node-13]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[imu_sensor_node-13]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[imu_sensor_node-13]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-13] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)

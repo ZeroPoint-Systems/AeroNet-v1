@@ -1,0 +1,173 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-22-48-32-263252-27JIBUAM-5CD706-28139
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [28169]
+[INFO] [mocap_sensor_node-2]: process started with pid [28170]
+[INFO] [barometer_sensor_node-3]: process started with pid [28171]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [28172]
+[INFO] [se3_flight_controller_node-5]: process started with pid [28173]
+[INFO] [imu_sensor_node-6]: process started with pid [28174]
+[INFO] [mocap_sensor_node-7]: process started with pid [28175]
+[INFO] [barometer_sensor_node-8]: process started with pid [28176]
+[INFO] [mekf_state_estimator_node-9]: process started with pid [28177]
+[INFO] [se3_flight_controller_node-10]: process started with pid [28178]
+[INFO] [imu_sensor_node-11]: process started with pid [28179]
+[INFO] [mocap_sensor_node-12]: process started with pid [28180]
+[INFO] [barometer_sensor_node-13]: process started with pid [28181]
+[INFO] [mekf_state_estimator_node-14]: process started with pid [28182]
+[INFO] [se3_flight_controller_node-15]: process started with pid [28183]
+[INFO] [imu_sensor_node-16]: process started with pid [28184]
+[INFO] [mocap_sensor_node-17]: process started with pid [28185]
+[INFO] [barometer_sensor_node-18]: process started with pid [28191]
+[INFO] [mekf_state_estimator_node-19]: process started with pid [28193]
+[INFO] [se3_flight_controller_node-20]: process started with pid [28194]
+[se3_flight_controller_node-15] [INFO] [1797508113.243766667] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-10] [INFO] [1797508113.440051366] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-20] [INFO] [1797508113.440272356] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-5] [INFO] [1797508113.482328499] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [se3_flight_controller_node-20]: sending signal 'SIGINT' to process[se3_flight_controller_node-20]
+[INFO] [mekf_state_estimator_node-19]: sending signal 'SIGINT' to process[mekf_state_estimator_node-19]
+[INFO] [barometer_sensor_node-18]: sending signal 'SIGINT' to process[barometer_sensor_node-18]
+[INFO] [mocap_sensor_node-17]: sending signal 'SIGINT' to process[mocap_sensor_node-17]
+[INFO] [imu_sensor_node-16]: sending signal 'SIGINT' to process[imu_sensor_node-16]
+[INFO] [se3_flight_controller_node-15]: sending signal 'SIGINT' to process[se3_flight_controller_node-15]
+[ERROR] [mocap_sensor_node-17]: process has died [pid 28185, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_kjyqobep'].
+[INFO] [mekf_state_estimator_node-14]: sending signal 'SIGINT' to process[mekf_state_estimator_node-14]
+[ERROR] [imu_sensor_node-16]: process has died [pid 28184, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_iss7no5v'].
+[INFO] [barometer_sensor_node-13]: sending signal 'SIGINT' to process[barometer_sensor_node-13]
+[ERROR] [se3_flight_controller_node-15]: process has died [pid 28183, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_0_i6d5zp'].
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 28172]
+[ERROR] [mekf_state_estimator_node-14]: process has died [pid 28182, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_3v4fcmmk'].
+[INFO] [mocap_sensor_node-12]: sending signal 'SIGINT' to process[mocap_sensor_node-12]
+[INFO] [imu_sensor_node-11]: sending signal 'SIGINT' to process[imu_sensor_node-11]
+[INFO] [se3_flight_controller_node-20]: process has finished cleanly [pid 28194]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 28173]
+[INFO] [se3_flight_controller_node-10]: process has finished cleanly [pid 28178]
+[INFO] [mekf_state_estimator_node-19]: process has finished cleanly [pid 28193]
+[ERROR] [mocap_sensor_node-12]: process has died [pid 28180, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_60wrherp'].
+[INFO] [mekf_state_estimator_node-9]: process has finished cleanly [pid 28177]
+[ERROR] [imu_sensor_node-11]: process has died [pid 28179, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_o_dv5py8'].
+[INFO] [barometer_sensor_node-8]: sending signal 'SIGINT' to process[barometer_sensor_node-8]
+[INFO] [mocap_sensor_node-7]: sending signal 'SIGINT' to process[mocap_sensor_node-7]
+[ERROR] [barometer_sensor_node-18]: process has died [pid 28191, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_b9h1glfl'].
+[INFO] [imu_sensor_node-6]: sending signal 'SIGINT' to process[imu_sensor_node-6]
+[ERROR] [barometer_sensor_node-8]: process has died [pid 28176, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_hz5lrwef'].
+[ERROR] [mocap_sensor_node-7]: process has died [pid 28175, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_4mwofnpd'].
+[ERROR] [imu_sensor_node-6]: process has died [pid 28174, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_npbm3913'].
+[INFO] [barometer_sensor_node-3]: sending signal 'SIGINT' to process[barometer_sensor_node-3]
+[INFO] [mocap_sensor_node-2]: sending signal 'SIGINT' to process[mocap_sensor_node-2]
+[INFO] [imu_sensor_node-1]: sending signal 'SIGINT' to process[imu_sensor_node-1]
+[ERROR] [barometer_sensor_node-3]: process has died [pid 28171, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params__q1p49g0'].
+[se3_flight_controller_node-5] [INFO] [1797508164.069969533] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [mocap_sensor_node-2]: process has died [pid 28170, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_f3pwvmjv'].
+[se3_flight_controller_node-15] [INFO] [1797508164.070002147] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-14] [INFO] [1797508164.069995613] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-14] [INFO] [1797508164.071855827] [uav_2.state_estimator_2]: MEKF input diagnostics vehicle=uav_2 IMU received=2545 integrated=2544 gaps_skipped=0 nonmonotonic=0 max_dt=0.028000 age={n=2545,max_s=0.034,future=34,bins_4_8_12_20_50_100ms_gt=1482:599:244:166:20:0:0}; MoCap updates=1622 nonmonotonic=0 age={n=1623,max_s=0.032,future=18,bins_4_8_12_20_50_100ms_gt=842:436:211:86:30:0:0}; barometer updates=1614 nonmonotonic=0 age={n=1615,max_s=0.038,future=22,bins_4_8_12_20_50_100ms_gt=1007:379:151:43:13:0:0}
+[ERROR] [imu_sensor_node-1]: process has died [pid 28169, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_fdga_7zq'].
+[se3_flight_controller_node-20] [INFO] [1797508164.072712437] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-10] [INFO] [1797508164.072868235] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-9] [INFO] [1797508164.073775632] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-9] [INFO] [1797508164.074353147] [uav_1.state_estimator_1]: MEKF input diagnostics vehicle=uav_1 IMU received=2682 integrated=2681 gaps_skipped=0 nonmonotonic=0 max_dt=0.032000 age={n=2682,max_s=0.034,future=31,bins_4_8_12_20_50_100ms_gt=1567:624:258:176:26:0:0}; MoCap updates=1670 nonmonotonic=0 age={n=1671,max_s=0.034,future=21,bins_4_8_12_20_50_100ms_gt=964:378:184:98:26:0:0}; barometer updates=1490 nonmonotonic=0 age={n=1491,max_s=0.026,future=15,bins_4_8_12_20_50_100ms_gt=881:381:159:44:11:0:0}
+[mekf_state_estimator_node-4] [INFO] [1797508164.074396670] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797508164.093805053] [uav_0.state_estimator_0]: MEKF input diagnostics vehicle=uav_0 IMU received=2623 integrated=2622 gaps_skipped=0 nonmonotonic=0 max_dt=0.028000 age={n=2623,max_s=0.034,future=26,bins_4_8_12_20_50_100ms_gt=1316:776:280:191:34:0:0}; MoCap updates=1562 nonmonotonic=0 age={n=1563,max_s=0.038,future=16,bins_4_8_12_20_50_100ms_gt=733:443:249:98:24:0:0}; barometer updates=1625 nonmonotonic=0 age={n=1626,max_s=0.032,future=27,bins_4_8_12_20_50_100ms_gt=968:405:158:53:15:0:0}
+[mekf_state_estimator_node-19] [INFO] [1797508164.076051581] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-19] [INFO] [1797508164.076477732] [uav_3.state_estimator_3]: MEKF input diagnostics vehicle=uav_3 IMU received=2642 integrated=2641 gaps_skipped=0 nonmonotonic=0 max_dt=0.028000 age={n=2642,max_s=0.028,future=34,bins_4_8_12_20_50_100ms_gt=1654:578:209:152:15:0:0}; MoCap updates=1632 nonmonotonic=0 age={n=1633,max_s=0.03,future=18,bins_4_8_12_20_50_100ms_gt=936:412:161:92:14:0:0}; barometer updates=1603 nonmonotonic=0 age={n=1603,max_s=0.032,future=30,bins_4_8_12_20_50_100ms_gt=1041:344:141:39:8:0:0}
+[se3_flight_controller_node-20] [INFO] [1797508164.226382529] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-19] [INFO] [1797508164.265448014] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[barometer_sensor_node-18] Traceback (most recent call last):
+[barometer_sensor_node-18]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-18]     main()
+[barometer_sensor_node-18]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 80, in main
+[barometer_sensor_node-18]     node.destroy_node()
+[barometer_sensor_node-18]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[barometer_sensor_node-18]     self.__node.destroy_when_not_in_use()
+[barometer_sensor_node-18] KeyboardInterrupt
+[barometer_sensor_node-13] Traceback (most recent call last):
+[barometer_sensor_node-13]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-13]     main()
+[barometer_sensor_node-13]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 73, in main
+[barometer_sensor_node-13]     rclpy.spin(node)
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[barometer_sensor_node-13]     executor.spin_once()
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[barometer_sensor_node-13]     self._spin_once_impl(timeout_sec)
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[barometer_sensor_node-13]     raise handler.exception()
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[barometer_sensor_node-13]     result = coro.send(None)
+[barometer_sensor_node-13]              ^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[barometer_sensor_node-13]     call_coroutine = take_from_wait_list(entity)
+[barometer_sensor_node-13]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[barometer_sensor_node-13]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[barometer_sensor_node-13]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[barometer_sensor_node-13] Error in sys.excepthook:
+[barometer_sensor_node-13] Traceback (most recent call last):
+[barometer_sensor_node-13]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[barometer_sensor_node-13]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[barometer_sensor_node-13]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[barometer_sensor_node-13]     import apport.report
+[barometer_sensor_node-13]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[barometer_sensor_node-13]     from apport.packaging_impl import impl as packaging
+[barometer_sensor_node-13]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 33, in <module>
+[barometer_sensor_node-13]     impl = load_packaging_implementation()
+[barometer_sensor_node-13]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 27, in load_packaging_implementation
+[barometer_sensor_node-13]     module = importlib.import_module(
+[barometer_sensor_node-13]              ^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[barometer_sensor_node-13]     return _bootstrap._gcd_import(name[level:], package, level)
+[barometer_sensor_node-13]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/apt_dpkg.py", line 46, in <module>
+[barometer_sensor_node-13]     import urllib.request
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/urllib/request.py", line 88, in <module>
+[barometer_sensor_node-13]     import http.client
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/http/client.py", line 71, in <module>
+[barometer_sensor_node-13]     import email.parser
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/email/parser.py", line 12, in <module>
+[barometer_sensor_node-13]     from email.feedparser import FeedParser, BytesFeedParser
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/email/feedparser.py", line 27, in <module>
+[barometer_sensor_node-13]     from email._policybase import compat32
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/email/_policybase.py", line 9, in <module>
+[barometer_sensor_node-13]     from email.utils import _has_surrogates
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/email/utils.py", line 29, in <module>
+[barometer_sensor_node-13]     import socket
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/socket.py", line 91, in <module>
+[barometer_sensor_node-13]     IntFlag._convert_(
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/enum.py", line 949, in _convert_
+[barometer_sensor_node-13]     cls = _simple_enum(etype=cls, boundary=boundary or KEEP)(tmp_cls)
+[barometer_sensor_node-13]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/enum.py", line 1758, in convert_class
+[ERROR] [barometer_sensor_node-13]: process has died [pid 28181, exit code 1, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_5do12k3n'].
+[barometer_sensor_node-13]     enum_class = type(cls_name, (etype, ), body, boundary=boundary, _simple=True)
+[barometer_sensor_node-13]                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/usr/lib/python3.12/enum.py", line 535, in __new__
+[barometer_sensor_node-13]     return super().__new__(metacls, cls, bases, classdict, **kwds)
+[barometer_sensor_node-13]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13] KeyboardInterrupt
+[barometer_sensor_node-13] 
+[barometer_sensor_node-13] Original exception was:
+[barometer_sensor_node-13] Traceback (most recent call last):
+[barometer_sensor_node-13]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-13]     main()
+[barometer_sensor_node-13]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 73, in main
+[barometer_sensor_node-13]     rclpy.spin(node)
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[barometer_sensor_node-13]     executor.spin_once()
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[barometer_sensor_node-13]     self._spin_once_impl(timeout_sec)
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[barometer_sensor_node-13]     raise handler.exception()
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[barometer_sensor_node-13]     result = coro.send(None)
+[barometer_sensor_node-13]              ^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[barometer_sensor_node-13]     call_coroutine = take_from_wait_list(entity)
+[barometer_sensor_node-13]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[barometer_sensor_node-13]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[barometer_sensor_node-13]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-13] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
