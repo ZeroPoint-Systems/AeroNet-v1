@@ -229,6 +229,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--duration", type=float, default=14.5)
     parser.add_argument("--wall-timeout", type=float, default=180.0)
+    parser.add_argument("--shutdown-timeout", type=float, default=60.0,
+                        help="Seconds allowed for each process to exit after SIGINT")
     parser.add_argument("--topology", choices=("ring", "line", "star", "fully_connected"), default="ring")
     parser.add_argument("--loss", type=float, default=0.0)
     parser.add_argument("--latency-ms", type=float, default=0.0)
@@ -250,7 +252,8 @@ def main() -> int:
     parser.add_argument("--output-root", type=Path,
                         default=Path(os.environ.get("AERONET_OUTPUT_ROOT", root / "outputs/multi_uav/runs")))
     args = parser.parse_args()
-    if (args.duration <= 0 or args.wall_timeout <= 0 or not 0 <= args.loss <= 1
+    if (args.duration <= 0 or args.wall_timeout <= 0 or args.shutdown_timeout <= 0
+            or not 0 <= args.loss <= 1
             or not 0 <= args.relative_sensor_nodes <= 4 or not 0 <= args.remote_ci_nodes <= 4):
         parser.error("duration and timeout must be positive; loss and fusion node counts are out of range")
     world = args.world.resolve()
@@ -326,7 +329,7 @@ def main() -> int:
                     pass
         for name, process in procs.items():
             try:
-                process.wait(timeout=25)
+                process.wait(timeout=args.shutdown_timeout)
             except subprocess.TimeoutExpired:
                 os.killpg(process.pid, signal.SIGKILL)
                 process.wait(timeout=5)
@@ -394,6 +397,7 @@ def main() -> int:
                 root / "simulation/cpp/core/src/covariance_intersection.cpp",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/launch/multi_uav_launch.py",
                 root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/mekf_state_estimator_node.py",
+                root / "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/mekf state estimator node.cpp",
                 root / "aerospace/estimation/mekf_se3.py",
                 root / "robotics/gazebo/run_multi_uav_sitl.py",
                 world,
@@ -413,7 +417,9 @@ def main() -> int:
             "gcc": version_output("g++", "--version"),
         },
         "ros_domain_id": int(domain), "requested_simulation_duration_s": args.duration,
-        "observed_simulation_time_s": recorder.sim_time if recorder else 0.0, "wall_duration_s": time.monotonic() - started,
+        "observed_simulation_time_s": recorder.sim_time if recorder else 0.0,
+        "wall_duration_s": time.monotonic() - started,
+        "process_shutdown_timeout_s": args.shutdown_timeout,
         "mission_profile": args.mission, "cbf_enabled": not args.no_cbf,
         "controller_state_source": args.controller_state_source,
         "remote_fusion_enabled": not args.no_remote_fusion,

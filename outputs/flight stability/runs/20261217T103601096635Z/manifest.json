@@ -1,0 +1,190 @@
+{
+  "experiment_id": "four_uav_ring_waypoints",
+  "run_id": "20261217T103601096635Z",
+  "created_utc": "2026-12-17T10:36:35.632159+00:00",
+  "evidence_level": "simulated",
+  "world": "/mnt/c/Users/Adil/aeronet/AeroNet/robotics/gazebo/worlds/aeronet_multi_uav_arena.sdf",
+  "world_sha256": "7e5d4bda951614995b1486efe34bac285ec349326a6f06c52502eecbed1d49b5",
+  "bridge_config": "/mnt/c/Users/Adil/aeronet/AeroNet/robotics/gazebo/config/ros_gz_multi_bridge.yaml",
+  "bridge_config_sha256": "a523428b8df9d659f9f5acb25608339a010f431d7c3ac2b2f28c499631d702ba",
+  "source_revision": "d33f6da3acfc512b4dfdbb97524451c222f23ddb",
+  "source_file_sha256": {
+    "simulation/cpp/core/include/aeronet/control/multirotor_allocator.hpp": "72de18226d7eca13618019445283692105406a07c5e33cced51a7c01942ce5e6",
+    "simulation/cpp/core/src/multirotor_allocator.cpp": "d6ee3f577a38d29e5f507a858c08963ee25de467427f573c30de6159a14dfe3d",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/se3_flight_controller_node.cpp": "dcef56224fb29d27f246633d9651aedc72267c278344d57fe06974db6b9c4a82",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/network_emulator_node.cpp": "bcebca408ea03a4aace17a50340614fcc766fb458672b019f0867ee9ef7d7b07",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/remote_state_ci_node.cpp": "cb67c3b3b2890ae2c287eed81fc98dea23f26510ee866b0fca5b66d576c21c46",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/src/relative state sensor node.cpp": "a79433ce332de6cd4acabacec68963fe82b826f11b7b647ce1d135025eb14b86",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/relative_state_sensor_node.py": "2dc36da8dde14adf109fa995b8d36d788b9614728f60751f9bcc0c92d621c569",
+    "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/msg/StateEstimate.msg": "489e1762335bd6983a75b127b2dafdc820db26ef82004ddb91419288ed213bb7",
+    "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/msg/RelativeStateObservation.msg": "c22961c6cbdfe74c4a86d931cd0163c45a0fa25fb616f7d531eb473a2653422a",
+    "robotics/aeronet_ros2_ws/src/aeronet_state_msgs/CMakeLists.txt": "567f93af0068a686fd097b3555e8e628f54aa1192029cb7e71c111f44da90185",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/CMakeLists.txt": "374a276999b5dcf5ea14409f9a33a55cf2b1bb30ab4ea4839017c17df30516f8",
+    "simulation/cpp/core/include/aeronet/estimation/covariance_intersection.hpp": "40296ec6284d485f929a157160172def17b230d928926137c1c0262b00e539f8",
+    "simulation/cpp/core/src/covariance_intersection.cpp": "c491fbdc2106e113c5dcb212f93a2a8fcd381a1962432251adbe5ef5606b2ddf",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/launch/multi_uav_launch.py": "b356ee238e662cba6db895e624d17fc39c8065cd6f3332c9de7f7a383bcc1ad9",
+    "robotics/aeronet_ros2_ws/src/aeronet_flight_control/scripts/mekf_state_estimator_node.py": "c9a44d7b8da3435704995bfb81c10929fa660d8184d892eb670a8894f9162eb3",
+    "aerospace/estimation/mekf_se3.py": "209c99232a9235eb893d40207addd8495f22c3afbc7a231ca59cc029ac2d43f1",
+    "robotics/gazebo/run_multi_uav_sitl.py": "fa39ee6f2cd93f0324d0e3f7998997b80937187fd87266ceac0dc0b0365ee771",
+    "robotics/gazebo/worlds/aeronet_multi_uav_arena.sdf": "7e5d4bda951614995b1486efe34bac285ec349326a6f06c52502eecbed1d49b5",
+    "robotics/gazebo/config/ros_gz_multi_bridge.yaml": "a523428b8df9d659f9f5acb25608339a010f431d7c3ac2b2f28c499631d702ba"
+  },
+  "source_tree_changes_present": true,
+  "software_versions": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "ros_distro": "jazzy",
+    "gazebo_sim": "Gazebo Sim, version 8.15.0",
+    "gcc": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0"
+  },
+  "ros_domain_id": 0,
+  "requested_simulation_duration_s": 14.5,
+  "observed_simulation_time_s": 14.508,
+  "wall_duration_s": 36.545708190998994,
+  "process_shutdown_timeout_s": 60.0,
+  "mission_profile": "ring_waypoints",
+  "cbf_enabled": false,
+  "controller_state_source": "estimated",
+  "remote_fusion_enabled": false,
+  "network_enabled": false,
+  "network": {
+    "topology": "ring",
+    "packet_loss_probability": 0.0,
+    "latency_ms": 0.0,
+    "bandwidth_bytes_per_s_per_link": 0.0,
+    "partition_start_s": -1.0,
+    "partition_duration_s": 0.0,
+    "seed": 4205
+  },
+  "sample_counts_by_stream_and_agent": {
+    "truth": [
+      1396,
+      1389,
+      1394,
+      1389
+    ],
+    "estimate": [
+      1381,
+      1297,
+      1300,
+      1296
+    ],
+    "mocap": [
+      1318,
+      1239,
+      1317,
+      1231
+    ],
+    "barometer": [
+      1237,
+      1236,
+      1236,
+      1289
+    ],
+    "imu": [
+      1296,
+      1289,
+      1288,
+      1293
+    ],
+    "motor": [
+      1297,
+      1294,
+      1295,
+      1294
+    ],
+    "own_state": [
+      1401,
+      1297,
+      1300,
+      1296
+    ],
+    "remote_state": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "fused_state": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "relative_observation": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "telemetry_rows": 2190,
+  "state_estimate_records": 5294,
+  "relative_observation_records": 0,
+  "camera_frames": 270,
+  "video_exit_code": 0,
+  "process_exit_codes": {
+    "gazebo": 0,
+    "bridge": 0,
+    "fleet": 0
+  },
+  "telemetry_csv": "data/fleet_telemetry.csv",
+  "network_events_csv": "data/network_events.csv",
+  "controller_wrench_csv": "data/controller_wrench.csv",
+  "state_estimates_jsonl": "data/state_estimates.jsonl",
+  "relative_observations_jsonl": "data/relative_observations.jsonl",
+  "camera_times_csv": "data/camera_frame_times.csv",
+  "video": "video/arena_overview.mp4",
+  "mission_metrics": [
+    {
+      "agent_id": 0,
+      "goal_x_m": 0.0,
+      "goal_y_m": 2.5,
+      "final_window_mean_x_m": -0.0007636768214542656,
+      "final_window_mean_y_m": 2.4990372588491816,
+      "final_window_mean_altitude_m": 1.1932454121434362,
+      "horizontal_goal_error_m": 0.0012288501988060353,
+      "goal_reached": true
+    },
+    {
+      "agent_id": 1,
+      "goal_x_m": 0.0,
+      "goal_y_m": -2.5,
+      "final_window_mean_x_m": 0.0005505200462227237,
+      "final_window_mean_y_m": -2.501520846531737,
+      "final_window_mean_altitude_m": 1.1991566706020604,
+      "horizontal_goal_error_m": 0.0016174197026094426,
+      "goal_reached": true
+    },
+    {
+      "agent_id": 2,
+      "goal_x_m": -2.5,
+      "goal_y_m": 0.0,
+      "final_window_mean_x_m": -2.4997543495441312,
+      "final_window_mean_y_m": 0.001094324085687142,
+      "final_window_mean_altitude_m": 1.2007434128679735,
+      "horizontal_goal_error_m": 0.0011215566641875638,
+      "goal_reached": true
+    },
+    {
+      "agent_id": 3,
+      "goal_x_m": 2.5,
+      "goal_y_m": 0.0,
+      "final_window_mean_x_m": 2.4989489788481243,
+      "final_window_mean_y_m": 0.00021440024995933996,
+      "final_window_mean_altitude_m": 1.1993942954359325,
+      "horizontal_goal_error_m": 0.001072666270968185,
+      "goal_reached": true
+    }
+  ],
+  "mission_success_criteria": {
+    "final_window_s": 1.0,
+    "horizontal_goal_error_max_m": 0.5,
+    "altitude_range_m": [
+      0.9,
+      1.5
+    ],
+    "all_agents_must_pass": true
+  },
+  "result_status": "completed"
+}

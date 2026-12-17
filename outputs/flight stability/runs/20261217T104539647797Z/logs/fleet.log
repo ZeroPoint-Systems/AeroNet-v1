@@ -1,0 +1,101 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-21-45-43-419873-27JIBUAM-5CD706-20511
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [20572]
+[INFO] [mocap_sensor_node-2]: process started with pid [20573]
+[INFO] [barometer_sensor_node-3]: process started with pid [20574]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [20575]
+[INFO] [se3_flight_controller_node-5]: process started with pid [20576]
+[INFO] [relative_state_sensor_node-6]: process started with pid [20577]
+[INFO] [remote_state_ci_node-7]: process started with pid [20578]
+[INFO] [imu_sensor_node-8]: process started with pid [20579]
+[INFO] [mocap_sensor_node-9]: process started with pid [20580]
+[INFO] [barometer_sensor_node-10]: process started with pid [20581]
+[INFO] [mekf_state_estimator_node-11]: process started with pid [20584]
+[INFO] [se3_flight_controller_node-12]: process started with pid [20587]
+[INFO] [relative_state_sensor_node-13]: process started with pid [20590]
+[INFO] [remote_state_ci_node-14]: process started with pid [20591]
+[INFO] [imu_sensor_node-15]: process started with pid [20592]
+[INFO] [mocap_sensor_node-16]: process started with pid [20595]
+[INFO] [barometer_sensor_node-17]: process started with pid [20596]
+[INFO] [mekf_state_estimator_node-18]: process started with pid [20601]
+[INFO] [se3_flight_controller_node-19]: process started with pid [20611]
+[INFO] [relative_state_sensor_node-20]: process started with pid [20613]
+[INFO] [remote_state_ci_node-21]: process started with pid [20617]
+[INFO] [imu_sensor_node-22]: process started with pid [20623]
+[INFO] [mocap_sensor_node-23]: process started with pid [20629]
+[INFO] [barometer_sensor_node-24]: process started with pid [20634]
+[INFO] [mekf_state_estimator_node-25]: process started with pid [20642]
+[INFO] [se3_flight_controller_node-26]: process started with pid [20646]
+[INFO] [relative_state_sensor_node-27]: process started with pid [20647]
+[INFO] [remote_state_ci_node-28]: process started with pid [20648]
+[INFO] [aeronet_network_emulator_node-29]: process started with pid [20649]
+[remote_state_ci_node-7] [INFO] [1797504346.008823883] [uav_0.remote_state_ci_0]: same-target CI receiver ready for vehicle uav_0
+[se3_flight_controller_node-5] [INFO] [1797504346.148742464] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[remote_state_ci_node-21] [INFO] [1797504346.208084219] [uav_2.remote_state_ci_2]: same-target CI receiver ready for vehicle uav_2
+[aeronet_network_emulator_node-29] [INFO] [1797504346.468013418] [aeronet_network_emulator]: network emulator ready: agents=4 topology=ring loss=0.000 latency=0.000 ms bandwidth=0.0 B/s
+[remote_state_ci_node-14] [INFO] [1797504346.599598589] [uav_1.remote_state_ci_1]: same-target CI receiver ready for vehicle uav_1
+[se3_flight_controller_node-26] [INFO] [1797504346.611770440] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-19] [INFO] [1797504346.883684618] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[remote_state_ci_node-28] [INFO] [1797504346.981717332] [uav_3.remote_state_ci_3]: same-target CI receiver ready for vehicle uav_3
+[se3_flight_controller_node-12] [INFO] [1797504347.020641126] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[relative_state_sensor_node-6] [INFO] [1797504440.448745530] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-20] [INFO] [1797504440.448745980] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [aeronet_network_emulator_node-29]: sending signal 'SIGINT' to process[aeronet_network_emulator_node-29]
+[INFO] [remote_state_ci_node-28]: sending signal 'SIGINT' to process[remote_state_ci_node-28]
+[INFO] [relative_state_sensor_node-27]: sending signal 'SIGINT' to process[relative_state_sensor_node-27]
+[INFO] [se3_flight_controller_node-26]: sending signal 'SIGINT' to process[se3_flight_controller_node-26]
+child process pid 20646 exit status already read:  will report returncode 255
+[INFO] [mekf_state_estimator_node-25]: sending signal 'SIGINT' to process[mekf_state_estimator_node-25]
+[ERROR] [relative_state_sensor_node-27]: process has died [pid 20647, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/relative_state_sensor_node --ros-args -r __node:=relative_state_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_5poknvnb'].
+[ERROR] [se3_flight_controller_node-26]: process has died [pid 20646, exit code 255, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_32onppsa'].
+[INFO] [remote_state_ci_node-21]: process has finished cleanly [pid 20617]
+[INFO] [mekf_state_estimator_node-11]: process has finished cleanly [pid 20584]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 20576]
+[INFO] [barometer_sensor_node-24]: sending signal 'SIGINT' to process[barometer_sensor_node-24]
+[INFO] [aeronet_network_emulator_node-29]: process has finished cleanly [pid 20649]
+[INFO] [se3_flight_controller_node-19]: process has finished cleanly [pid 20611]
+[INFO] [se3_flight_controller_node-12]: process has finished cleanly [pid 20587]
+[INFO] [relative_state_sensor_node-20]: process has finished cleanly [pid 20613]
+[INFO] [remote_state_ci_node-28]: process has finished cleanly [pid 20648]
+[INFO] [relative_state_sensor_node-13]: process has finished cleanly [pid 20590]
+[INFO] [remote_state_ci_node-14]: process has finished cleanly [pid 20591]
+[ERROR] [mekf_state_estimator_node-25]: process has died [pid 20642, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_yn_38t_j'].
+[INFO] [mocap_sensor_node-23]: sending signal 'SIGINT' to process[mocap_sensor_node-23]
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 20575]
+[INFO] [relative_state_sensor_node-6]: process has finished cleanly [pid 20577]
+[ERROR] [barometer_sensor_node-24]: process has died [pid 20634, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_qhm99wb8'].
+[INFO] [remote_state_ci_node-7]: process has finished cleanly [pid 20578]
+[INFO] [imu_sensor_node-22]: sending signal 'SIGINT' to process[imu_sensor_node-22]
+[INFO] [mekf_state_estimator_node-18]: process has finished cleanly [pid 20601]
+[ERROR] [mocap_sensor_node-23]: process has died [pid 20629, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_3f52rxrp'].
+[ERROR] [imu_sensor_node-22]: process has died [pid 20623, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_psgpv4pz'].
+[INFO] [barometer_sensor_node-3]: process has finished cleanly [pid 20574]
+[INFO] [imu_sensor_node-8]: process has finished cleanly [pid 20579]
+[INFO] [barometer_sensor_node-17]: sending signal 'SIGINT' to process[barometer_sensor_node-17]
+[INFO] [mocap_sensor_node-16]: sending signal 'SIGINT' to process[mocap_sensor_node-16]
+[INFO] [imu_sensor_node-15]: sending signal 'SIGINT' to process[imu_sensor_node-15]
+[ERROR] [barometer_sensor_node-17]: process has died [pid 20596, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_z3a_eer_'].
+[INFO] [imu_sensor_node-1]: process has finished cleanly [pid 20572]
+[INFO] [mocap_sensor_node-16]: process has finished cleanly [pid 20595]
+[ERROR] [imu_sensor_node-15]: process has died [pid 20592, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_8gb3u7k2'].
+[INFO] [barometer_sensor_node-10]: process has finished cleanly [pid 20581]
+[INFO] [mocap_sensor_node-9]: process has finished cleanly [pid 20580]
+[INFO] [mocap_sensor_node-2]: process has finished cleanly [pid 20573]
+[remote_state_ci_node-28] [INFO] [1797504440.449874217] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-26] [INFO] [1797504440.449948023] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-5] [INFO] [1797504440.451160126] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-19] [INFO] [1797504440.451581397] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-13] [INFO] [1797504440.452524279] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797504440.456481239] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-18] [INFO] [1797504440.458426779] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-14] [INFO] [1797504440.459335998] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-27] [INFO] [1797504440.461235756] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-21] [INFO] [1797504440.462680600] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-12] [INFO] [1797504440.481210845] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[aeronet_network_emulator_node-29] [INFO] [1797504440.485282827] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-25] [INFO] [1797504440.504503784] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-11] [INFO] [1797504440.505792879] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-7] [INFO] [1797504440.514030713] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[aeronet_network_emulator_node-29] [INFO] [1797504440.891410901] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-28] [INFO] [1797504440.949960314] [rclcpp]: signal_handler(SIGINT/SIGTERM)

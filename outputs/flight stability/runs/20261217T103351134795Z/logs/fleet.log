@@ -1,0 +1,333 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-21-33-53-913262-27JIBUAM-5CD706-17431
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [17492]
+[INFO] [mocap_sensor_node-2]: process started with pid [17493]
+[INFO] [barometer_sensor_node-3]: process started with pid [17494]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [17495]
+[INFO] [se3_flight_controller_node-5]: process started with pid [17496]
+[INFO] [imu_sensor_node-6]: process started with pid [17497]
+[INFO] [mocap_sensor_node-7]: process started with pid [17498]
+[INFO] [barometer_sensor_node-8]: process started with pid [17499]
+[INFO] [mekf_state_estimator_node-9]: process started with pid [17500]
+[INFO] [se3_flight_controller_node-10]: process started with pid [17501]
+[INFO] [imu_sensor_node-11]: process started with pid [17518]
+[INFO] [mocap_sensor_node-12]: process started with pid [17522]
+[INFO] [barometer_sensor_node-13]: process started with pid [17527]
+[INFO] [mekf_state_estimator_node-14]: process started with pid [17530]
+[INFO] [se3_flight_controller_node-15]: process started with pid [17534]
+[INFO] [imu_sensor_node-16]: process started with pid [17540]
+[INFO] [mocap_sensor_node-17]: process started with pid [17545]
+[INFO] [barometer_sensor_node-18]: process started with pid [17551]
+[INFO] [mekf_state_estimator_node-19]: process started with pid [17553]
+[INFO] [se3_flight_controller_node-20]: process started with pid [17555]
+[se3_flight_controller_node-5] [INFO] [1797503634.130853708] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-10] [INFO] [1797503634.313249818] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-15] [INFO] [1797503634.360492758] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-20] [INFO] [1797503634.373329356] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [se3_flight_controller_node-20]: sending signal 'SIGINT' to process[se3_flight_controller_node-20]
+[INFO] [mekf_state_estimator_node-19]: sending signal 'SIGINT' to process[mekf_state_estimator_node-19]
+[INFO] [barometer_sensor_node-18]: sending signal 'SIGINT' to process[barometer_sensor_node-18]
+[INFO] [mocap_sensor_node-17]: sending signal 'SIGINT' to process[mocap_sensor_node-17]
+[INFO] [imu_sensor_node-16]: sending signal 'SIGINT' to process[imu_sensor_node-16]
+[INFO] [se3_flight_controller_node-15]: sending signal 'SIGINT' to process[se3_flight_controller_node-15]
+[ERROR] [mocap_sensor_node-17]: process has died [pid 17545, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_z4ba5vje'].
+[INFO] [mekf_state_estimator_node-14]: sending signal 'SIGINT' to process[mekf_state_estimator_node-14]
+[ERROR] [imu_sensor_node-16]: process has died [pid 17540, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_eqs_8_fl'].
+[INFO] [barometer_sensor_node-13]: sending signal 'SIGINT' to process[barometer_sensor_node-13]
+[INFO] [mocap_sensor_node-12]: sending signal 'SIGINT' to process[mocap_sensor_node-12]
+[INFO] [imu_sensor_node-11]: sending signal 'SIGINT' to process[imu_sensor_node-11]
+[ERROR] [mekf_state_estimator_node-14]: process has died [pid 17530, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_gkg9rxvf'].
+[INFO] [se3_flight_controller_node-10]: sending signal 'SIGINT' to process[se3_flight_controller_node-10]
+[INFO] [mekf_state_estimator_node-19]: process has finished cleanly [pid 17553]
+[ERROR] [barometer_sensor_node-13]: process has died [pid 17527, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_gs6gkhwj'].
+[INFO] [mekf_state_estimator_node-9]: sending signal 'SIGINT' to process[mekf_state_estimator_node-9]
+[INFO] [barometer_sensor_node-8]: sending signal 'SIGINT' to process[barometer_sensor_node-8]
+[ERROR] [se3_flight_controller_node-10]: process has died [pid 17501, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_w5oqib43'].
+[INFO] [se3_flight_controller_node-20]: process has finished cleanly [pid 17555]
+[INFO] [mocap_sensor_node-7]: sending signal 'SIGINT' to process[mocap_sensor_node-7]
+[ERROR] [mekf_state_estimator_node-9]: process has died [pid 17500, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_3l8v0mq9'].
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 17496]
+[INFO] [imu_sensor_node-6]: sending signal 'SIGINT' to process[imu_sensor_node-6]
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 17495]
+[ERROR] [barometer_sensor_node-8]: process has died [pid 17499, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_33omgaa1'].
+[ERROR] [barometer_sensor_node-18]: process has died [pid 17551, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_frril4rc'].
+[ERROR] [imu_sensor_node-6]: process has died [pid 17497, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_di3k26q3'].
+[INFO] [barometer_sensor_node-3]: sending signal 'SIGINT' to process[barometer_sensor_node-3]
+[INFO] [mocap_sensor_node-2]: sending signal 'SIGINT' to process[mocap_sensor_node-2]
+[INFO] [se3_flight_controller_node-15]: process has finished cleanly [pid 17534]
+[INFO] [imu_sensor_node-1]: sending signal 'SIGINT' to process[imu_sensor_node-1]
+[ERROR] [barometer_sensor_node-3]: process has died [pid 17494, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_dw01o0l8'].
+[se3_flight_controller_node-10] [INFO] [1797503668.357670070] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [mocap_sensor_node-2]: process has died [pid 17493, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_taf1mjxg'].
+[mekf_state_estimator_node-19] [INFO] [1797503668.357933940] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-15] [INFO] [1797503668.358167948] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [imu_sensor_node-1]: process has died [pid 17492, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_gmo00b09'].
+[mekf_state_estimator_node-9] [INFO] [1797503668.358749519] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-20] [INFO] [1797503668.362946701] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-14] [INFO] [1797503668.365798566] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797503668.366115714] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-5] [INFO] [1797503668.366217485] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-20] [INFO] [1797503668.480575979] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-19] [INFO] [1797503668.497145773] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[barometer_sensor_node-18] Traceback (most recent call last):
+[barometer_sensor_node-18]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-18]     main()
+[barometer_sensor_node-18]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 80, in main
+[barometer_sensor_node-18]     node.destroy_node()
+[barometer_sensor_node-18]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[barometer_sensor_node-18]     self.destroy_service(self._services[0])
+[barometer_sensor_node-18]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[barometer_sensor_node-18]     service.destroy()
+[barometer_sensor_node-18]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[barometer_sensor_node-18]     self.__service.destroy_when_not_in_use()
+[barometer_sensor_node-18] KeyboardInterrupt
+[se3_flight_controller_node-15] [INFO] [1797503668.571344790] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mocap_sensor_node-12] Traceback (most recent call last):
+[mocap_sensor_node-12]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 77, in <module>
+[mocap_sensor_node-12]     main()
+[mocap_sensor_node-12]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 64, in main
+[mocap_sensor_node-12]     rclpy.spin(node)
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[mocap_sensor_node-12]     executor.spin_once()
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[mocap_sensor_node-12]     self._spin_once_impl(timeout_sec)
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[mocap_sensor_node-12]     raise handler.exception()
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[mocap_sensor_node-12]     result = coro.send(None)
+[mocap_sensor_node-12]              ^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[mocap_sensor_node-12]     call_coroutine = take_from_wait_list(entity)
+[mocap_sensor_node-12]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[mocap_sensor_node-12]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[mocap_sensor_node-12]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[mocap_sensor_node-12] Error in sys.excepthook:
+[mocap_sensor_node-12] Traceback (most recent call last):
+[mocap_sensor_node-12]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[mocap_sensor_node-12]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[mocap_sensor_node-12]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[mocap_sensor_node-12]     import apport.report
+[mocap_sensor_node-12]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[mocap_sensor_node-12]     from apport.packaging_impl import impl as packaging
+[mocap_sensor_node-12]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 33, in <module>
+[mocap_sensor_node-12]     impl = load_packaging_implementation()
+[mocap_sensor_node-12]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 27, in load_packaging_implementation
+[mocap_sensor_node-12]     module = importlib.import_module(
+[mocap_sensor_node-12]              ^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[mocap_sensor_node-12]     return _bootstrap._gcd_import(name[level:], package, level)
+[mocap_sensor_node-12]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/apt_dpkg.py", line 46, in <module>
+[mocap_sensor_node-12]     import urllib.request
+[mocap_sensor_node-12]   File "/usr/lib/python3.12/urllib/request.py", line 88, in <module>
+[mocap_sensor_node-12]     import http.client
+[mocap_sensor_node-12]   File "/usr/lib/python3.12/http/client.py", line 72, in <module>
+[mocap_sensor_node-12]     import email.message
+[mocap_sensor_node-12]   File "/usr/lib/python3.12/email/message.py", line 135, in <module>
+[imu_sensor_node-11] Traceback (most recent call last):
+[imu_sensor_node-11]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+[imu_sensor_node-11]     main()
+[imu_sensor_node-11]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 65, in main
+[imu_sensor_node-11]     rclpy.spin(node)
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[imu_sensor_node-11]     executor.spin_once()
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[imu_sensor_node-11]     self._spin_once_impl(timeout_sec)
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[imu_sensor_node-11]     raise handler.exception()
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[imu_sensor_node-11]     result = coro.send(None)
+[imu_sensor_node-11]              ^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[imu_sensor_node-11]     call_coroutine = take_from_wait_list(entity)
+[imu_sensor_node-11]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[imu_sensor_node-11]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[imu_sensor_node-11]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[imu_sensor_node-11] Error in sys.excepthook:
+[imu_sensor_node-11] Traceback (most recent call last):
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[imu_sensor_node-11]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[imu_sensor_node-11]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[imu_sensor_node-11]     import apport.report
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[imu_sensor_node-11]     from apport.packaging_impl import impl as packaging
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 33, in <module>
+[imu_sensor_node-11]     impl = load_packaging_implementation()
+[imu_sensor_node-11]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 27, in load_packaging_implementation
+[imu_sensor_node-11]     module = importlib.import_module(
+[imu_sensor_node-11]              ^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[imu_sensor_node-11]     return _bootstrap._gcd_import(name[level:], package, level)
+[imu_sensor_node-11]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/apt_dpkg.py", line 49, in <module>
+[imu_sensor_node-11]     import apt
+[imu_sensor_node-11]   File "/usr/lib/python3/dist-packages/apt/__init__.py", line 23, in <module>
+[imu_sensor_node-11]     from apt.cache import Cache as Cache
+[imu_sensor_node-11]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[imu_sensor_node-11]   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[imu_sensor_node-11]   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[imu_sensor_node-11]   File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+[imu_sensor_node-11]   File "<frozen importlib._bootstrap_external>", line 1124, in get_code
+[imu_sensor_node-11]   File "<frozen importlib._bootstrap_external>", line 753, in _compile_bytecode
+[imu_sensor_node-11] KeyboardInterrupt
+[imu_sensor_node-11] 
+[imu_sensor_node-11] Original exception was:
+[imu_sensor_node-11] Traceback (most recent call last):
+[imu_sensor_node-11]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+[imu_sensor_node-11]     main()
+[imu_sensor_node-11]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 65, in main
+[imu_sensor_node-11]     rclpy.spin(node)
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[imu_sensor_node-11]     executor.spin_once()
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[imu_sensor_node-11]     self._spin_once_impl(timeout_sec)
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[imu_sensor_node-11]     raise handler.exception()
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[imu_sensor_node-11]     result = coro.send(None)
+[imu_sensor_node-11]              ^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[imu_sensor_node-11]     call_coroutine = take_from_wait_list(entity)
+[imu_sensor_node-11]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[imu_sensor_node-11]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[imu_sensor_node-11]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[imu_sensor_node-11] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[ERROR] [imu_sensor_node-11]: process has died [pid 17518, exit code 1, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_km2k73rr'].
+[mocap_sensor_node-12]     class Message:
+[mocap_sensor_node-12]   File "/usr/lib/python3.12/email/message.py", line 974, in Message
+[mocap_sensor_node-12]     from email.iterators import walk
+[mocap_sensor_node-12]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[mocap_sensor_node-12]   File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked
+[mocap_sensor_node-12]   File "<frozen importlib._bootstrap>", line 1256, in _find_spec
+[mocap_sensor_node-12]   File "<frozen importlib._bootstrap>", line 1222, in __enter__
+[mocap_sensor_node-12] KeyboardInterrupt
+[mocap_sensor_node-12] 
+[mocap_sensor_node-12] Original exception was:
+[mocap_sensor_node-12] Traceback (most recent call last):
+[mocap_sensor_node-12]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 77, in <module>
+[mocap_sensor_node-12]     main()
+[mocap_sensor_node-12]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 64, in main
+[mocap_sensor_node-12]     rclpy.spin(node)
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[mocap_sensor_node-12]     executor.spin_once()
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[mocap_sensor_node-12]     self._spin_once_impl(timeout_sec)
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[mocap_sensor_node-12]     raise handler.exception()
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[mocap_sensor_node-12]     result = coro.send(None)
+[mocap_sensor_node-12]              ^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[mocap_sensor_node-12]     call_coroutine = take_from_wait_list(entity)
+[mocap_sensor_node-12]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[mocap_sensor_node-12]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[mocap_sensor_node-12]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-12] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[ERROR] [mocap_sensor_node-12]: process has died [pid 17522, exit code 1, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_uiawmjyy'].
+[barometer_sensor_node-8] Traceback (most recent call last):
+[barometer_sensor_node-8]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-8]     main()
+[barometer_sensor_node-8]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 73, in main
+[barometer_sensor_node-8]     rclpy.spin(node)
+[barometer_sensor_node-8]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[barometer_sensor_node-8]     executor.spin_once()
+[barometer_sensor_node-8]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[barometer_sensor_node-8]     self._spin_once_impl(timeout_sec)
+[barometer_sensor_node-8]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[barometer_sensor_node-8]     raise handler.exception()
+[barometer_sensor_node-8]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[barometer_sensor_node-8]     result = coro.send(None)
+[barometer_sensor_node-8]              ^^^^^^^^^^^^^^^
+[barometer_sensor_node-8]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[barometer_sensor_node-8]     call_coroutine = take_from_wait_list(entity)
+[barometer_sensor_node-8]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-8]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[barometer_sensor_node-8]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[barometer_sensor_node-8]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[barometer_sensor_node-8] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[ERROR] [mocap_sensor_node-7]: process has died [pid 17498, exit code 1, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_spxa7bfj'].
+[mocap_sensor_node-7] Traceback (most recent call last):
+[mocap_sensor_node-7]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 77, in <module>
+[mocap_sensor_node-7]     main()
+[mocap_sensor_node-7]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 64, in main
+[mocap_sensor_node-7]     rclpy.spin(node)
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[mocap_sensor_node-7]     executor.spin_once()
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[mocap_sensor_node-7]     self._spin_once_impl(timeout_sec)
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[mocap_sensor_node-7]     raise handler.exception()
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[mocap_sensor_node-7]     result = coro.send(None)
+[mocap_sensor_node-7]              ^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[mocap_sensor_node-7]     call_coroutine = take_from_wait_list(entity)
+[mocap_sensor_node-7]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[mocap_sensor_node-7]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[mocap_sensor_node-7]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[mocap_sensor_node-7] Error in sys.excepthook:
+[mocap_sensor_node-7] Traceback (most recent call last):
+[mocap_sensor_node-7]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[mocap_sensor_node-7]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[mocap_sensor_node-7]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[mocap_sensor_node-7]     import apport.report
+[mocap_sensor_node-7]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[mocap_sensor_node-7]     from apport.packaging_impl import impl as packaging
+[mocap_sensor_node-7]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 33, in <module>
+[mocap_sensor_node-7]     impl = load_packaging_implementation()
+[mocap_sensor_node-7]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 27, in load_packaging_implementation
+[mocap_sensor_node-7]     module = importlib.import_module(
+[mocap_sensor_node-7]              ^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[mocap_sensor_node-7]     return _bootstrap._gcd_import(name[level:], package, level)
+[mocap_sensor_node-7]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/apt_dpkg.py", line 46, in <module>
+[mocap_sensor_node-7]     import urllib.request
+[mocap_sensor_node-7]   File "/usr/lib/python3.12/urllib/request.py", line 88, in <module>
+[mocap_sensor_node-7]     import http.client
+[mocap_sensor_node-7]   File "/usr/lib/python3.12/http/client.py", line 1477, in <module>
+[mocap_sensor_node-7]     import ssl
+[mocap_sensor_node-7]   File "/usr/lib/python3.12/ssl.py", line 422, in <module>
+[mocap_sensor_node-7]     class SSLContext(_SSLContext):
+[mocap_sensor_node-7]   File "/usr/lib/python3.12/ssl.py", line 564, in SSLContext
+[mocap_sensor_node-7]     if hasattr(_ssl, 'HOSTFLAG_NEVER_CHECK_SUBJECT'):
+[mocap_sensor_node-7]        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7] KeyboardInterrupt
+[mocap_sensor_node-7] 
+[mocap_sensor_node-7] Original exception was:
+[mocap_sensor_node-7] Traceback (most recent call last):
+[mocap_sensor_node-7]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 77, in <module>
+[mocap_sensor_node-7]     main()
+[mocap_sensor_node-7]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 64, in main
+[mocap_sensor_node-7]     rclpy.spin(node)
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[mocap_sensor_node-7]     executor.spin_once()
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[mocap_sensor_node-7]     self._spin_once_impl(timeout_sec)
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[mocap_sensor_node-7]     raise handler.exception()
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[mocap_sensor_node-7]     result = coro.send(None)
+[mocap_sensor_node-7]              ^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[mocap_sensor_node-7]     call_coroutine = take_from_wait_list(entity)
+[mocap_sensor_node-7]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[mocap_sensor_node-7]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[mocap_sensor_node-7]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mocap_sensor_node-7] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)

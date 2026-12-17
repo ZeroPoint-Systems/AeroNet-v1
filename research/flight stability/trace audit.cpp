@@ -81,6 +81,7 @@ struct Sample {
     double speed{};
     double tilt{};
     double estimate_error{};
+    double position_error{};
     double mocap_error{};
     double gyro_norm{};
     double max_motor{};
@@ -94,6 +95,9 @@ struct Summary {
     double max_speed{};
     double max_tilt{};
     double max_estimate_error{};
+    double sum_squared_position_error{};
+    double sum_squared_attitude_error{};
+    std::size_t estimate_comparison_rows{};
     double max_mocap_error{};
     double max_gyro{};
     double first_tilt{std::numeric_limits<double>::quiet_NaN()};
@@ -160,6 +164,13 @@ int main(int argc, char** argv) {
             s.tilt = std::numeric_limits<double>::quiet_NaN();
         }
         s.estimate_error = angle_between(truth, estimate);
+        const double positionDx = number(row, columns, "truth_x_m") -
+            number(row, columns, "estimate_x_m");
+        const double positionDy = number(row, columns, "truth_y_m") -
+            number(row, columns, "estimate_y_m");
+        const double positionDz = number(row, columns, "truth_z_m") -
+            number(row, columns, "estimate_z_m");
+        s.position_error = std::hypot(std::hypot(positionDx, positionDy), positionDz);
         s.mocap_error = angle_between(mocap, estimate);
         const double gx = number(row, columns, "gyro_x_radps");
         const double gy = number(row, columns, "gyro_y_radps");
@@ -187,7 +198,7 @@ int main(int argc, char** argv) {
             if (a.reached_hover_height && s.altitude < 0.8)
                 set_first(a.first_low_altitude, s.time);
         }
-        if (std::isfinite(s.speed) && s.time >= 0.05)
+        if (std::isfinite(s.speed) && s.time >= 0.10)
             a.max_speed = std::max(a.max_speed, s.speed);
         if (std::isfinite(s.tilt)) {
             a.max_tilt = std::max(a.max_tilt, s.tilt);
@@ -195,6 +206,11 @@ int main(int argc, char** argv) {
         }
         if (std::isfinite(s.estimate_error)) {
             a.max_estimate_error = std::max(a.max_estimate_error, s.estimate_error);
+            if (std::isfinite(s.position_error)) {
+                a.sum_squared_position_error += s.position_error * s.position_error;
+                a.sum_squared_attitude_error += s.estimate_error * s.estimate_error;
+                ++a.estimate_comparison_rows;
+            }
             if (s.estimate_error > 0.08726646259971647)
                 set_first(a.first_estimator_error, s.time);
         }
@@ -211,24 +227,31 @@ int main(int argc, char** argv) {
 
     std::ofstream summary(output + "/first divergence.csv");
     if (!summary) throw std::runtime_error("cannot create analysis directory or output file");
-    summary << "vehicle,rows,min altitude m,max altitude m,max speed after 0.05 s mps,max body tilt deg,max truth estimate attitude error deg,max estimate mocap attitude error deg,max gyro radps,first body tilt over 15 deg s,first truth estimate error over 5 deg s,first estimate mocap error over 5 deg s,first motor bound s,first descent below 0.8 m s\n";
+    summary << "vehicle,rows,min altitude m,max altitude m,max speed after 0.10 s mps,max body tilt deg,max truth estimate attitude error deg,max estimate mocap attitude error deg,rms truth estimate position error m,rms truth estimate attitude error deg,estimate comparison rows,max gyro radps,first body tilt over 15 deg s,first truth estimate error over 5 deg s,first estimate mocap error over 5 deg s,first motor bound s,first descent below 0.8 m s\n";
     for (std::size_t i = 0; i < agents.size(); ++i) {
         const auto& a = agents[i];
         summary << "uav " << i << ',' << a.rows << ',' << std::setprecision(12)
                 << a.min_altitude << ',' << a.max_altitude << ',' << a.max_speed << ','
                 << a.max_tilt * 180.0 / std::numbers::pi << ','
                 << a.max_estimate_error * 180.0 / std::numbers::pi
-                << ',' << a.max_mocap_error * 180.0 / std::numbers::pi << ',' << a.max_gyro
+                << ',' << a.max_mocap_error * 180.0 / std::numbers::pi << ','
+                << (a.estimate_comparison_rows ? std::sqrt(
+                    a.sum_squared_position_error / a.estimate_comparison_rows) : NAN) << ','
+                << (a.estimate_comparison_rows ? std::sqrt(
+                    a.sum_squared_attitude_error / a.estimate_comparison_rows) *
+                    180.0 / std::numbers::pi : NAN) << ',' << a.estimate_comparison_rows
+                << ',' << a.max_gyro
                 << ',' << a.first_tilt << ',' << a.first_estimator_error << ',' << a.first_mocap_error
                 << ',' << a.first_saturation << ',' << a.first_low_altitude << '\n';
     }
 
     std::ofstream timeline(output + "/state timeline.csv");
-    timeline << "simulation time s,vehicle,altitude m,speed mps,truth body tilt deg,truth estimate attitude error deg,mocap estimate attitude error deg,gyro norm radps,minimum motor command radps,maximum motor command radps\n";
+    timeline << "simulation time s,vehicle,altitude m,speed mps,truth body tilt deg,truth estimate position error m,truth estimate attitude error deg,mocap estimate attitude error deg,gyro norm radps,minimum motor command radps,maximum motor command radps\n";
     for (std::size_t i = 0; i < agents.size(); ++i) {
         for (const auto& s : agents[i].samples) {
             timeline << std::setprecision(12) << s.time << ",uav " << i << ',' << s.altitude
                      << ',' << s.speed << ',' << s.tilt * 180.0 / std::numbers::pi << ','
+                     << s.position_error << ','
                      << s.estimate_error * 180.0 / std::numbers::pi << ','
                      << s.mocap_error * 180.0 / std::numbers::pi << ',' << s.gyro_norm << ','
                      << s.min_motor << ',' << s.max_motor << '\n';

@@ -1,0 +1,161 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-21-37-00-417161-27JIBUAM-5CD706-18359
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [18421]
+[INFO] [mocap_sensor_node-2]: process started with pid [18422]
+[INFO] [barometer_sensor_node-3]: process started with pid [18423]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [18424]
+[INFO] [se3_flight_controller_node-5]: process started with pid [18425]
+[INFO] [relative_state_sensor_node-6]: process started with pid [18426]
+[INFO] [remote_state_ci_node-7]: process started with pid [18427]
+[INFO] [imu_sensor_node-8]: process started with pid [18428]
+[INFO] [mocap_sensor_node-9]: process started with pid [18429]
+[INFO] [barometer_sensor_node-10]: process started with pid [18434]
+[INFO] [mekf_state_estimator_node-11]: process started with pid [18439]
+[INFO] [se3_flight_controller_node-12]: process started with pid [18440]
+[INFO] [relative_state_sensor_node-13]: process started with pid [18441]
+[INFO] [remote_state_ci_node-14]: process started with pid [18444]
+[INFO] [imu_sensor_node-15]: process started with pid [18445]
+[INFO] [mocap_sensor_node-16]: process started with pid [18448]
+[INFO] [barometer_sensor_node-17]: process started with pid [18453]
+[INFO] [mekf_state_estimator_node-18]: process started with pid [18457]
+[INFO] [se3_flight_controller_node-19]: process started with pid [18458]
+[INFO] [relative_state_sensor_node-20]: process started with pid [18465]
+[INFO] [remote_state_ci_node-21]: process started with pid [18470]
+[INFO] [imu_sensor_node-22]: process started with pid [18472]
+[INFO] [mocap_sensor_node-23]: process started with pid [18474]
+[INFO] [barometer_sensor_node-24]: process started with pid [18484]
+[INFO] [mekf_state_estimator_node-25]: process started with pid [18489]
+[INFO] [se3_flight_controller_node-26]: process started with pid [18490]
+[INFO] [relative_state_sensor_node-27]: process started with pid [18504]
+[INFO] [remote_state_ci_node-28]: process started with pid [18513]
+[se3_flight_controller_node-5] [INFO] [1797503820.774170325] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[remote_state_ci_node-14] [INFO] [1797503820.898632067] [uav_1.remote_state_ci_1]: same-target CI receiver ready for vehicle uav_1
+[se3_flight_controller_node-12] [INFO] [1797503820.961927346] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[remote_state_ci_node-7] [INFO] [1797503820.961941211] [uav_0.remote_state_ci_0]: same-target CI receiver ready for vehicle uav_0
+[remote_state_ci_node-21] [INFO] [1797503821.166250868] [uav_2.remote_state_ci_2]: same-target CI receiver ready for vehicle uav_2
+[se3_flight_controller_node-19] [INFO] [1797503821.203548622] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-26] [INFO] [1797503821.330636632] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[remote_state_ci_node-28] [INFO] [1797503821.377591131] [uav_3.remote_state_ci_3]: same-target CI receiver ready for vehicle uav_3
+[se3_flight_controller_node-12] [WARN] [1797503843.177935702] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 1.182 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797503843.724849768] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 0.04115 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797503844.905815388] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 0.005097 N/Nm
+[se3_flight_controller_node-19] [WARN] [1797503845.104296188] [uav_2.flight_controller_2]: Native rotor allocation reached a speed bound; wrench residual 0.001197 N/Nm
+[mekf_state_estimator_node-25] [WARN] [1797503844.327612750] [uav_3.state_estimator_3]: Ignoring invalid barometer measurement: altitude or time is outside the atmosphere model
+[mekf_state_estimator_node-4] [WARN] [1797503844.732699805] [uav_0.state_estimator_0]: Ignoring invalid barometer measurement: altitude or time is outside the atmosphere model
+[se3_flight_controller_node-12] [WARN] [1797503847.820604687] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 20.86 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797503848.427822495] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 3.868 N/Nm
+[mekf_state_estimator_node-18] [WARN] [1797503849.768148735] [uav_2.state_estimator_2]: Resetting navigation state after 3 MoCap innovations above 0.250 m (latest 0.314 m)
+[se3_flight_controller_node-5] [WARN] [1797503849.895668393] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 0.4765 N/Nm
+[mekf_state_estimator_node-18] [WARN] [1797503850.023815176] [uav_2.state_estimator_2]: Ignoring invalid barometer measurement: altitude or time is outside the atmosphere model
+[se3_flight_controller_node-19] [WARN] [1797503850.147572831] [uav_2.flight_controller_2]: Native rotor allocation reached a speed bound; wrench residual 0.8689 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797503854.121217646] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 0.06633 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797503854.528674758] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 3.85 N/Nm
+[se3_flight_controller_node-5] [WARN] [1797503856.047224383] [uav_0.flight_controller_0]: Native rotor allocation reached a speed bound; wrench residual 0.4223 N/Nm
+[se3_flight_controller_node-19] [WARN] [1797503856.326944509] [uav_2.flight_controller_2]: Native rotor allocation reached a speed bound; wrench residual 0.04247 N/Nm
+[se3_flight_controller_node-12] [WARN] [1797503860.089953831] [uav_1.flight_controller_1]: Native rotor allocation reached a speed bound; wrench residual 0.08752 N/Nm
+[se3_flight_controller_node-26] [WARN] [1797503860.573885892] [uav_3.flight_controller_3]: Native rotor allocation reached a speed bound; wrench residual 3.782 N/Nm
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[remote_state_ci_node-28] [INFO] [1797503861.811891069] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-26] [INFO] [1797503861.811915256] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-27] [INFO] [1797503861.811930061] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [remote_state_ci_node-28]: sending signal 'SIGINT' to process[remote_state_ci_node-28]
+[INFO] [relative_state_sensor_node-27]: sending signal 'SIGINT' to process[relative_state_sensor_node-27]
+[INFO] [se3_flight_controller_node-26]: sending signal 'SIGINT' to process[se3_flight_controller_node-26]
+[INFO] [mekf_state_estimator_node-25]: sending signal 'SIGINT' to process[mekf_state_estimator_node-25]
+[INFO] [barometer_sensor_node-24]: sending signal 'SIGINT' to process[barometer_sensor_node-24]
+[INFO] [mocap_sensor_node-23]: sending signal 'SIGINT' to process[mocap_sensor_node-23]
+[INFO] [imu_sensor_node-22]: sending signal 'SIGINT' to process[imu_sensor_node-22]
+[INFO] [remote_state_ci_node-21]: sending signal 'SIGINT' to process[remote_state_ci_node-21]
+[INFO] [relative_state_sensor_node-20]: sending signal 'SIGINT' to process[relative_state_sensor_node-20]
+[INFO] [se3_flight_controller_node-19]: sending signal 'SIGINT' to process[se3_flight_controller_node-19]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 18425]
+[INFO] [mekf_state_estimator_node-11]: process has finished cleanly [pid 18439]
+[INFO] [mekf_state_estimator_node-18]: sending signal 'SIGINT' to process[mekf_state_estimator_node-18]
+[ERROR] [se3_flight_controller_node-19]: process has died [pid 18458, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_ixis8gzv'].
+[INFO] [relative_state_sensor_node-6]: process has finished cleanly [pid 18426]
+[INFO] [barometer_sensor_node-17]: sending signal 'SIGINT' to process[barometer_sensor_node-17]
+[INFO] [mocap_sensor_node-16]: sending signal 'SIGINT' to process[mocap_sensor_node-16]
+[ERROR] [mekf_state_estimator_node-18]: process has died [pid 18457, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_ycrw_4fe'].
+[INFO] [imu_sensor_node-15]: sending signal 'SIGINT' to process[imu_sensor_node-15]
+[INFO] [remote_state_ci_node-28]: process has finished cleanly [pid 18513]
+[INFO] [remote_state_ci_node-7]: process has finished cleanly [pid 18427]
+[INFO] [remote_state_ci_node-14]: sending signal 'SIGINT' to process[remote_state_ci_node-14]
+[INFO] [se3_flight_controller_node-12]: process has finished cleanly [pid 18440]
+[INFO] [relative_state_sensor_node-27]: process has finished cleanly [pid 18504]
+[ERROR] [barometer_sensor_node-17]: process has died [pid 18453, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_z4rpibwl'].
+[ERROR] [mocap_sensor_node-16]: process has died [pid 18448, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_m4c9tcxj'].
+[INFO] [relative_state_sensor_node-13]: sending signal 'SIGINT' to process[relative_state_sensor_node-13]
+[ERROR] [imu_sensor_node-15]: process has died [pid 18445, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_sy0vp78x'].
+[INFO] [remote_state_ci_node-21]: process has finished cleanly [pid 18470]
+[INFO] [relative_state_sensor_node-13]: process has finished cleanly [pid 18441]
+[ERROR] [remote_state_ci_node-14]: process has died [pid 18444, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/remote_state_ci_node --ros-args -r __node:=remote_state_ci_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_h637r5xs'].
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 18424]
+[INFO] [relative_state_sensor_node-20]: process has finished cleanly [pid 18465]
+[INFO] [se3_flight_controller_node-26]: process has finished cleanly [pid 18490]
+[INFO] [mekf_state_estimator_node-25]: process has finished cleanly [pid 18489]
+[ERROR] [barometer_sensor_node-24]: process has died [pid 18484, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_e20fjec9'].
+[INFO] [barometer_sensor_node-10]: sending signal 'SIGINT' to process[barometer_sensor_node-10]
+[INFO] [mocap_sensor_node-9]: sending signal 'SIGINT' to process[mocap_sensor_node-9]
+[INFO] [imu_sensor_node-8]: sending signal 'SIGINT' to process[imu_sensor_node-8]
+[ERROR] [mocap_sensor_node-23]: process has died [pid 18474, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_ogh0u0nl'].
+[ERROR] [barometer_sensor_node-10]: process has died [pid 18434, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_dijh9u7e'].
+[ERROR] [imu_sensor_node-22]: process has died [pid 18472, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_i811_mjt'].
+[ERROR] [mocap_sensor_node-9]: process has died [pid 18429, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_u8kf52sr'].
+[ERROR] [imu_sensor_node-8]: process has died [pid 18428, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_spbgwfq1'].
+[INFO] [barometer_sensor_node-3]: sending signal 'SIGINT' to process[barometer_sensor_node-3]
+[INFO] [mocap_sensor_node-2]: sending signal 'SIGINT' to process[mocap_sensor_node-2]
+[INFO] [imu_sensor_node-1]: sending signal 'SIGINT' to process[imu_sensor_node-1]
+[ERROR] [barometer_sensor_node-3]: process has died [pid 18423, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_4uml095l'].
+[relative_state_sensor_node-13] [INFO] [1797503861.812091470] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [mocap_sensor_node-2]: process has finished cleanly [pid 18422]
+[se3_flight_controller_node-5] [INFO] [1797503861.812470240] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-14] [INFO] [1797503861.813249466] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-19] [INFO] [1797503861.813818936] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-11] [INFO] [1797503861.813863594] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-21] [INFO] [1797503861.814570482] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-6] [INFO] [1797503861.814996901] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-7] [INFO] [1797503861.815000615] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [imu_sensor_node-1]: process has died [pid 18421, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_pv6vu07u'].
+[mekf_state_estimator_node-18] [INFO] [1797503861.815090462] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-12] [INFO] [1797503861.816481065] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-20] [INFO] [1797503861.819654400] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-25] [INFO] [1797503861.821025032] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-4] [INFO] [1797503861.825497252] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[remote_state_ci_node-28] [INFO] [1797503861.916218939] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-27] [INFO] [1797503861.934636289] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-26] [INFO] [1797503861.956255221] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-25] [INFO] [1797503861.984319339] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[barometer_sensor_node-24] Traceback (most recent call last):
+[barometer_sensor_node-24]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-24]     main()
+[barometer_sensor_node-24]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 80, in main
+[barometer_sensor_node-24]     node.destroy_node()
+[barometer_sensor_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[barometer_sensor_node-24]     self.destroy_service(self._services[0])
+[barometer_sensor_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[barometer_sensor_node-24]     service.destroy()
+[barometer_sensor_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[barometer_sensor_node-24]     self.__service.destroy_when_not_in_use()
+[barometer_sensor_node-24] KeyboardInterrupt
+[mocap_sensor_node-23] Traceback (most recent call last):
+[mocap_sensor_node-23]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 77, in <module>
+[mocap_sensor_node-23]     main()
+[mocap_sensor_node-23]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 71, in main
+[mocap_sensor_node-23]     node.destroy_node()
+[mocap_sensor_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[mocap_sensor_node-23]     self.destroy_service(self._services[0])
+[mocap_sensor_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[mocap_sensor_node-23]     service.destroy()
+[mocap_sensor_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[mocap_sensor_node-23]     self.__service.destroy_when_not_in_use()
+[mocap_sensor_node-23] KeyboardInterrupt
+[imu_sensor_node-22] Traceback (most recent call last):
+[imu_sensor_node-22]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+[imu_sensor_node-22]     main()
+[imu_sensor_node-22]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 72, in main
+[imu_sensor_node-22]     node.destroy_node()
+[imu_sensor_node-22]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[imu_sensor_node-22]     self.__node.destroy_when_not_in_use()
+[imu_sensor_node-22] KeyboardInterrupt
+[remote_state_ci_node-21] [INFO] [1797503862.143247663] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[relative_state_sensor_node-20] [INFO] [1797503862.192295423] [rclcpp]: signal_handler(SIGINT/SIGTERM)

@@ -1,0 +1,98 @@
+[INFO] [launch]: All log files can be found below /home/adil/.ros/log/2026-12-17-21-36-03-840885-27JIBUAM-5CD706-17915
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [imu_sensor_node-1]: process started with pid [17976]
+[INFO] [mocap_sensor_node-2]: process started with pid [17977]
+[INFO] [barometer_sensor_node-3]: process started with pid [17978]
+[INFO] [mekf_state_estimator_node-4]: process started with pid [17979]
+[INFO] [se3_flight_controller_node-5]: process started with pid [17980]
+[INFO] [imu_sensor_node-6]: process started with pid [17981]
+[INFO] [mocap_sensor_node-7]: process started with pid [17982]
+[INFO] [barometer_sensor_node-8]: process started with pid [17983]
+[INFO] [mekf_state_estimator_node-9]: process started with pid [17984]
+[INFO] [se3_flight_controller_node-10]: process started with pid [17988]
+[INFO] [imu_sensor_node-11]: process started with pid [18000]
+[INFO] [mocap_sensor_node-12]: process started with pid [18004]
+[INFO] [barometer_sensor_node-13]: process started with pid [18008]
+[INFO] [mekf_state_estimator_node-14]: process started with pid [18012]
+[INFO] [se3_flight_controller_node-15]: process started with pid [18030]
+[INFO] [imu_sensor_node-16]: process started with pid [18031]
+[INFO] [mocap_sensor_node-17]: process started with pid [18032]
+[INFO] [barometer_sensor_node-18]: process started with pid [18035]
+[INFO] [mekf_state_estimator_node-19]: process started with pid [18038]
+[INFO] [se3_flight_controller_node-20]: process started with pid [18041]
+[se3_flight_controller_node-5] [INFO] [1797503764.081903835] [uav_0.flight_controller_0]: AeroNet SE(3) node ready (ns=/uav_0, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-10] [INFO] [1797503764.222704021] [uav_1.flight_controller_1]: AeroNet SE(3) node ready (ns=/uav_1, mass=1.270, multi_agent=true)
+[se3_flight_controller_node-15] [INFO] [1797503764.264106882] [uav_2.flight_controller_2]: AeroNet SE(3) node ready (ns=/uav_2, mass=0.792, multi_agent=true)
+[se3_flight_controller_node-20] [INFO] [1797503764.284230122] [uav_3.flight_controller_3]: AeroNet SE(3) node ready (ns=/uav_3, mass=1.270, multi_agent=true)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [se3_flight_controller_node-20]: sending signal 'SIGINT' to process[se3_flight_controller_node-20]
+[INFO] [mekf_state_estimator_node-19]: sending signal 'SIGINT' to process[mekf_state_estimator_node-19]
+[INFO] [barometer_sensor_node-18]: sending signal 'SIGINT' to process[barometer_sensor_node-18]
+[INFO] [mocap_sensor_node-17]: sending signal 'SIGINT' to process[mocap_sensor_node-17]
+[INFO] [imu_sensor_node-16]: sending signal 'SIGINT' to process[imu_sensor_node-16]
+[INFO] [se3_flight_controller_node-15]: sending signal 'SIGINT' to process[se3_flight_controller_node-15]
+[INFO] [mekf_state_estimator_node-14]: sending signal 'SIGINT' to process[mekf_state_estimator_node-14]
+[INFO] [barometer_sensor_node-13]: sending signal 'SIGINT' to process[barometer_sensor_node-13]
+[ERROR] [se3_flight_controller_node-15]: process has died [pid 18030, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_jj54vzhe'].
+[INFO] [mocap_sensor_node-12]: sending signal 'SIGINT' to process[mocap_sensor_node-12]
+[ERROR] [mekf_state_estimator_node-14]: process has died [pid 18012, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mekf_state_estimator_node --ros-args -r __node:=state_estimator_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_c5dvmg7v'].
+[INFO] [se3_flight_controller_node-20]: process has finished cleanly [pid 18041]
+[INFO] [imu_sensor_node-11]: sending signal 'SIGINT' to process[imu_sensor_node-11]
+[INFO] [se3_flight_controller_node-10]: sending signal 'SIGINT' to process[se3_flight_controller_node-10]
+[ERROR] [barometer_sensor_node-13]: process has died [pid 18008, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_ft413cjl'].
+[INFO] [mekf_state_estimator_node-19]: process has finished cleanly [pid 18038]
+[ERROR] [mocap_sensor_node-12]: process has died [pid 18004, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_agietvy8'].
+[INFO] [mekf_state_estimator_node-4]: process has finished cleanly [pid 17979]
+[INFO] [mekf_state_estimator_node-9]: process has finished cleanly [pid 17984]
+[INFO] [se3_flight_controller_node-5]: process has finished cleanly [pid 17980]
+[ERROR] [imu_sensor_node-11]: process has died [pid 18000, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_2 -r __ns:=/uav_2 --params-file /tmp/launch_params_h_fqhrgg'].
+[ERROR] [se3_flight_controller_node-10]: process has died [pid 17988, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/se3_flight_controller_node --ros-args -r __node:=flight_controller_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_k6demewc'].
+[INFO] [barometer_sensor_node-8]: sending signal 'SIGINT' to process[barometer_sensor_node-8]
+[ERROR] [barometer_sensor_node-18]: process has died [pid 18035, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_b27h_vna'].
+[INFO] [mocap_sensor_node-7]: sending signal 'SIGINT' to process[mocap_sensor_node-7]
+[INFO] [imu_sensor_node-6]: sending signal 'SIGINT' to process[imu_sensor_node-6]
+[ERROR] [barometer_sensor_node-8]: process has died [pid 17983, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_2yball6o'].
+[ERROR] [imu_sensor_node-16]: process has died [pid 18031, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_yfcn9cwt'].
+[ERROR] [mocap_sensor_node-7]: process has died [pid 17982, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_y7zh2si3'].
+[ERROR] [imu_sensor_node-6]: process has died [pid 17981, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_1 -r __ns:=/uav_1 --params-file /tmp/launch_params_xh8rjoeg'].
+[INFO] [barometer_sensor_node-3]: sending signal 'SIGINT' to process[barometer_sensor_node-3]
+[ERROR] [mocap_sensor_node-17]: process has died [pid 18032, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_3 -r __ns:=/uav_3 --params-file /tmp/launch_params_56rnkys0'].
+[INFO] [mocap_sensor_node-2]: sending signal 'SIGINT' to process[mocap_sensor_node-2]
+[INFO] [imu_sensor_node-1]: sending signal 'SIGINT' to process[imu_sensor_node-1]
+[ERROR] [barometer_sensor_node-3]: process has died [pid 17978, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node --ros-args -r __node:=barometer_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_xgoph2qb'].
+[se3_flight_controller_node-15] [INFO] [1797503793.907861665] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [mocap_sensor_node-2]: process has died [pid 17977, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node --ros-args -r __node:=mocap_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_lxhqj0_k'].
+[mekf_state_estimator_node-4] [INFO] [1797503793.907864135] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-19] [INFO] [1797503793.908323507] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [imu_sensor_node-1]: process has died [pid 17976, exit code -2, cmd '/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node --ros-args -r __node:=imu_sensor_0 -r __ns:=/uav_0 --params-file /tmp/launch_params_ucveasau'].
+[se3_flight_controller_node-10] [INFO] [1797503793.908477335] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-5] [INFO] [1797503793.908583971] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-9] [INFO] [1797503793.909564038] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-14] [INFO] [1797503793.910780172] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-20] [INFO] [1797503793.911669224] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[se3_flight_controller_node-20] [INFO] [1797503793.969906956] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mekf_state_estimator_node-19] [INFO] [1797503793.993078184] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[barometer_sensor_node-18] Traceback (most recent call last):
+[barometer_sensor_node-18]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 86, in <module>
+[barometer_sensor_node-18]     main()
+[barometer_sensor_node-18]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/barometer_sensor_node", line 80, in main
+[barometer_sensor_node-18]     node.destroy_node()
+[barometer_sensor_node-18]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[barometer_sensor_node-18]     self.__node.destroy_when_not_in_use()
+[barometer_sensor_node-18] KeyboardInterrupt
+[imu_sensor_node-16] Traceback (most recent call last):
+[imu_sensor_node-16]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 78, in <module>
+[imu_sensor_node-16]     main()
+[imu_sensor_node-16]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/imu_sensor_node", line 72, in main
+[imu_sensor_node-16]     node.destroy_node()
+[imu_sensor_node-16]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[imu_sensor_node-16]     self.__node.destroy_when_not_in_use()
+[imu_sensor_node-16] KeyboardInterrupt
+[mocap_sensor_node-17] Traceback (most recent call last):
+[mocap_sensor_node-17]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 77, in <module>
+[mocap_sensor_node-17]     main()
+[mocap_sensor_node-17]   File "/tmp/aeronet_d10_build/install/aeronet_flight_control/lib/aeronet_flight_control/mocap_sensor_node", line 71, in main
+[mocap_sensor_node-17]     node.destroy_node()
+[mocap_sensor_node-17]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[mocap_sensor_node-17]     self.__node.destroy_when_not_in_use()
+[mocap_sensor_node-17] KeyboardInterrupt
